@@ -1,11 +1,12 @@
 # Props
 
-2,258 free low-poly models. [All types](../README.md#browse-by-type)
+2,259 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Recurve Hunting Bow](https://polyfork.dev/asset/recurve-hunting-bow-2903c8) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 562 | [GLB](https://polyfork.dev/cdn/recurve-hunting-bow-2903c8.glb) · [module](https://polyfork.dev/cdn/recurve-hunting-bow-2903c8.mjs) |
 | [Recycling Capsule Bin](https://polyfork.dev/asset/recycling-capsule-bin-348f5b) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 602 | [GLB](https://polyfork.dev/cdn/recycling-capsule-bin-348f5b.glb) · [module](https://polyfork.dev/cdn/recycling-capsule-bin-348f5b.mjs) |
 | [Red Brick Bank](https://polyfork.dev/asset/red-brick-bank-bb28b3) | [Skatepark kit](../kits/skatepark-0922a9.md) | 502 | [GLB](https://polyfork.dev/cdn/red-brick-bank-bb28b3.glb) · [module](https://polyfork.dev/cdn/red-brick-bank-bb28b3.mjs) |
 | [Red Post Box](https://polyfork.dev/asset/red-post-box-f12045) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 562 | [GLB](https://polyfork.dev/cdn/red-post-box-f12045.glb) · [module](https://polyfork.dev/cdn/red-post-box-f12045.mjs) |
@@ -505,5 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md)
 | [Tooltip Bubble](https://polyfork.dev/asset/tooltip-bubble-cadc2a) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 704 | [GLB](https://polyfork.dev/cdn/tooltip-bubble-cadc2a.glb) · [module](https://polyfork.dev/cdn/tooltip-bubble-cadc2a.mjs) |
 | [Toothed Blade](https://polyfork.dev/asset/toothed-blade-a270d3) |  | 708 | [GLB](https://polyfork.dev/cdn/toothed-blade-a270d3.glb) · [module](https://polyfork.dev/cdn/toothed-blade-a270d3.mjs) |
 | [Top-Hinged Survival Shutter](https://polyfork.dev/asset/top-hinged-survival-shutter-cd9054) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 731 | [GLB](https://polyfork.dev/cdn/top-hinged-survival-shutter-cd9054.glb) · [module](https://polyfork.dev/cdn/top-hinged-survival-shutter-cd9054.mjs) |
-| [Top-Up Water Reservoir](https://polyfork.dev/asset/top-up-water-reservoir-d83912) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 690 | [GLB](https://polyfork.dev/cdn/top-up-water-reservoir-d83912.glb) · [module](https://polyfork.dev/cdn/top-up-water-reservoir-d83912.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md)

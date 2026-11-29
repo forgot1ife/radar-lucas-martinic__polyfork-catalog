@@ -1,6 +1,6 @@
 # Props
 
-2,258 free low-poly models. [All types](../README.md#browse-by-type)
+2,259 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
@@ -375,6 +375,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Chilean Palm](https://polyfork.dev/asset/chilean-palm-45fef5) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 910 | [GLB](https://polyfork.dev/cdn/chilean-palm-45fef5.glb) · [module](https://polyfork.dev/cdn/chilean-palm-45fef5.mjs) |
 | [Chimney Cap](https://polyfork.dev/asset/chimney-cap-ca28d1) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 496 | [GLB](https://polyfork.dev/cdn/chimney-cap-ca28d1.glb) · [module](https://polyfork.dev/cdn/chimney-cap-ca28d1.mjs) |
 | [Chinese Scholar Tree](https://polyfork.dev/asset/chinese-scholar-tree-059fce) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,931 | [GLB](https://polyfork.dev/cdn/chinese-scholar-tree-059fce.glb) · [module](https://polyfork.dev/cdn/chinese-scholar-tree-059fce.mjs) |
+| [Chinese Zigzag Bridge](https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 996 | [GLB](https://polyfork.dev/cdn/chinese-zigzag-bridge-d8519e.glb) · [module](https://polyfork.dev/cdn/chinese-zigzag-bridge-d8519e.mjs) |
 | [Chip Carrier Rack](https://polyfork.dev/asset/chip-carrier-rack-62d3b8) | [Hotel Casino kit](../kits/casino-3dd029.md) | 836 | [GLB](https://polyfork.dev/cdn/chip-carrier-rack-62d3b8.glb) · [module](https://polyfork.dev/cdn/chip-carrier-rack-62d3b8.mjs) |
 | [Chocolate Fountain](https://polyfork.dev/asset/chocolate-fountain-5d6fa7) | [Hotel Casino kit](../kits/casino-3dd029.md) | 886 | [GLB](https://polyfork.dev/cdn/chocolate-fountain-5d6fa7.glb) · [module](https://polyfork.dev/cdn/chocolate-fountain-5d6fa7.mjs) |
 | [Chopping Block](https://polyfork.dev/asset/chopping-block-073b5e) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 484 | [GLB](https://polyfork.dev/cdn/chopping-block-073b5e.glb) · [module](https://polyfork.dev/cdn/chopping-block-073b5e.mjs) |
@@ -505,5 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Cove Water Blob](https://polyfork.dev/asset/cove-water-blob-1e44bb) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 744 | [GLB](https://polyfork.dev/cdn/cove-water-blob-1e44bb.glb) · [module](https://polyfork.dev/cdn/cove-water-blob-1e44bb.mjs) |
 | [Cowled chimney stack](https://polyfork.dev/asset/cowled-chimney-stack-de5055) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 774 | [GLB](https://polyfork.dev/cdn/cowled-chimney-stack-de5055.glb) · [module](https://polyfork.dev/cdn/cowled-chimney-stack-de5055.mjs) |
 | [Craps Table](https://polyfork.dev/asset/craps-table-5439ee) | [Hotel Casino kit](../kits/casino-3dd029.md) | 848 | [GLB](https://polyfork.dev/cdn/craps-table-5439ee.glb) · [module](https://polyfork.dev/cdn/craps-table-5439ee.mjs) |
-| [Crash Barrier Run](https://polyfork.dev/asset/crash-barrier-run-b47d1d) | [Construction Site](../kits/construction-site-9e40b0.md) | 749 | [GLB](https://polyfork.dev/cdn/crash-barrier-run-b47d1d.glb) · [module](https://polyfork.dev/cdn/crash-barrier-run-b47d1d.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

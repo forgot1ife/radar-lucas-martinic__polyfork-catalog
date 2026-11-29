@@ -1,11 +1,12 @@
 # Props
 
-2,258 free low-poly models. [All types](../README.md#browse-by-type)
+2,259 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Kite Spool with Hilo Curado](https://polyfork.dev/asset/kite-spool-with-hilo-fe7e05) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 864 | [GLB](https://polyfork.dev/cdn/kite-spool-with-hilo-fe7e05.glb) · [module](https://polyfork.dev/cdn/kite-spool-with-hilo-fe7e05.mjs) |
 | [Knife](https://polyfork.dev/asset/knife-3d7947) |  | 922 | [GLB](https://polyfork.dev/cdn/knife-3d7947.glb) · [module](https://polyfork.dev/cdn/knife-3d7947.mjs) |
 | [Komodaru Sake Barrel](https://polyfork.dev/asset/komodaru-sake-barrel-c5199a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 706 | [GLB](https://polyfork.dev/cdn/komodaru-sake-barrel-c5199a.glb) · [module](https://polyfork.dev/cdn/komodaru-sake-barrel-c5199a.mjs) |
 | [Kosatsu Notice Board](https://polyfork.dev/asset/kosatsu-notice-board-c9d276) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 646 | [GLB](https://polyfork.dev/cdn/kosatsu-notice-board-c9d276.glb) · [module](https://polyfork.dev/cdn/kosatsu-notice-board-c9d276.mjs) |
@@ -505,5 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Reception Counter Module](https://polyfork.dev/asset/reception-counter-module-7a9c01) | [Office](../kits/office-794453.md) | 314 | [GLB](https://polyfork.dev/cdn/reception-counter-module-7a9c01.glb) · [module](https://polyfork.dev/cdn/reception-counter-module-7a9c01.mjs) |
 | [Reception Desk](https://polyfork.dev/asset/reception-desk-3d6913) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 458 | [GLB](https://polyfork.dev/cdn/reception-desk-3d6913.glb) · [module](https://polyfork.dev/cdn/reception-desk-3d6913.mjs) |
 | [Recessed Floor Box](https://polyfork.dev/asset/recessed-floor-box-018add) | [Office](../kits/office-794453.md) | 568 | [GLB](https://polyfork.dev/cdn/recessed-floor-box-018add.glb) · [module](https://polyfork.dev/cdn/recessed-floor-box-018add.mjs) |
-| [Recurve Hunting Bow](https://polyfork.dev/asset/recurve-hunting-bow-2903c8) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 562 | [GLB](https://polyfork.dev/cdn/recurve-hunting-bow-2903c8.glb) · [module](https://polyfork.dev/cdn/recurve-hunting-bow-2903c8.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)

@@ -1,6 +1,6 @@
 # Animals
 
-299 free low-poly models. [All types](../README.md#browse-by-type)
+300 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -301,5 +301,6 @@
 | [Xoloitzcuintli](https://polyfork.dev/asset/xoloitzcuintli-1cd7c8) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,994 | [GLB](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.glb) · [module](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.mjs) |
 | [Yard shunter driver](https://polyfork.dev/asset/yard-shunter-driver-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/yard-shunter-driver-base.glb) · [module](https://polyfork.dev/cdn/yard-shunter-driver-base.mjs) |
 | [Yellow tang](https://polyfork.dev/asset/yellow-tang-base) |  | 2,804 | [GLB](https://polyfork.dev/cdn/yellow-tang-base.glb) · [module](https://polyfork.dev/cdn/yellow-tang-base.mjs) |
+| [Young father](https://polyfork.dev/asset/young-father-base) |  | 4,980 | [GLB](https://polyfork.dev/cdn/young-father-base.glb) · [module](https://polyfork.dev/cdn/young-father-base.mjs) |
 | [Zebra](https://polyfork.dev/asset/zebra-base) |  | 3,986 | [GLB](https://polyfork.dev/cdn/zebra-base.glb) · [module](https://polyfork.dev/cdn/zebra-base.mjs) |
 | [Zeus](https://polyfork.dev/asset/zeus-base) |  | 4,880 | [GLB](https://polyfork.dev/cdn/zeus-base.glb) · [module](https://polyfork.dev/cdn/zeus-base.mjs) |

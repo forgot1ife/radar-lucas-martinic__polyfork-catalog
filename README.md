@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**3,657 free low-poly 3D models and 38 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**3,666 free low-poly 3D models and 38 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -145,7 +145,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 - [Prehistoric Valley](kits/prehistoric-valley-8638dc.md), 59 parts so far
 - [Research Lab](kits/research-lab-9b9b5d.md), 61 parts so far
 - [Roadside Americana](kits/roadside-americana-50d40c.md), 60 parts so far
-- [Storybook Sandbox](kits/this-is-a-whimsical-dd1bde.md), 40 parts so far
+- [Storybook Sandbox](kits/this-is-a-whimsical-dd1bde.md), 50 parts so far
 - [Three Kingdoms Settlements](kits/three-kingdoms-settlements-a-1e817b.md), 63 parts so far
 - [University](kits/university-959b66.md), 61 parts so far
 
@@ -154,10 +154,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 299 |
-| [Buildings](models/buildings.md) | 502 |
+| [Animals](models/animals.md) | 300 |
+| [Buildings](models/buildings.md) | 509 |
 | [Vehicles](models/vehicles.md) | 232 |
-| [Props](models/props.md) | 2,258 |
+| [Props](models/props.md) | 2,259 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |
