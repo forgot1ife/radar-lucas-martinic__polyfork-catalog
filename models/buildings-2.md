@@ -1,11 +1,14 @@
 # Buildings
 
-509 free low-poly models. [All types](../README.md#browse-by-type)
+512 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Water Mill](https://polyfork.dev/asset/water-mill-b31972) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,758 | [GLB](https://polyfork.dev/cdn/water-mill-b31972.glb) · [module](https://polyfork.dev/cdn/water-mill-b31972.mjs) |
+| [Water Pump House](https://polyfork.dev/asset/water-pump-house-121270) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 2,217 | [GLB](https://polyfork.dev/cdn/water-pump-house-121270.glb) · [module](https://polyfork.dev/cdn/water-pump-house-121270.mjs) |
+| [Water Tower](https://polyfork.dev/asset/water-tower-7eb7ec) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 1,927 | [GLB](https://polyfork.dev/cdn/water-tower-7eb7ec.glb) · [module](https://polyfork.dev/cdn/water-tower-7eb7ec.mjs) |
 | [Water Tower](https://polyfork.dev/asset/water-tower-dd6200) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 2,024 | [GLB](https://polyfork.dev/cdn/water-tower-dd6200.glb) · [module](https://polyfork.dev/cdn/water-tower-dd6200.mjs) |
 | [Water Trip-Hammer Mill](https://polyfork.dev/asset/water-trip-hammer-mill-c301d5) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,764 | [GLB](https://polyfork.dev/cdn/water-trip-hammer-mill-c301d5.glb) · [module](https://polyfork.dev/cdn/water-trip-hammer-mill-c301d5.mjs) |
 | [Waterfront Taverna](https://polyfork.dev/asset/waterfront-taverna-4e63bf) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 2,140 | [GLB](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.glb) · [module](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.mjs) |

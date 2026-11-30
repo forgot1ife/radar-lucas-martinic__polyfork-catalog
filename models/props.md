@@ -1,6 +1,6 @@
 # Props
 
-2,259 free low-poly models. [All types](../README.md#browse-by-type)
+2,271 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
@@ -290,6 +290,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Cannon Mooring Bollard](https://polyfork.dev/asset/cannon-mooring-bollard-0de796) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 736 | [GLB](https://polyfork.dev/cdn/cannon-mooring-bollard-0de796.glb) · [module](https://polyfork.dev/cdn/cannon-mooring-bollard-0de796.mjs) |
 | [Cannonball](https://polyfork.dev/asset/cannonball-f87cdc) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 338 | [GLB](https://polyfork.dev/cdn/cannonball-f87cdc.glb) · [module](https://polyfork.dev/cdn/cannonball-f87cdc.mjs) |
 | [Canoe Rack](https://polyfork.dev/asset/canoe-rack-c8126e) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 856 | [GLB](https://polyfork.dev/cdn/canoe-rack-c8126e.glb) · [module](https://polyfork.dev/cdn/canoe-rack-c8126e.mjs) |
+| [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 708 | [GLB](https://polyfork.dev/cdn/cantilever-rack-7923a7.glb) · [module](https://polyfork.dev/cdn/cantilever-rack-7923a7.mjs) |
 | [Cantina Table](https://polyfork.dev/asset/cantina-table-ef03e3) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 587 | [GLB](https://polyfork.dev/cdn/cantina-table-ef03e3.glb) · [module](https://polyfork.dev/cdn/cantina-table-ef03e3.mjs) |
 | [Canvas Ridge Tent](https://polyfork.dev/asset/canvas-ridge-tent-f0df0d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 724 | [GLB](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.glb) · [module](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.mjs) |
 | [Canvas Wall Tent](https://polyfork.dev/asset/canvas-wall-tent-de8a04) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 712 | [GLB](https://polyfork.dev/cdn/canvas-wall-tent-de8a04.glb) · [module](https://polyfork.dev/cdn/canvas-wall-tent-de8a04.mjs) |
@@ -504,6 +505,5 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Country Lane Tile](https://polyfork.dev/asset/country-lane-tile-65e8ee) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 726 | [GLB](https://polyfork.dev/cdn/country-lane-tile-65e8ee.glb) · [module](https://polyfork.dev/cdn/country-lane-tile-65e8ee.mjs) |
 | [Country Well](https://polyfork.dev/asset/country-well-8feec8) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 864 | [GLB](https://polyfork.dev/cdn/country-well-8feec8.glb) · [module](https://polyfork.dev/cdn/country-well-8feec8.mjs) |
 | [Cove Water Blob](https://polyfork.dev/asset/cove-water-blob-1e44bb) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 744 | [GLB](https://polyfork.dev/cdn/cove-water-blob-1e44bb.glb) · [module](https://polyfork.dev/cdn/cove-water-blob-1e44bb.mjs) |
-| [Cowled chimney stack](https://polyfork.dev/asset/cowled-chimney-stack-de5055) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 774 | [GLB](https://polyfork.dev/cdn/cowled-chimney-stack-de5055.glb) · [module](https://polyfork.dev/cdn/cowled-chimney-stack-de5055.mjs) |
-| [Craps Table](https://polyfork.dev/asset/craps-table-5439ee) | [Hotel Casino kit](../kits/casino-3dd029.md) | 848 | [GLB](https://polyfork.dev/cdn/craps-table-5439ee.glb) · [module](https://polyfork.dev/cdn/craps-table-5439ee.mjs) |
+| [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 1,300 | [GLB](https://polyfork.dev/cdn/covered-wooden-bridge-eaca64.glb) · [module](https://polyfork.dev/cdn/covered-wooden-bridge-eaca64.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
