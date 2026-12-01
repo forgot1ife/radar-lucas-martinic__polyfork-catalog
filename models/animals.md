@@ -1,6 +1,6 @@
 # Animals
 
-300 free low-poly models. [All types](../README.md#browse-by-type)
+301 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -14,6 +14,7 @@
 | [Arthropleura](https://polyfork.dev/asset/arthropleura-base) |  | 3,454 | [GLB](https://polyfork.dev/cdn/arthropleura-base.glb) · [module](https://polyfork.dev/cdn/arthropleura-base.mjs) |
 | [Arthropleura Giant Millipede](https://polyfork.dev/asset/arthropleura-giant-millipede-7ade0b) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 3,454 | [GLB](https://polyfork.dev/cdn/arthropleura-giant-millipede-7ade0b.glb) · [module](https://polyfork.dev/cdn/arthropleura-giant-millipede-7ade0b.mjs) |
 | [Ashen assassin](https://polyfork.dev/asset/ashen-assassin-base) |  | 4,874 | [GLB](https://polyfork.dev/cdn/ashen-assassin-base.glb) · [module](https://polyfork.dev/cdn/ashen-assassin-base.mjs) |
+| [Athena](https://polyfork.dev/asset/athena-base) |  | 5,040 | [GLB](https://polyfork.dev/cdn/athena-base.glb) · [module](https://polyfork.dev/cdn/athena-base.mjs) |
 | [Audience gentleman](https://polyfork.dev/asset/audience-gentleman-base) |  | 4,908 | [GLB](https://polyfork.dev/cdn/audience-gentleman-base.glb) · [module](https://polyfork.dev/cdn/audience-gentleman-base.mjs) |
 | [Aurelian, the Flawless Judge](https://polyfork.dev/asset/aurelian-base) |  | 4,884 | [GLB](https://polyfork.dev/cdn/aurelian-base.glb) · [module](https://polyfork.dev/cdn/aurelian-base.mjs) |
 | [Balloon seller](https://polyfork.dev/asset/balloon-seller-base) |  | 4,986 | [GLB](https://polyfork.dev/cdn/balloon-seller-base.glb) · [module](https://polyfork.dev/cdn/balloon-seller-base.mjs) |

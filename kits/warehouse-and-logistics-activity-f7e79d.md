@@ -2,7 +2,7 @@
 
 <img src="../covers/warehouse-and-logistics-activity-f7e79d.jpg" width="480" alt="Industrial Freight Yard low-poly 3D kit">
 
-In production, 36 parts so far. Every part below is already free to use.
+In production, 37 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/warehouse-and-logistics-activity-f7e79d) · [All kits](../README.md#kits)
 
@@ -60,5 +60,8 @@ In production, 36 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a"><img src="https://polyfork.dev/files/warehouse-roof-bay-c8aa9a/renders/hero.png?v=1794774234" width="150" alt="Warehouse Roof Bay"></a><br><a href="https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a">Warehouse Roof Bay</a><br><sub><a href="https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.glb">GLB</a> · <a href="https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/waybill-clipboard-05bd4a"><img src="https://polyfork.dev/files/waybill-clipboard-05bd4a/renders/hero.png?v=1795838128" width="150" alt="Waybill Clipboard"></a><br><a href="https://polyfork.dev/asset/waybill-clipboard-05bd4a">Waybill Clipboard</a><br><sub><a href="https://polyfork.dev/cdn/waybill-clipboard-05bd4a.glb">GLB</a> · <a href="https://polyfork.dev/cdn/waybill-clipboard-05bd4a.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/yard-shunter-driver-b4d567"><img src="https://polyfork.dev/files/yard-shunter-driver-b4d567/renders/hero.png?v=1795579975" width="150" alt="Yard Shunter Driver"></a><br><a href="https://polyfork.dev/asset/yard-shunter-driver-b4d567">Yard Shunter Driver</a><br><sub><a href="https://polyfork.dev/cdn/yard-shunter-driver-b4d567.glb">GLB</a> · <a href="https://polyfork.dev/cdn/yard-shunter-driver-b4d567.mjs">module</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7"><img src="https://polyfork.dev/files/yard-terminal-tractor-4dd4b7/renders/hero.png?v=1796014365" width="150" alt="Yard Terminal Tractor"></a><br><a href="https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7">Yard Terminal Tractor</a><br><sub><a href="https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.glb">GLB</a> · <a href="https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.mjs">module</a></sub></td>
 </tr>
 </table>

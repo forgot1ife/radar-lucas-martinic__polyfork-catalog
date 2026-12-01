@@ -1,6 +1,6 @@
 # Vehicles
 
-238 free low-poly models. [All types](../README.md#browse-by-type)
+242 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -21,6 +21,7 @@
 | [Backhoe Loader](https://polyfork.dev/asset/backhoe-loader-66dccb) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,980 | [GLB](https://polyfork.dev/cdn/backhoe-loader-66dccb.glb) · [module](https://polyfork.dev/cdn/backhoe-loader-66dccb.mjs) |
 | [Baggage Cart](https://polyfork.dev/asset/baggage-cart-b1bb82) | [Airport](../kits/airport-43b137.md) | 2,348 | [GLB](https://polyfork.dev/cdn/baggage-cart-b1bb82.glb) · [module](https://polyfork.dev/cdn/baggage-cart-b1bb82.mjs) |
 | [Baggage Tug](https://polyfork.dev/asset/baggage-tug-fb69f7) | [Airport](../kits/airport-43b137.md) | 2,946 | [GLB](https://polyfork.dev/cdn/baggage-tug-fb69f7.glb) · [module](https://polyfork.dev/cdn/baggage-tug-fb69f7.mjs) |
+| [Bay Fishing Boat](https://polyfork.dev/asset/bay-fishing-boat-16e9df) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 3,146 | [GLB](https://polyfork.dev/cdn/bay-fishing-boat-16e9df.glb) · [module](https://polyfork.dev/cdn/bay-fishing-boat-16e9df.mjs) |
 | [Belt Loader](https://polyfork.dev/asset/belt-loader-3d84fd) | [Airport](../kits/airport-43b137.md) | 2,690 | [GLB](https://polyfork.dev/cdn/belt-loader-3d84fd.glb) · [module](https://polyfork.dev/cdn/belt-loader-3d84fd.mjs) |
 | [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 2,954 | [GLB](https://polyfork.dev/cdn/box-trailer-2743e6.glb) · [module](https://polyfork.dev/cdn/box-trailer-2743e6.mjs) |
 | [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 1,116 | [GLB](https://polyfork.dev/cdn/boxy-delivery-van-a3ceae.glb) · [module](https://polyfork.dev/cdn/boxy-delivery-van-a3ceae.mjs) |
@@ -168,6 +169,7 @@
 | [Reach Truck](https://polyfork.dev/asset/reach-truck-40830f) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 1,794 | [GLB](https://polyfork.dev/cdn/reach-truck-40830f.glb) · [module](https://polyfork.dev/cdn/reach-truck-40830f.mjs) |
 | [Regional Turboprop](https://polyfork.dev/asset/regional-turboprop-097f26) | [Airport](../kits/airport-43b137.md) | 4,788 | [GLB](https://polyfork.dev/cdn/regional-turboprop-097f26.glb) · [module](https://polyfork.dev/cdn/regional-turboprop-097f26.mjs) |
 | [Regolith Excavator](https://polyfork.dev/asset/regolith-excavator-06689b) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 1,968 | [GLB](https://polyfork.dev/cdn/regolith-excavator-06689b.glb) · [module](https://polyfork.dev/cdn/regolith-excavator-06689b.mjs) |
+| [Rental Quad Bike](https://polyfork.dev/asset/rental-quad-bike-b768ba) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 3,747 | [GLB](https://polyfork.dev/cdn/rental-quad-bike-b768ba.glb) · [module](https://polyfork.dev/cdn/rental-quad-bike-b768ba.mjs) |
 | [Rental Scooter](https://polyfork.dev/asset/rental-scooter-031ee2) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 2,872 | [GLB](https://polyfork.dev/cdn/rental-scooter-031ee2.glb) · [module](https://polyfork.dev/cdn/rental-scooter-031ee2.mjs) |
 | [Riding Lawn Tractor](https://polyfork.dev/asset/riding-lawn-tractor-09e93c) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 1,960 | [GLB](https://polyfork.dev/cdn/riding-lawn-tractor-09e93c.glb) · [module](https://polyfork.dev/cdn/riding-lawn-tractor-09e93c.mjs) |
 | [Rigid Site Dumper](https://polyfork.dev/asset/rigid-site-dumper-224eb0) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,701 | [GLB](https://polyfork.dev/cdn/rigid-site-dumper-224eb0.glb) · [module](https://polyfork.dev/cdn/rigid-site-dumper-224eb0.mjs) |
@@ -177,6 +179,7 @@
 | [Rooted gantry arm](https://polyfork.dev/asset/rooted-gantry-arm-f35c8f) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 2,549 | [GLB](https://polyfork.dev/cdn/rooted-gantry-arm-f35c8f.glb) · [module](https://polyfork.dev/cdn/rooted-gantry-arm-f35c8f.mjs) |
 | [Rowboat](https://polyfork.dev/asset/rowboat-c42d85) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 694 | [GLB](https://polyfork.dev/cdn/rowboat-c42d85.glb) · [module](https://polyfork.dev/cdn/rowboat-c42d85.mjs) |
 | [Rowing Dinghy](https://polyfork.dev/asset/rowing-dinghy-022673) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 2,265 | [GLB](https://polyfork.dev/cdn/rowing-dinghy-022673.glb) · [module](https://polyfork.dev/cdn/rowing-dinghy-022673.mjs) |
+| [Royal Carriage](https://polyfork.dev/asset/royal-carriage-c85774) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 3,666 | [GLB](https://polyfork.dev/cdn/royal-carriage-c85774.glb) · [module](https://polyfork.dev/cdn/royal-carriage-c85774.mjs) |
 | [RV Travel Trailer](https://polyfork.dev/asset/rv-travel-trailer-bd53d7) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 2,756 | [GLB](https://polyfork.dev/cdn/rv-travel-trailer-bd53d7.glb) · [module](https://polyfork.dev/cdn/rv-travel-trailer-bd53d7.mjs) |
 | [Salvage hand cart](https://polyfork.dev/asset/salvage-hand-cart-222304) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 2,397 | [GLB](https://polyfork.dev/cdn/salvage-hand-cart-222304.glb) · [module](https://polyfork.dev/cdn/salvage-hand-cart-222304.mjs) |
 | [Santa's Sleigh](https://polyfork.dev/asset/santa-s-sleigh-f1a047) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,858 | [GLB](https://polyfork.dev/cdn/santa-s-sleigh-f1a047.glb) · [module](https://polyfork.dev/cdn/santa-s-sleigh-f1a047.mjs) |
@@ -240,5 +243,6 @@
 | [Wooden Hand Cart](https://polyfork.dev/asset/wooden-hand-cart-3ae5b5) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 1,416 | [GLB](https://polyfork.dev/cdn/wooden-hand-cart-3ae5b5.glb) · [module](https://polyfork.dev/cdn/wooden-hand-cart-3ae5b5.mjs) |
 | [Wooden Rowboat](https://polyfork.dev/asset/wooden-rowboat-916981) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 1,262 | [GLB](https://polyfork.dev/cdn/wooden-rowboat-916981.glb) · [module](https://polyfork.dev/cdn/wooden-rowboat-916981.mjs) |
 | [Wooden Runner Sled](https://polyfork.dev/asset/wooden-runner-sled-30bcc1) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,067 | [GLB](https://polyfork.dev/cdn/wooden-runner-sled-30bcc1.glb) · [module](https://polyfork.dev/cdn/wooden-runner-sled-30bcc1.mjs) |
+| [Yard Terminal Tractor](https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 2,873 | [GLB](https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.glb) · [module](https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.mjs) |
 | [Yellow Cab](https://polyfork.dev/asset/yellow-cab-8df4a0) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 1,926 | [GLB](https://polyfork.dev/cdn/yellow-cab-8df4a0.glb) · [module](https://polyfork.dev/cdn/yellow-cab-8df4a0.mjs) |
 | [Yellow School Bus](https://polyfork.dev/asset/yellow-school-bus-0fd3b6) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 2,857 | [GLB](https://polyfork.dev/cdn/yellow-school-bus-0fd3b6.glb) · [module](https://polyfork.dev/cdn/yellow-school-bus-0fd3b6.mjs) |
