@@ -2,7 +2,7 @@
 
 <img src="../covers/this-is-a-whimsical-dd1bde.jpg" width="480" alt="Storybook Sandbox low-poly 3D kit">
 
-60 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
+In production, 60 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/this-is-a-whimsical-dd1bde) · [All kits](../README.md#kits)
 

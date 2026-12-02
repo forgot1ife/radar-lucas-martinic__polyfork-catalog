@@ -1,11 +1,14 @@
 # Buildings
 
-523 free low-poly models. [All types](../README.md#browse-by-type)
+526 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Village Tavern](https://polyfork.dev/asset/village-tavern-4e94e3) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,996 | [GLB](https://polyfork.dev/cdn/village-tavern-4e94e3.glb) · [module](https://polyfork.dev/cdn/village-tavern-4e94e3.mjs) |
+| [Vine Pergola Run](https://polyfork.dev/asset/vine-pergola-run-6e5929) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 3,270 | [GLB](https://polyfork.dev/cdn/vine-pergola-run-6e5929.glb) · [module](https://polyfork.dev/cdn/vine-pergola-run-6e5929.mjs) |
+| [Wall Bench Spine](https://polyfork.dev/asset/wall-bench-spine-8c30d2) | [Research Lab](../kits/research-lab-9b9b5d.md) | 704 | [GLB](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.glb) · [module](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.mjs) |
 | [Wall Breach Repair Insert](https://polyfork.dev/asset/wall-breach-repair-insert-13ce6b) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,346 | [GLB](https://polyfork.dev/cdn/wall-breach-repair-insert-13ce6b.glb) · [module](https://polyfork.dev/cdn/wall-breach-repair-insert-13ce6b.mjs) |
 | [Wall Corner](https://polyfork.dev/asset/wall-corner-7d4e04) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 876 | [GLB](https://polyfork.dev/cdn/wall-corner-7d4e04.glb) · [module](https://polyfork.dev/cdn/wall-corner-7d4e04.mjs) |
 | [Wall Corner Tower](https://polyfork.dev/asset/wall-corner-tower-524c61) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 3,428 | [GLB](https://polyfork.dev/cdn/wall-corner-tower-524c61.glb) · [module](https://polyfork.dev/cdn/wall-corner-tower-524c61.mjs) |
@@ -13,7 +16,7 @@ Page [1](buildings.md) **2**
 | [Wall Watchtower](https://polyfork.dev/asset/wall-watchtower-721547) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,630 | [GLB](https://polyfork.dev/cdn/wall-watchtower-721547.glb) · [module](https://polyfork.dev/cdn/wall-watchtower-721547.mjs) |
 | [Wall with Door](https://polyfork.dev/asset/wall-with-door-f936e9) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 972 | [GLB](https://polyfork.dev/cdn/wall-with-door-f936e9.glb) · [module](https://polyfork.dev/cdn/wall-with-door-f936e9.mjs) |
 | [Wall with Window](https://polyfork.dev/asset/wall-with-window-6dad8f) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,388 | [GLB](https://polyfork.dev/cdn/wall-with-window-6dad8f.glb) · [module](https://polyfork.dev/cdn/wall-with-window-6dad8f.mjs) |
-| [Warehouse Roof Bay](https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 1,024 | [GLB](https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.glb) · [module](https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.mjs) |
+| [Warehouse Roof Bay](https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 940 | [GLB](https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.glb) · [module](https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.mjs) |
 | [Warp Gate](https://polyfork.dev/asset/warp-gate-b507bf) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 943 | [GLB](https://polyfork.dev/cdn/warp-gate-b507bf.glb) · [module](https://polyfork.dev/cdn/warp-gate-b507bf.mjs) |
 | [Wasp Paper Nest](https://polyfork.dev/asset/wasp-paper-nest-68a6c0) | [Insect World kit](../kits/insect-world-e44b9f.md) | 1,099 | [GLB](https://polyfork.dev/cdn/wasp-paper-nest-68a6c0.glb) · [module](https://polyfork.dev/cdn/wasp-paper-nest-68a6c0.mjs) |
 | [Watchtower](https://polyfork.dev/asset/watchtower-140f78) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,736 | [GLB](https://polyfork.dev/cdn/watchtower-140f78.glb) · [module](https://polyfork.dev/cdn/watchtower-140f78.mjs) |

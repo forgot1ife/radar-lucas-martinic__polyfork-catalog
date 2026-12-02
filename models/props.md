@@ -1,6 +1,6 @@
 # Props
 
-2,294 free low-poly models. [All types](../README.md#browse-by-type)
+2,332 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
@@ -308,6 +308,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Cargo Crate](https://polyfork.dev/asset/cargo-crate-9afc44) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 536 | [GLB](https://polyfork.dev/cdn/cargo-crate-9afc44.glb) · [module](https://polyfork.dev/cdn/cargo-crate-9afc44.mjs) |
 | [Cargo Sack](https://polyfork.dev/asset/cargo-sack-3cd3ab) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 444 | [GLB](https://polyfork.dev/cdn/cargo-sack-3cd3ab.glb) · [module](https://polyfork.dev/cdn/cargo-sack-3cd3ab.mjs) |
 | [Carrera a la Chilena Straight](https://polyfork.dev/asset/carrera-a-la-chilena-fd9544) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 558 | [GLB](https://polyfork.dev/cdn/carrera-a-la-chilena-fd9544.glb) · [module](https://polyfork.dev/cdn/carrera-a-la-chilena-fd9544.mjs) |
+| [Carton Flow Rack](https://polyfork.dev/asset/carton-flow-rack-da4815) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 800 | [GLB](https://polyfork.dev/cdn/carton-flow-rack-da4815.glb) · [module](https://polyfork.dev/cdn/carton-flow-rack-da4815.mjs) |
 | [Carved Grave Stele](https://polyfork.dev/asset/carved-grave-stele-a1359c) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 491 | [GLB](https://polyfork.dev/cdn/carved-grave-stele-a1359c.glb) · [module](https://polyfork.dev/cdn/carved-grave-stele-a1359c.mjs) |
 | [Carved Headstone](https://polyfork.dev/asset/carved-headstone-09d9f8) | [Halloween Night](../kits/halloween-night-46ade4.md) | 436 | [GLB](https://polyfork.dev/cdn/carved-headstone-09d9f8.glb) · [module](https://polyfork.dev/cdn/carved-headstone-09d9f8.mjs) |
 | [Carved Knight Effigy](https://polyfork.dev/asset/carved-knight-effigy-900a64) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 925 | [GLB](https://polyfork.dev/cdn/carved-knight-effigy-900a64.glb) · [module](https://polyfork.dev/cdn/carved-knight-effigy-900a64.mjs) |
@@ -474,6 +475,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Conductor's Podium](https://polyfork.dev/asset/conductor-s-podium-e53ba7) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 536 | [GLB](https://polyfork.dev/cdn/conductor-s-podium-e53ba7.glb) · [module](https://polyfork.dev/cdn/conductor-s-podium-e53ba7.mjs) |
 | [Cone Toy Tree](https://polyfork.dev/asset/cone-toy-tree-4a5365) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 430 | [GLB](https://polyfork.dev/cdn/cone-toy-tree-4a5365.glb) · [module](https://polyfork.dev/cdn/cone-toy-tree-4a5365.mjs) |
 | [Conference Camera Bar](https://polyfork.dev/asset/conference-camera-bar-419e10) | [Office](../kits/office-794453.md) | 736 | [GLB](https://polyfork.dev/cdn/conference-camera-bar-419e10.glb) · [module](https://polyfork.dev/cdn/conference-camera-bar-419e10.mjs) |
+| [Conical Lamellar Helmet](https://polyfork.dev/asset/conical-lamellar-helmet-73231a) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 1,000 | [GLB](https://polyfork.dev/cdn/conical-lamellar-helmet-73231a.glb) · [module](https://polyfork.dev/cdn/conical-lamellar-helmet-73231a.mjs) |
 | [Construct Cube](https://polyfork.dev/asset/construct-cube-1ea9dd) |  | 928 | [GLB](https://polyfork.dev/cdn/construct-cube-1ea9dd.glb) · [module](https://polyfork.dev/cdn/construct-cube-1ea9dd.mjs) |
 | [Construction Dumpster](https://polyfork.dev/asset/construction-dumpster-2de7ae) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 516 | [GLB](https://polyfork.dev/cdn/construction-dumpster-2de7ae.glb) · [module](https://polyfork.dev/cdn/construction-dumpster-2de7ae.mjs) |
 | [Construction Hoarding](https://polyfork.dev/asset/construction-hoarding-c286ac) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 600 | [GLB](https://polyfork.dev/cdn/construction-hoarding-c286ac.glb) · [module](https://polyfork.dev/cdn/construction-hoarding-c286ac.mjs) |
@@ -504,6 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Corner Flag](https://polyfork.dev/asset/corner-flag-0b43b0) | [Stadium](../kits/stadium-5db167.md) | 532 | [GLB](https://polyfork.dev/cdn/corner-flag-0b43b0.glb) · [module](https://polyfork.dev/cdn/corner-flag-0b43b0.mjs) |
 | [Corral Fence Run](https://polyfork.dev/asset/corral-fence-run-163ad7) | [Frontier Town](../kits/frontier-town-a0085b.md) | 392 | [GLB](https://polyfork.dev/cdn/corral-fence-run-163ad7.glb) · [module](https://polyfork.dev/cdn/corral-fence-run-163ad7.mjs) |
 | [Corridor Handrail Run](https://polyfork.dev/asset/corridor-handrail-run-cc6555) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 344 | [GLB](https://polyfork.dev/cdn/corridor-handrail-run-cc6555.glb) · [module](https://polyfork.dev/cdn/corridor-handrail-run-cc6555.mjs) |
-| [Corroded Drum](https://polyfork.dev/asset/corroded-drum-fc75cf) | [Coral Reef](../kits/coral-reef-a7128a.md) | 784 | [GLB](https://polyfork.dev/cdn/corroded-drum-fc75cf.glb) · [module](https://polyfork.dev/cdn/corroded-drum-fc75cf.mjs) |
-| [Corrugated awning](https://polyfork.dev/asset/corrugated-awning-e758eb) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 688 | [GLB](https://polyfork.dev/cdn/corrugated-awning-e758eb.glb) · [module](https://polyfork.dev/cdn/corrugated-awning-e758eb.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

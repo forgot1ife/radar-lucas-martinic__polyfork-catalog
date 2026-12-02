@@ -1,6 +1,6 @@
 # Vehicles
 
-242 free low-poly models. [All types](../README.md#browse-by-type)
+244 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -95,6 +95,7 @@
 | [Four-Wheel Wagon](https://polyfork.dev/asset/four-wheel-wagon-adb946) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 2,070 | [GLB](https://polyfork.dev/cdn/four-wheel-wagon-adb946.glb) · [module](https://polyfork.dev/cdn/four-wheel-wagon-adb946.mjs) |
 | [Freestyle BMX](https://polyfork.dev/asset/freestyle-bmx-ad7d9a) | [Skatepark kit](../kits/skatepark-0922a9.md) | 2,754 | [GLB](https://polyfork.dev/cdn/freestyle-bmx-ad7d9a.glb) · [module](https://polyfork.dev/cdn/freestyle-bmx-ad7d9a.mjs) |
 | [Garbage Truck](https://polyfork.dev/asset/garbage-truck-a7ffbf) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 2,036 | [GLB](https://polyfork.dev/cdn/garbage-truck-a7ffbf.glb) · [module](https://polyfork.dev/cdn/garbage-truck-a7ffbf.mjs) |
+| [Giant Wooden Horse](https://polyfork.dev/asset/giant-wooden-horse-b92a1a) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 3,658 | [GLB](https://polyfork.dev/cdn/giant-wooden-horse-b92a1a.glb) · [module](https://polyfork.dev/cdn/giant-wooden-horse-b92a1a.mjs) |
 | [Gondola Cabin](https://polyfork.dev/asset/gondola-cabin-c05230) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 2,412 | [GLB](https://polyfork.dev/cdn/gondola-cabin-c05230.glb) · [module](https://polyfork.dev/cdn/gondola-cabin-c05230.mjs) |
 | [Ground Power Unit](https://polyfork.dev/asset/ground-power-unit-326361) | [Airport](../kits/airport-43b137.md) | 2,142 | [GLB](https://polyfork.dev/cdn/ground-power-unit-326361.glb) · [module](https://polyfork.dev/cdn/ground-power-unit-326361.mjs) |
 | [GT3 Gymkhana Car](https://polyfork.dev/asset/model-of-a-gt3-32b70d) |  | 2,802 | [GLB](https://polyfork.dev/cdn/model-of-a-gt3-32b70d.glb) · [module](https://polyfork.dev/cdn/model-of-a-gt3-32b70d.mjs) |
@@ -126,6 +127,7 @@
 | [Lavatory Service Truck](https://polyfork.dev/asset/lavatory-service-truck-023f33) | [Airport](../kits/airport-43b137.md) | 2,810 | [GLB](https://polyfork.dev/cdn/lavatory-service-truck-023f33.glb) · [module](https://polyfork.dev/cdn/lavatory-service-truck-023f33.mjs) |
 | [Lighter-than-air tender](https://polyfork.dev/asset/lighter-than-air-tender-0c7361) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 2,330 | [GLB](https://polyfork.dev/cdn/lighter-than-air-tender-0c7361.glb) · [module](https://polyfork.dev/cdn/lighter-than-air-tender-0c7361.mjs) |
 | [Mainline Diesel Locomotive](https://polyfork.dev/asset/mainline-diesel-locomotive-33ef97) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,570 | [GLB](https://polyfork.dev/cdn/mainline-diesel-locomotive-33ef97.glb) · [module](https://polyfork.dev/cdn/mainline-diesel-locomotive-33ef97.mjs) |
+| [Man-Up Order Picker Truck](https://polyfork.dev/asset/man-up-order-picker-fd6029) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 2,150 | [GLB](https://polyfork.dev/cdn/man-up-order-picker-fd6029.glb) · [module](https://polyfork.dev/cdn/man-up-order-picker-fd6029.mjs) |
 | [Manual Pallet Jack](https://polyfork.dev/asset/manual-pallet-jack-1a842e) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 2,230 | [GLB](https://polyfork.dev/cdn/manual-pallet-jack-1a842e.glb) · [module](https://polyfork.dev/cdn/manual-pallet-jack-1a842e.mjs) |
 | [Marigold Pickup](https://polyfork.dev/asset/marigold-pickup-f4b6f9) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,770 | [GLB](https://polyfork.dev/cdn/marigold-pickup-f4b6f9.glb) · [module](https://polyfork.dev/cdn/marigold-pickup-f4b6f9.mjs) |
 | [Medium Tank](https://polyfork.dev/asset/medium-tank-65da6b) |  | 2,534 | [GLB](https://polyfork.dev/cdn/medium-tank-65da6b.glb) · [module](https://polyfork.dev/cdn/medium-tank-65da6b.mjs) |

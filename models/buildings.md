@@ -1,6 +1,6 @@
 # Buildings
 
-523 free low-poly models. [All types](../README.md#browse-by-type)
+526 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](buildings-2.md)
 
@@ -150,6 +150,7 @@ Page **1** [2](buildings-2.md)
 | [Elf Workyard Shelter](https://polyfork.dev/asset/elf-workyard-shelter-3f589e) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,069 | [GLB](https://polyfork.dev/cdn/elf-workyard-shelter-3f589e.glb) · [module](https://polyfork.dev/cdn/elf-workyard-shelter-3f589e.mjs) |
 | [Emergency Entrance Block](https://polyfork.dev/asset/emergency-entrance-block-9e5caf) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 520 | [GLB](https://polyfork.dev/cdn/emergency-entrance-block-9e5caf.glb) · [module](https://polyfork.dev/cdn/emergency-entrance-block-9e5caf.mjs) |
 | [Engine Shed](https://polyfork.dev/asset/engine-shed-eff627) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 1,906 | [GLB](https://polyfork.dev/cdn/engine-shed-eff627.glb) · [module](https://polyfork.dev/cdn/engine-shed-eff627.mjs) |
+| [Entablature Run](https://polyfork.dev/asset/entablature-run-d0f84b) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,336 | [GLB](https://polyfork.dev/cdn/entablature-run-d0f84b.glb) · [module](https://polyfork.dev/cdn/entablature-run-d0f84b.mjs) |
 | [Entrance Canopy](https://polyfork.dev/asset/entrance-canopy-8378c5) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 824 | [GLB](https://polyfork.dev/cdn/entrance-canopy-8378c5.glb) · [module](https://polyfork.dev/cdn/entrance-canopy-8378c5.mjs) |
 | [Exterior Staircase Run](https://polyfork.dev/asset/exterior-staircase-run-4e34ea) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 1,020 | [GLB](https://polyfork.dev/cdn/exterior-staircase-run-4e34ea.glb) · [module](https://polyfork.dev/cdn/exterior-staircase-run-4e34ea.mjs) |
 | [Exterior Wall](https://polyfork.dev/asset/exterior-wall-1m-solid-eb2bbe) | [University](../kits/university-959b66.md) | 560 | [GLB](https://polyfork.dev/cdn/exterior-wall-1m-solid-eb2bbe.glb) · [module](https://polyfork.dev/cdn/exterior-wall-1m-solid-eb2bbe.mjs) |
@@ -439,6 +440,7 @@ Page **1** [2](buildings-2.md)
 | [Steel Frame Bay](https://polyfork.dev/asset/steel-frame-bay-91d3b6) | [Construction Site](../kits/construction-site-9e40b0.md) | 1,578 | [GLB](https://polyfork.dev/cdn/steel-frame-bay-91d3b6.glb) · [module](https://polyfork.dev/cdn/steel-frame-bay-91d3b6.mjs) |
 | [Stepped Lane Run](https://polyfork.dev/asset/stepped-lane-run-6b5fe6) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 1,436 | [GLB](https://polyfork.dev/cdn/stepped-lane-run-6b5fe6.glb) · [module](https://polyfork.dev/cdn/stepped-lane-run-6b5fe6.mjs) |
 | [Stilted Granary](https://polyfork.dev/asset/stilted-granary-3e7d7d) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,424 | [GLB](https://polyfork.dev/cdn/stilted-granary-3e7d7d.glb) · [module](https://polyfork.dev/cdn/stilted-granary-3e7d7d.mjs) |
+| [Stoa Run](https://polyfork.dev/asset/stoa-run-67d63f) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,402 | [GLB](https://polyfork.dev/cdn/stoa-run-67d63f.glb) · [module](https://polyfork.dev/cdn/stoa-run-67d63f.mjs) |
 | [Stone Chapel](https://polyfork.dev/asset/stone-chapel-03e774) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,949 | [GLB](https://polyfork.dev/cdn/stone-chapel-03e774.glb) · [module](https://polyfork.dev/cdn/stone-chapel-03e774.mjs) |
 | [Stone Farmhouse Billet](https://polyfork.dev/asset/stone-farmhouse-billet-2dbbf2) |  | 1,844 | [GLB](https://polyfork.dev/cdn/stone-farmhouse-billet-2dbbf2.glb) · [module](https://polyfork.dev/cdn/stone-farmhouse-billet-2dbbf2.mjs) |
 | [Stone Slipway](https://polyfork.dev/asset/stone-slipway-e1d232) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 944 | [GLB](https://polyfork.dev/cdn/stone-slipway-e1d232.glb) · [module](https://polyfork.dev/cdn/stone-slipway-e1d232.mjs) |
@@ -470,6 +472,7 @@ Page **1** [2](buildings-2.md)
 | [Thatched Cottage](https://polyfork.dev/asset/thatched-cottage-0e63f5) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,764 | [GLB](https://polyfork.dev/cdn/thatched-cottage-0e63f5.glb) · [module](https://polyfork.dev/cdn/thatched-cottage-0e63f5.mjs) |
 | [Theatre Seating Wedge](https://polyfork.dev/asset/theatre-seating-wedge-d9a0e9) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 2,407 | [GLB](https://polyfork.dev/cdn/theatre-seating-wedge-d9a0e9.glb) · [module](https://polyfork.dev/cdn/theatre-seating-wedge-d9a0e9.mjs) |
 | [Three-Storey Shophouse](https://polyfork.dev/asset/three-storey-shophouse-2f6378) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 1,146 | [GLB](https://polyfork.dev/cdn/three-storey-shophouse-2f6378.glb) · [module](https://polyfork.dev/cdn/three-storey-shophouse-2f6378.mjs) |
+| [Throne Dais Run](https://polyfork.dev/asset/throne-dais-run-bca310) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 844 | [GLB](https://polyfork.dev/cdn/throne-dais-run-bca310.glb) · [module](https://polyfork.dev/cdn/throne-dais-run-bca310.mjs) |
 | [Ticket Booth](https://polyfork.dev/asset/ticket-booth-d127f8) | [Stadium](../kits/stadium-5db167.md) | 1,132 | [GLB](https://polyfork.dev/cdn/ticket-booth-d127f8.glb) · [module](https://polyfork.dev/cdn/ticket-booth-d127f8.mjs) |
 | [Tiered Bell Tower](https://polyfork.dev/asset/tiered-bell-tower-e1b706) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 1,512 | [GLB](https://polyfork.dev/cdn/tiered-bell-tower-e1b706.glb) · [module](https://polyfork.dev/cdn/tiered-bell-tower-e1b706.mjs) |
 | [Tiered Pagoda](https://polyfork.dev/asset/tiered-pagoda-f4ade0) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 1,424 | [GLB](https://polyfork.dev/cdn/tiered-pagoda-f4ade0.glb) · [module](https://polyfork.dev/cdn/tiered-pagoda-f4ade0.mjs) |
@@ -503,7 +506,4 @@ Page **1** [2](buildings-2.md)
 | [Vertical Farm Tower](https://polyfork.dev/asset/vertical-farm-tower-77d887) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 860 | [GLB](https://polyfork.dev/cdn/vertical-farm-tower-77d887.glb) · [module](https://polyfork.dev/cdn/vertical-farm-tower-77d887.mjs) |
 | [Village Gatehouse](https://polyfork.dev/asset/village-gatehouse-181a9e) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,628 | [GLB](https://polyfork.dev/cdn/village-gatehouse-181a9e.glb) · [module](https://polyfork.dev/cdn/village-gatehouse-181a9e.mjs) |
 | [Village Shopfront](https://polyfork.dev/asset/village-shopfront-d3088e) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 2,208 | [GLB](https://polyfork.dev/cdn/village-shopfront-d3088e.glb) · [module](https://polyfork.dev/cdn/village-shopfront-d3088e.mjs) |
-| [Village Tavern](https://polyfork.dev/asset/village-tavern-4e94e3) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,996 | [GLB](https://polyfork.dev/cdn/village-tavern-4e94e3.glb) · [module](https://polyfork.dev/cdn/village-tavern-4e94e3.mjs) |
-| [Vine Pergola Run](https://polyfork.dev/asset/vine-pergola-run-6e5929) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 3,270 | [GLB](https://polyfork.dev/cdn/vine-pergola-run-6e5929.glb) · [module](https://polyfork.dev/cdn/vine-pergola-run-6e5929.mjs) |
-| [Wall Bench Spine](https://polyfork.dev/asset/wall-bench-spine-8c30d2) | [Research Lab](../kits/research-lab-9b9b5d.md) | 704 | [GLB](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.glb) · [module](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.mjs) |
 Page **1** [2](buildings-2.md)
