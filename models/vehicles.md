@@ -1,6 +1,6 @@
 # Vehicles
 
-244 free low-poly models. [All types](../README.md#browse-by-type)
+247 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -17,6 +17,7 @@
 | [Army Supply Cart](https://polyfork.dev/asset/army-supply-cart-8cc498) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,364 | [GLB](https://polyfork.dev/cdn/army-supply-cart-8cc498.glb) · [module](https://polyfork.dev/cdn/army-supply-cart-8cc498.mjs) |
 | [Articulated Dump Truck](https://polyfork.dev/asset/articulated-dump-truck-ee50f3) | [Construction Site](../kits/construction-site-9e40b0.md) | 3,078 | [GLB](https://polyfork.dev/cdn/articulated-dump-truck-ee50f3.glb) · [module](https://polyfork.dev/cdn/articulated-dump-truck-ee50f3.mjs) |
 | [Articulated Transit Bus](https://polyfork.dev/asset/articulated-transit-bus-6be725) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 2,578 | [GLB](https://polyfork.dev/cdn/articulated-transit-bus-6be725.glb) · [module](https://polyfork.dev/cdn/articulated-transit-bus-6be725.mjs) |
+| [Autonomous Mobile Robot](https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 1,870 | [GLB](https://polyfork.dev/cdn/autonomous-mobile-robot-0d4a64.glb) · [module](https://polyfork.dev/cdn/autonomous-mobile-robot-0d4a64.mjs) |
 | [Aviation Fuel Tanker Truck](https://polyfork.dev/asset/aviation-fuel-tanker-truck-37ed29) | [Airport](../kits/airport-43b137.md) | 3,359 | [GLB](https://polyfork.dev/cdn/aviation-fuel-tanker-truck-37ed29.glb) · [module](https://polyfork.dev/cdn/aviation-fuel-tanker-truck-37ed29.mjs) |
 | [Backhoe Loader](https://polyfork.dev/asset/backhoe-loader-66dccb) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,980 | [GLB](https://polyfork.dev/cdn/backhoe-loader-66dccb.glb) · [module](https://polyfork.dev/cdn/backhoe-loader-66dccb.mjs) |
 | [Baggage Cart](https://polyfork.dev/asset/baggage-cart-b1bb82) | [Airport](../kits/airport-43b137.md) | 2,348 | [GLB](https://polyfork.dev/cdn/baggage-cart-b1bb82.glb) · [module](https://polyfork.dev/cdn/baggage-cart-b1bb82.mjs) |
@@ -69,6 +70,7 @@
 | [Covered Goods Van](https://polyfork.dev/asset/covered-goods-van-34fce3) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,192 | [GLB](https://polyfork.dev/cdn/covered-goods-van-34fce3.glb) · [module](https://polyfork.dev/cdn/covered-goods-van-34fce3.mjs) |
 | [Crawler Bulldozer](https://polyfork.dev/asset/crawler-bulldozer-b851fb) | [Construction Site](../kits/construction-site-9e40b0.md) | 3,586 | [GLB](https://polyfork.dev/cdn/crawler-bulldozer-b851fb.glb) · [module](https://polyfork.dev/cdn/crawler-bulldozer-b851fb.mjs) |
 | [Crew Minivan](https://polyfork.dev/asset/crew-minivan-2ed5f1) | [Airport](../kits/airport-43b137.md) | 3,617 | [GLB](https://polyfork.dev/cdn/crew-minivan-2ed5f1.glb) · [module](https://polyfork.dev/cdn/crew-minivan-2ed5f1.mjs) |
+| [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 3,288 | [GLB](https://polyfork.dev/cdn/curtain-sider-trailer-b990da.glb) · [module](https://polyfork.dev/cdn/curtain-sider-trailer-b990da.mjs) |
 | [Daihachiguruma Hand Cart](https://polyfork.dev/asset/daihachiguruma-hand-cart-c026f3) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 1,796 | [GLB](https://polyfork.dev/cdn/daihachiguruma-hand-cart-c026f3.glb) · [module](https://polyfork.dev/cdn/daihachiguruma-hand-cart-c026f3.mjs) |
 | [De-Icing Truck](https://polyfork.dev/asset/de-icing-truck-36f09e) | [Airport](../kits/airport-43b137.md) | 2,741 | [GLB](https://polyfork.dev/cdn/de-icing-truck-36f09e.glb) · [module](https://polyfork.dev/cdn/de-icing-truck-36f09e.mjs) |
 | [Delivery Moped](https://polyfork.dev/asset/delivery-moped-1aa2ce) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 1,752 | [GLB](https://polyfork.dev/cdn/delivery-moped-1aa2ce.glb) · [module](https://polyfork.dev/cdn/delivery-moped-1aa2ce.mjs) |
@@ -131,6 +133,7 @@
 | [Manual Pallet Jack](https://polyfork.dev/asset/manual-pallet-jack-1a842e) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 2,230 | [GLB](https://polyfork.dev/cdn/manual-pallet-jack-1a842e.glb) · [module](https://polyfork.dev/cdn/manual-pallet-jack-1a842e.mjs) |
 | [Marigold Pickup](https://polyfork.dev/asset/marigold-pickup-f4b6f9) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,770 | [GLB](https://polyfork.dev/cdn/marigold-pickup-f4b6f9.glb) · [module](https://polyfork.dev/cdn/marigold-pickup-f4b6f9.mjs) |
 | [Medium Tank](https://polyfork.dev/asset/medium-tank-65da6b) |  | 2,534 | [GLB](https://polyfork.dev/cdn/medium-tank-65da6b.glb) · [module](https://polyfork.dev/cdn/medium-tank-65da6b.mjs) |
+| [Messenger's Bicycle](https://polyfork.dev/asset/messenger-s-bicycle-a28c27) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,690 | [GLB](https://polyfork.dev/cdn/messenger-s-bicycle-a28c27.glb) · [module](https://polyfork.dev/cdn/messenger-s-bicycle-a28c27.mjs) |
 | [Military Cargo Truck](https://polyfork.dev/asset/military-cargo-truck-652f66) |  | 2,284 | [GLB](https://polyfork.dev/cdn/military-cargo-truck-652f66.glb) · [module](https://polyfork.dev/cdn/military-cargo-truck-652f66.mjs) |
 | [Mine Cart](https://polyfork.dev/asset/mine-cart-21d7f0) | [Frontier Town](../kits/frontier-town-a0085b.md) | 2,187 | [GLB](https://polyfork.dev/cdn/mine-cart-21d7f0.glb) · [module](https://polyfork.dev/cdn/mine-cart-21d7f0.mjs) |
 | [Mini Excavator](https://polyfork.dev/asset/mini-excavator-cbe1ae) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,586 | [GLB](https://polyfork.dev/cdn/mini-excavator-cbe1ae.glb) · [module](https://polyfork.dev/cdn/mini-excavator-cbe1ae.mjs) |

@@ -1,6 +1,6 @@
 # Animals
 
-313 free low-poly models. [All types](../README.md#browse-by-type)
+320 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -11,6 +11,7 @@
 | [Angler one](https://polyfork.dev/asset/angler-one-base) |  | 4,994 | [GLB](https://polyfork.dev/cdn/angler-one-base.glb) · [module](https://polyfork.dev/cdn/angler-one-base.mjs) |
 | [Ankylosaurus](https://polyfork.dev/asset/ankylosaurus-base) |  | 3,947 | [GLB](https://polyfork.dev/cdn/ankylosaurus-base.glb) · [module](https://polyfork.dev/cdn/ankylosaurus-base.mjs) |
 | [Ant queen](https://polyfork.dev/asset/ant-queen-base) |  | 2,548 | [GLB](https://polyfork.dev/cdn/ant-queen-base.glb) · [module](https://polyfork.dev/cdn/ant-queen-base.mjs) |
+| [Apollo](https://polyfork.dev/asset/apollo-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/apollo-base.glb) · [module](https://polyfork.dev/cdn/apollo-base.mjs) |
 | [Arthropleura](https://polyfork.dev/asset/arthropleura-base) |  | 3,454 | [GLB](https://polyfork.dev/cdn/arthropleura-base.glb) · [module](https://polyfork.dev/cdn/arthropleura-base.mjs) |
 | [Arthropleura Giant Millipede](https://polyfork.dev/asset/arthropleura-giant-millipede-7ade0b) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 3,454 | [GLB](https://polyfork.dev/cdn/arthropleura-giant-millipede-7ade0b.glb) · [module](https://polyfork.dev/cdn/arthropleura-giant-millipede-7ade0b.mjs) |
 | [Ashen assassin](https://polyfork.dev/asset/ashen-assassin-base) |  | 4,874 | [GLB](https://polyfork.dev/cdn/ashen-assassin-base.glb) · [module](https://polyfork.dev/cdn/ashen-assassin-base.mjs) |
@@ -51,6 +52,7 @@
 | [Cat](https://polyfork.dev/asset/cat-base) |  | 1,966 | [GLB](https://polyfork.dev/cdn/cat-base.glb) · [module](https://polyfork.dev/cdn/cat-base.mjs) |
 | [Cathedral angel](https://polyfork.dev/asset/cathedral-angel-base) |  | 4,944 | [GLB](https://polyfork.dev/cdn/cathedral-angel-base.glb) · [module](https://polyfork.dev/cdn/cathedral-angel-base.mjs) |
 | [Cathedral statue](https://polyfork.dev/asset/cathedral-statue-base) |  | 4,939 | [GLB](https://polyfork.dev/cdn/cathedral-statue-base.glb) · [module](https://polyfork.dev/cdn/cathedral-statue-base.mjs) |
+| [Centaur](https://polyfork.dev/asset/centaur-base) |  | 4,544 | [GLB](https://polyfork.dev/cdn/centaur-base.glb) · [module](https://polyfork.dev/cdn/centaur-base.mjs) |
 | [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,982 | [GLB](https://polyfork.dev/cdn/fire-cultist-05e52e.glb) · [module](https://polyfork.dev/cdn/fire-cultist-05e52e.mjs) |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 3,106 | [GLB](https://polyfork.dev/cdn/chestnut-cavalry-horse-d12395.glb) · [module](https://polyfork.dev/cdn/chestnut-cavalry-horse-d12395.mjs) |
 | [Chicken](https://polyfork.dev/asset/chicken-base) |  | 2,836 | [GLB](https://polyfork.dev/cdn/chicken-base.glb) · [module](https://polyfork.dev/cdn/chicken-base.mjs) |
@@ -157,6 +159,7 @@
 | [Hooded staff acolyte](https://polyfork.dev/asset/hooded-staff-acolyte-base) |  | 4,674 | [GLB](https://polyfork.dev/cdn/hooded-staff-acolyte-base.glb) · [module](https://polyfork.dev/cdn/hooded-staff-acolyte-base.mjs) |
 | [Hook-Handed Swamp Butcher](https://polyfork.dev/asset/swamp-butcher-base) |  | 4,997 | [GLB](https://polyfork.dev/cdn/swamp-butcher-base.glb) · [module](https://polyfork.dev/cdn/swamp-butcher-base.mjs) |
 | [Horse](https://polyfork.dev/asset/horse-base) |  | 2,096 | [GLB](https://polyfork.dev/cdn/horse-base.glb) · [module](https://polyfork.dev/cdn/horse-base.mjs) |
+| [Horse Archer](https://polyfork.dev/asset/horse-archer-44924e) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,991 | [GLB](https://polyfork.dev/cdn/horse-archer-44924e.glb) · [module](https://polyfork.dev/cdn/horse-archer-44924e.mjs) |
 | [Human assassin](https://polyfork.dev/asset/human-assassin-base) |  | 5,485 | [GLB](https://polyfork.dev/cdn/human-assassin-base.glb) · [module](https://polyfork.dev/cdn/human-assassin-base.mjs) |
 | [Human knight](https://polyfork.dev/asset/human-knight-base) |  | 6,374 | [GLB](https://polyfork.dev/cdn/human-knight-base.glb) · [module](https://polyfork.dev/cdn/human-knight-base.mjs) |
 | [Human mage](https://polyfork.dev/asset/human-mage-base) |  | 5,480 | [GLB](https://polyfork.dev/cdn/human-mage-base.glb) · [module](https://polyfork.dev/cdn/human-mage-base.mjs) |
@@ -178,10 +181,12 @@
 | [Living Cathedral Statue](https://polyfork.dev/asset/cathedral-statue-36eaad) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,939 | [GLB](https://polyfork.dev/cdn/cathedral-statue-36eaad.glb) · [module](https://polyfork.dev/cdn/cathedral-statue-36eaad.mjs) |
 | [Lure-Headed Angler](https://polyfork.dev/asset/angler-one-e18fde) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,994 | [GLB](https://polyfork.dev/cdn/angler-one-e18fde.glb) · [module](https://polyfork.dev/cdn/angler-one-e18fde.mjs) |
 | [Magma-Cracked Goblin](https://polyfork.dev/asset/magma-goblin-base) |  | 4,929 | [GLB](https://polyfork.dev/cdn/magma-goblin-base.glb) · [module](https://polyfork.dev/cdn/magma-goblin-base.mjs) |
+| [Makeup artist](https://polyfork.dev/asset/makeup-artist-base) |  | 4,480 | [GLB](https://polyfork.dev/cdn/makeup-artist-base.glb) · [module](https://polyfork.dev/cdn/makeup-artist-base.mjs) |
 | [Mandarin dragonet](https://polyfork.dev/asset/mandarin-dragonet-base) |  | 3,892 | [GLB](https://polyfork.dev/cdn/mandarin-dragonet-base.glb) · [module](https://polyfork.dev/cdn/mandarin-dragonet-base.mjs) |
 | [Mantis shrimp](https://polyfork.dev/asset/mantis-shrimp-base) |  | 2,977 | [GLB](https://polyfork.dev/cdn/mantis-shrimp-base.glb) · [module](https://polyfork.dev/cdn/mantis-shrimp-base.mjs) |
 | [Masked Plague Nurse](https://polyfork.dev/asset/hospital-nurse-base) |  | 4,956 | [GLB](https://polyfork.dev/cdn/hospital-nurse-base.glb) · [module](https://polyfork.dev/cdn/hospital-nurse-base.mjs) |
 | [Meadow grasshopper](https://polyfork.dev/asset/meadow-grasshopper-base) |  | 2,978 | [GLB](https://polyfork.dev/cdn/meadow-grasshopper-base.glb) · [module](https://polyfork.dev/cdn/meadow-grasshopper-base.mjs) |
+| [Minotaur](https://polyfork.dev/asset/minotaur-base) |  | 4,955 | [GLB](https://polyfork.dev/cdn/minotaur-base.glb) · [module](https://polyfork.dev/cdn/minotaur-base.mjs) |
 | [Mirwen, the Bark-Grown Healer](https://polyfork.dev/asset/mirwen-base) |  | 4,985 | [GLB](https://polyfork.dev/cdn/mirwen-base.glb) · [module](https://polyfork.dev/cdn/mirwen-base.mjs) |
 | [Mist-Bound Sea Ghost](https://polyfork.dev/asset/sea-ghost-base) |  | 4,875 | [GLB](https://polyfork.dev/cdn/sea-ghost-base.glb) · [module](https://polyfork.dev/cdn/sea-ghost-base.mjs) |
 | [Moon Jellyfish](https://polyfork.dev/asset/moon-jellyfish-0fa43c) | [Coral Reef](../kits/coral-reef-a7128a.md) | 3,500 | [GLB](https://polyfork.dev/cdn/moon-jellyfish-0fa43c.glb) · [module](https://polyfork.dev/cdn/moon-jellyfish-0fa43c.mjs) |
@@ -192,6 +197,8 @@
 | [Mushroom druid](https://polyfork.dev/asset/mushroom-druid-base) |  | 4,986 | [GLB](https://polyfork.dev/cdn/mushroom-druid-base.glb) · [module](https://polyfork.dev/cdn/mushroom-druid-base.mjs) |
 | [Mushroom-Capped Oracle](https://polyfork.dev/asset/mushroom-druid-def610) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,986 | [GLB](https://polyfork.dev/cdn/mushroom-druid-def610.glb) · [module](https://polyfork.dev/cdn/mushroom-druid-def610.mjs) |
 | [Nail-Haloed Martyr](https://polyfork.dev/asset/shrouded-martyr-base) |  | 4,946 | [GLB](https://polyfork.dev/cdn/shrouded-martyr-base.glb) · [module](https://polyfork.dev/cdn/shrouded-martyr-base.mjs) |
+| [Net mending fisherman](https://polyfork.dev/asset/net-mending-fisherman-base) |  | 4,985 | [GLB](https://polyfork.dev/cdn/net-mending-fisherman-base.glb) · [module](https://polyfork.dev/cdn/net-mending-fisherman-base.mjs) |
+| [Net-Mending Fisherman](https://polyfork.dev/asset/net-mending-fisherman-61e18f) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 4,985 | [GLB](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.glb) · [module](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.mjs) |
 | [Octopus](https://polyfork.dev/asset/octopus-base) |  | 3,936 | [GLB](https://polyfork.dev/cdn/octopus-base.glb) · [module](https://polyfork.dev/cdn/octopus-base.mjs) |
 | [Older woman with a basket](https://polyfork.dev/asset/older-woman-with-a-basket-base) |  | 4,975 | [GLB](https://polyfork.dev/cdn/older-woman-with-a-basket-base.glb) · [module](https://polyfork.dev/cdn/older-woman-with-a-basket-base.mjs) |
 | [One-Eyed Seal Judge](https://polyfork.dev/asset/order-judge-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/order-judge-base.glb) · [module](https://polyfork.dev/cdn/order-judge-base.mjs) |

@@ -1,11 +1,25 @@
 # Props
 
-2,332 free low-poly models. [All types](../README.md#browse-by-type)
+2,348 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Table Menu Holder](https://polyfork.dev/asset/table-menu-holder-1a61dc) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 216 | [GLB](https://polyfork.dev/cdn/table-menu-holder-1a61dc.glb) · [module](https://polyfork.dev/cdn/table-menu-holder-1a61dc.mjs) |
+| [Taca-Taca](https://polyfork.dev/asset/taca-taca-616f6a) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 950 | [GLB](https://polyfork.dev/cdn/taca-taca-616f6a.glb) · [module](https://polyfork.dev/cdn/taca-taca-616f6a.mjs) |
+| [Tackle Box](https://polyfork.dev/asset/tackle-box-efd0ee) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 810 | [GLB](https://polyfork.dev/cdn/tackle-box-efd0ee.glb) · [module](https://polyfork.dev/cdn/tackle-box-efd0ee.mjs) |
+| [Tackle Dummy](https://polyfork.dev/asset/tackle-dummy-06aba2) | [Stadium](../kits/stadium-5db167.md) | 584 | [GLB](https://polyfork.dev/cdn/tackle-dummy-06aba2.glb) · [module](https://polyfork.dev/cdn/tackle-dummy-06aba2.mjs) |
+| [Tactics Board](https://polyfork.dev/asset/tactics-board-21cfd2) | [Stadium](../kits/stadium-5db167.md) | 597 | [GLB](https://polyfork.dev/cdn/tactics-board-21cfd2.glb) · [module](https://polyfork.dev/cdn/tactics-board-21cfd2.mjs) |
+| [Taheta Stone Basin](https://polyfork.dev/asset/taheta-stone-basin-336021) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 742 | [GLB](https://polyfork.dev/cdn/taheta-stone-basin-336021.glb) · [module](https://polyfork.dev/cdn/taheta-stone-basin-336021.mjs) |
+| [Taihu Scholar Rock](https://polyfork.dev/asset/taihu-scholar-rock-ccc7d3) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 802 | [GLB](https://polyfork.dev/cdn/taihu-scholar-rock-ccc7d3.glb) · [module](https://polyfork.dev/cdn/taihu-scholar-rock-ccc7d3.mjs) |
+| [Takeaway Coffee Cup](https://polyfork.dev/asset/takeaway-coffee-cup-1fd6dd) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 381 | [GLB](https://polyfork.dev/cdn/takeaway-coffee-cup-1fd6dd.glb) · [module](https://polyfork.dev/cdn/takeaway-coffee-cup-1fd6dd.mjs) |
+| [Takegaki Bamboo Fence](https://polyfork.dev/asset/takegaki-bamboo-fence-c6718b) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 656 | [GLB](https://polyfork.dev/cdn/takegaki-bamboo-fence-c6718b.glb) · [module](https://polyfork.dev/cdn/takegaki-bamboo-fence-c6718b.mjs) |
+| [Talisman](https://polyfork.dev/asset/talisman-10123f) |  | 718 | [GLB](https://polyfork.dev/cdn/talisman-10123f.glb) · [module](https://polyfork.dev/cdn/talisman-10123f.mjs) |
+| [Tall Bronze Brazier](https://polyfork.dev/asset/tall-bronze-brazier-3eaba8) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 903 | [GLB](https://polyfork.dev/cdn/tall-bronze-brazier-3eaba8.glb) · [module](https://polyfork.dev/cdn/tall-bronze-brazier-3eaba8.mjs) |
+| [Tall Pine Tree](https://polyfork.dev/asset/tall-pine-tree-ab4108) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 350 | [GLB](https://polyfork.dev/cdn/tall-pine-tree-ab4108.glb) · [module](https://polyfork.dev/cdn/tall-pine-tree-ab4108.mjs) |
+| [Tam-Tam Gong](https://polyfork.dev/asset/tam-tam-gong-dd318c) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 668 | [GLB](https://polyfork.dev/cdn/tam-tam-gong-dd318c.glb) · [module](https://polyfork.dev/cdn/tam-tam-gong-dd318c.mjs) |
+| [Tamarisk Bush](https://polyfork.dev/asset/tamarisk-bush-ba4337) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 748 | [GLB](https://polyfork.dev/cdn/tamarisk-bush-ba4337.glb) · [module](https://polyfork.dev/cdn/tamarisk-bush-ba4337.mjs) |
 | [Tambour Storage Cupboard](https://polyfork.dev/asset/tambour-storage-cupboard-cebe40) | [Office](../kits/office-794453.md) | 312 | [GLB](https://polyfork.dev/cdn/tambour-storage-cupboard-cebe40.glb) · [module](https://polyfork.dev/cdn/tambour-storage-cupboard-cebe40.mjs) |
 | [Tanegashima Matchlock](https://polyfork.dev/asset/tanegashima-matchlock-7d21b2) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 838 | [GLB](https://polyfork.dev/cdn/tanegashima-matchlock-7d21b2.glb) · [module](https://polyfork.dev/cdn/tanegashima-matchlock-7d21b2.mjs) |
 | [Tangata Manu Figure](https://polyfork.dev/asset/tangata-manu-figure-be4fad) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 866 | [GLB](https://polyfork.dev/cdn/tangata-manu-figure-be4fad.glb) · [module](https://polyfork.dev/cdn/tangata-manu-figure-be4fad.mjs) |
@@ -30,6 +44,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Teeter Totter](https://polyfork.dev/asset/teeter-totter-ee9c62) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 548 | [GLB](https://polyfork.dev/cdn/teeter-totter-ee9c62.glb) · [module](https://polyfork.dev/cdn/teeter-totter-ee9c62.mjs) |
 | [Telegraph Pole Line](https://polyfork.dev/asset/telegraph-pole-line-95e382) | [Frontier Town](../kits/frontier-town-a0085b.md) | 566 | [GLB](https://polyfork.dev/cdn/telegraph-pole-line-95e382.glb) · [module](https://polyfork.dev/cdn/telegraph-pole-line-95e382.mjs) |
 | [Teleport Arc](https://polyfork.dev/asset/teleport-arc-adfed4) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 829 | [GLB](https://polyfork.dev/cdn/teleport-arc-adfed4.glb) · [module](https://polyfork.dev/cdn/teleport-arc-adfed4.mjs) |
+| [Telescopic Trailer Loading Conveyor](https://polyfork.dev/asset/telescopic-trailer-loading-conveyor-2c4566) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 588 | [GLB](https://polyfork.dev/cdn/telescopic-trailer-loading-conveyor-2c4566.glb) · [module](https://polyfork.dev/cdn/telescopic-trailer-loading-conveyor-2c4566.mjs) |
 | [Temporary Traffic Light](https://polyfork.dev/asset/temporary-traffic-light-04c866) | [Construction Site](../kits/construction-site-9e40b0.md) | 872 | [GLB](https://polyfork.dev/cdn/temporary-traffic-light-04c866.glb) · [module](https://polyfork.dev/cdn/temporary-traffic-light-04c866.mjs) |
 | [Terminal Escalator](https://polyfork.dev/asset/terminal-escalator-b80f37) | [Airport](../kits/airport-43b137.md) | 695 | [GLB](https://polyfork.dev/cdn/terminal-escalator-b80f37.glb) · [module](https://polyfork.dev/cdn/terminal-escalator-b80f37.mjs) |
 | [Terminal Floor Tile](https://polyfork.dev/asset/terminal-floor-tile-d863d6) | [Airport](../kits/airport-43b137.md) | 536 | [GLB](https://polyfork.dev/cdn/terminal-floor-tile-d863d6.glb) · [module](https://polyfork.dev/cdn/terminal-floor-tile-d863d6.mjs) |
@@ -219,6 +234,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [War Drum On Stand](https://polyfork.dev/asset/war-drum-on-stand-cbb91a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 636 | [GLB](https://polyfork.dev/cdn/war-drum-on-stand-cbb91a.glb) · [module](https://polyfork.dev/cdn/war-drum-on-stand-cbb91a.mjs) |
 | [War Hammer](https://polyfork.dev/asset/war-hammer-656ffd) |  | 712 | [GLB](https://polyfork.dev/cdn/war-hammer-656ffd.glb) · [module](https://polyfork.dev/cdn/war-hammer-656ffd.mjs) |
 | [War Pick](https://polyfork.dev/asset/war-pick-4cd4eb) |  | 548 | [GLB](https://polyfork.dev/cdn/war-pick-4cd4eb.glb) · [module](https://polyfork.dev/cdn/war-pick-4cd4eb.mjs) |
+| [War Trophy](https://polyfork.dev/asset/war-trophy-ec1dba) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,340 | [GLB](https://polyfork.dev/cdn/war-trophy-ec1dba.glb) · [module](https://polyfork.dev/cdn/war-trophy-ec1dba.mjs) |
 | [Wardrobe](https://polyfork.dev/asset/wardrobe-f3b2f2) | [Open Plan](../kits/open-plan-b2ebd3.md) | 364 | [GLB](https://polyfork.dev/cdn/wardrobe-f3b2f2.glb) · [module](https://polyfork.dev/cdn/wardrobe-f3b2f2.mjs) |
 | [Wash Bottle Set](https://polyfork.dev/asset/wash-bottle-set-88f3aa) | [Research Lab](../kits/research-lab-9b9b5d.md) | 669 | [GLB](https://polyfork.dev/cdn/wash-bottle-set-88f3aa.glb) · [module](https://polyfork.dev/cdn/wash-bottle-set-88f3aa.mjs) |
 | [Washing line](https://polyfork.dev/asset/washing-line-06b44e) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 776 | [GLB](https://polyfork.dev/cdn/washing-line-06b44e.glb) · [module](https://polyfork.dev/cdn/washing-line-06b44e.mjs) |
