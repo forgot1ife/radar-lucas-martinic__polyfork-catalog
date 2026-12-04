@@ -1,11 +1,12 @@
 # Props
 
-2,348 free low-poly models. [All types](../README.md#browse-by-type)
+2,355 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,190 | [GLB](https://polyfork.dev/cdn/1970s-daylight-discharge-lamp-4113bd.glb) · [module](https://polyfork.dev/cdn/1970s-daylight-discharge-lamp-4113bd.mjs) |
 | [35 mm Reflex Camera on Tripod](https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,076 | [GLB](https://polyfork.dev/cdn/35-mm-reflex-camera-dc12e7.glb) · [module](https://polyfork.dev/cdn/35-mm-reflex-camera-dc12e7.mjs) |
 | [A-Frame Cut Tree Rack](https://polyfork.dev/asset/a-frame-cut-tree-7bb743) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 742 | [GLB](https://polyfork.dev/cdn/a-frame-cut-tree-7bb743.glb) · [module](https://polyfork.dev/cdn/a-frame-cut-tree-7bb743.mjs) |
 | [Abandoned Shopping Trolley](https://polyfork.dev/asset/abandoned-shopping-trolley-3de6cb) | [Skatepark kit](../kits/skatepark-0922a9.md) | 889 | [GLB](https://polyfork.dev/cdn/abandoned-shopping-trolley-3de6cb.glb) · [module](https://polyfork.dev/cdn/abandoned-shopping-trolley-3de6cb.mjs) |
@@ -191,6 +192,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Blackjack Table](https://polyfork.dev/asset/blackjack-table-6794fe) | [Hotel Casino kit](../kits/casino-3dd029.md) | 741 | [GLB](https://polyfork.dev/cdn/blackjack-table-6794fe.glb) · [module](https://polyfork.dev/cdn/blackjack-table-6794fe.mjs) |
 | [Blackout Lamp Post](https://polyfork.dev/asset/blackout-lamp-post-3af3ca) |  | 360 | [GLB](https://polyfork.dev/cdn/blackout-lamp-post-3af3ca.glb) · [module](https://polyfork.dev/cdn/blackout-lamp-post-3af3ca.mjs) |
 | [Bleacher Stand Run](https://polyfork.dev/asset/bleacher-stand-run-1627c2) | [University](../kits/university-959b66.md) | 341 | [GLB](https://polyfork.dev/cdn/bleacher-stand-run-1627c2.glb) · [module](https://polyfork.dev/cdn/bleacher-stand-run-1627c2.mjs) |
+| [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,145 | [GLB](https://polyfork.dev/cdn/blimped-studio-camera-88ac7e.glb) · [module](https://polyfork.dev/cdn/blimped-studio-camera-88ac7e.mjs) |
 | [Blocking Sled](https://polyfork.dev/asset/blocking-sled-d83edd) | [Stadium](../kits/stadium-5db167.md) | 720 | [GLB](https://polyfork.dev/cdn/blocking-sled-d83edd.glb) · [module](https://polyfork.dev/cdn/blocking-sled-d83edd.mjs) |
 | [Blond Oak Sump Cabinet](https://polyfork.dev/asset/blond-oak-sump-cabinet-4d3d2f) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 286 | [GLB](https://polyfork.dev/cdn/blond-oak-sump-cabinet-4d3d2f.glb) · [module](https://polyfork.dev/cdn/blond-oak-sump-cabinet-4d3d2f.mjs) |
 | [Blowgun](https://polyfork.dev/asset/blowgun-9bcd91) |  | 712 | [GLB](https://polyfork.dev/cdn/blowgun-9bcd91.glb) · [module](https://polyfork.dev/cdn/blowgun-9bcd91.mjs) |
@@ -504,6 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 550 | [GLB](https://polyfork.dev/cdn/cordwood-pile-b5229b.glb) · [module](https://polyfork.dev/cdn/cordwood-pile-b5229b.mjs) |
 | [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 672 | [GLB](https://polyfork.dev/cdn/core-drill-rig-3b355e.glb) · [module](https://polyfork.dev/cdn/core-drill-rig-3b355e.mjs) |
 | [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/core-rulebook-4aedc7.glb) · [module](https://polyfork.dev/cdn/core-rulebook-4aedc7.mjs) |
-| [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 729 | [GLB](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.glb) · [module](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.mjs) |
-| [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 690 | [GLB](https://polyfork.dev/cdn/corn-crop-b71f2f.glb) · [module](https://polyfork.dev/cdn/corn-crop-b71f2f.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

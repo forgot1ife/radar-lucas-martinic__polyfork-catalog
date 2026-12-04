@@ -1,11 +1,18 @@
 # Props
 
-2,348 free low-poly models. [All types](../README.md#browse-by-type)
+2,355 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Table Candle Lantern](https://polyfork.dev/asset/table-candle-lantern-a7b5af) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 442 | [GLB](https://polyfork.dev/cdn/table-candle-lantern-a7b5af.glb) · [module](https://polyfork.dev/cdn/table-candle-lantern-a7b5af.mjs) |
+| [Table Coral](https://polyfork.dev/asset/table-coral-193fa6) | [Coral Reef](../kits/coral-reef-a7128a.md) | 396 | [GLB](https://polyfork.dev/cdn/table-coral-193fa6.glb) · [module](https://polyfork.dev/cdn/table-coral-193fa6.mjs) |
+| [Table Game Chair](https://polyfork.dev/asset/table-game-chair-ffa6c1) | [Hotel Casino kit](../kits/casino-3dd029.md) | 848 | [GLB](https://polyfork.dev/cdn/table-game-chair-ffa6c1.glb) · [module](https://polyfork.dev/cdn/table-game-chair-ffa6c1.mjs) |
+| [Table Game Pendant Lamp](https://polyfork.dev/asset/table-game-pendant-lamp-587680) | [Hotel Casino kit](../kits/casino-3dd029.md) | 428 | [GLB](https://polyfork.dev/cdn/table-game-pendant-lamp-587680.glb) · [module](https://polyfork.dev/cdn/table-game-pendant-lamp-587680.mjs) |
+| [Table Herb Pot](https://polyfork.dev/asset/table-herb-pot-3c0cf4) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 672 | [GLB](https://polyfork.dev/cdn/table-herb-pot-3c0cf4.glb) · [module](https://polyfork.dev/cdn/table-herb-pot-3c0cf4.mjs) |
+| [Table Lamp](https://polyfork.dev/asset/table-lamp-e25998) | [Open Plan](../kits/open-plan-b2ebd3.md) | 522 | [GLB](https://polyfork.dev/cdn/table-lamp-e25998.glb) · [module](https://polyfork.dev/cdn/table-lamp-e25998.mjs) |
+| [Table Limit Sign](https://polyfork.dev/asset/table-limit-sign-174e5c) | [Hotel Casino kit](../kits/casino-3dd029.md) | 772 | [GLB](https://polyfork.dev/cdn/table-limit-sign-174e5c.glb) · [module](https://polyfork.dev/cdn/table-limit-sign-174e5c.mjs) |
 | [Table Menu Holder](https://polyfork.dev/asset/table-menu-holder-1a61dc) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 216 | [GLB](https://polyfork.dev/cdn/table-menu-holder-1a61dc.glb) · [module](https://polyfork.dev/cdn/table-menu-holder-1a61dc.mjs) |
 | [Taca-Taca](https://polyfork.dev/asset/taca-taca-616f6a) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 950 | [GLB](https://polyfork.dev/cdn/taca-taca-616f6a.glb) · [module](https://polyfork.dev/cdn/taca-taca-616f6a.mjs) |
 | [Tackle Box](https://polyfork.dev/asset/tackle-box-efd0ee) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 810 | [GLB](https://polyfork.dev/cdn/tackle-box-efd0ee.glb) · [module](https://polyfork.dev/cdn/tackle-box-efd0ee.mjs) |
@@ -347,7 +354,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Yard Hardstanding Tile](https://polyfork.dev/asset/yard-hardstanding-tile-2afb6a) |  | 28 | [GLB](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.glb) · [module](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.mjs) |
 | [Yard Sign](https://polyfork.dev/asset/yard-sign-f1882f) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 330 | [GLB](https://polyfork.dev/cdn/yard-sign-f1882f.glb) · [module](https://polyfork.dev/cdn/yard-sign-f1882f.mjs) |
 | [Yari Spear](https://polyfork.dev/asset/yari-spear-e72c1f) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 486 | [GLB](https://polyfork.dev/cdn/yari-spear-e72c1f.glb) · [module](https://polyfork.dev/cdn/yari-spear-e72c1f.mjs) |
-| [Yellow Brick Path Slab](https://polyfork.dev/asset/yellow-brick-path-slab-9e8acd) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 532 | [GLB](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.glb) · [module](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.mjs) |
+| [Yellow Brick Path Slab](https://polyfork.dev/asset/yellow-brick-path-slab-9e8acd) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 840 | [GLB](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.glb) · [module](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.mjs) |
 | [Yoroi Armour Stand](https://polyfork.dev/asset/yoroi-armour-stand-25f9a2) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 726 | [GLB](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.glb) · [module](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.mjs) |
 | [Young Pine](https://polyfork.dev/asset/young-pine-0d7695) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 270 | [GLB](https://polyfork.dev/cdn/young-pine-0d7695.glb) · [module](https://polyfork.dev/cdn/young-pine-0d7695.mjs) |
 | [Yumi Bow And Quiver](https://polyfork.dev/asset/yumi-bow-and-quiver-e30b4a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 632 | [GLB](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.glb) · [module](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.mjs) |

@@ -1,11 +1,15 @@
 # Props
 
-2,348 free low-poly models. [All types](../README.md#browse-by-type)
+2,355 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Iron Lamellar Cuirass](https://polyfork.dev/asset/iron-lamellar-cuirass-4729c9) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 1,500 | [GLB](https://polyfork.dev/cdn/iron-lamellar-cuirass-4729c9.glb) · [module](https://polyfork.dev/cdn/iron-lamellar-cuirass-4729c9.mjs) |
+| [Iron Ore Chunk](https://polyfork.dev/asset/iron-ore-chunk-1df386) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 666 | [GLB](https://polyfork.dev/cdn/iron-ore-chunk-1df386.glb) · [module](https://polyfork.dev/cdn/iron-ore-chunk-1df386.mjs) |
+| [Iron Ore Deposit](https://polyfork.dev/asset/iron-ore-deposit-577b67) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 802 | [GLB](https://polyfork.dev/cdn/iron-ore-deposit-577b67.glb) · [module](https://polyfork.dev/cdn/iron-ore-deposit-577b67.mjs) |
+| [Iron Standing Brazier](https://polyfork.dev/asset/iron-standing-brazier-89d117) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 802 | [GLB](https://polyfork.dev/cdn/iron-standing-brazier-89d117.glb) · [module](https://polyfork.dev/cdn/iron-standing-brazier-89d117.mjs) |
 | [Iron Stirrup](https://polyfork.dev/asset/iron-stirrup-66076f) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 713 | [GLB](https://polyfork.dev/cdn/iron-stirrup-66076f.glb) · [module](https://polyfork.dev/cdn/iron-stirrup-66076f.mjs) |
 | [Iron Vault Safe](https://polyfork.dev/asset/iron-vault-safe-8b8f29) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 806 | [GLB](https://polyfork.dev/cdn/iron-vault-safe-8b8f29.glb) · [module](https://polyfork.dev/cdn/iron-vault-safe-8b8f29.mjs) |
 | [Iron-Banded Chest](https://polyfork.dev/asset/iron-banded-chest-64731f) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 844 | [GLB](https://polyfork.dev/cdn/iron-banded-chest-64731f.glb) · [module](https://polyfork.dev/cdn/iron-banded-chest-64731f.mjs) |
@@ -226,6 +230,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Mezzanine Steel Stair](https://polyfork.dev/asset/mezzanine-steel-stair-6477c4) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 710 | [GLB](https://polyfork.dev/cdn/mezzanine-steel-stair-6477c4.glb) · [module](https://polyfork.dev/cdn/mezzanine-steel-stair-6477c4.mjs) |
 | [Miasma Bladder Fungus](https://polyfork.dev/asset/miasma-bladder-fungus-3f6439) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 756 | [GLB](https://polyfork.dev/cdn/miasma-bladder-fungus-3f6439.glb) · [module](https://polyfork.dev/cdn/miasma-bladder-fungus-3f6439.mjs) |
 | [Miasma Dragon Egg](https://polyfork.dev/asset/miasma-dragon-egg-4b66e0) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 898 | [GLB](https://polyfork.dev/cdn/miasma-dragon-egg-4b66e0.glb) · [module](https://polyfork.dev/cdn/miasma-dragon-egg-4b66e0.mjs) |
+| [Microphone Boom Perambulator](https://polyfork.dev/asset/microphone-boom-perambulator-e2997b) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,395 | [GLB](https://polyfork.dev/cdn/microphone-boom-perambulator-e2997b.glb) · [module](https://polyfork.dev/cdn/microphone-boom-perambulator-e2997b.mjs) |
 | [Microscope](https://polyfork.dev/asset/microscope-e7b9d5) |  | 732 | [GLB](https://polyfork.dev/cdn/microscope-e7b9d5.glb) · [module](https://polyfork.dev/cdn/microscope-e7b9d5.mjs) |
 | [Microwave Oven](https://polyfork.dev/asset/microwave-oven-7f60d4) | [Office](../kits/office-794453.md) | 614 | [GLB](https://polyfork.dev/cdn/microwave-oven-7f60d4.glb) · [module](https://polyfork.dev/cdn/microwave-oven-7f60d4.mjs) |
 | [Mileage Sign Post](https://polyfork.dev/asset/mileage-sign-post-823c56) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 804 | [GLB](https://polyfork.dev/cdn/mileage-sign-post-823c56.glb) · [module](https://polyfork.dev/cdn/mileage-sign-post-823c56.mjs) |
@@ -501,9 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Poro Paving Tile](https://polyfork.dev/asset/poro-paving-tile-2b46ac) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 864 | [GLB](https://polyfork.dev/cdn/poro-paving-tile-2b46ac.glb) · [module](https://polyfork.dev/cdn/poro-paving-tile-2b46ac.mjs) |
 | [Portable Device Charging Dock](https://polyfork.dev/asset/portable-device-charging-dock-b175a5) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 882 | [GLB](https://polyfork.dev/cdn/portable-device-charging-dock-b175a5.glb) · [module](https://polyfork.dev/cdn/portable-device-charging-dock-b175a5.mjs) |
 | [Portable Party Speaker](https://polyfork.dev/asset/portable-party-speaker-92cdc1) | [Skatepark kit](../kits/skatepark-0922a9.md) | 780 | [GLB](https://polyfork.dev/cdn/portable-party-speaker-92cdc1.glb) · [module](https://polyfork.dev/cdn/portable-party-speaker-92cdc1.mjs) |
-| [Portable Toilet](https://polyfork.dev/asset/portable-toilet-a3f1a2) | [Construction Site](../kits/construction-site-9e40b0.md) | 836 | [GLB](https://polyfork.dev/cdn/portable-toilet-a3f1a2.glb) · [module](https://polyfork.dev/cdn/portable-toilet-a3f1a2.mjs) |
-| [Portal](https://polyfork.dev/asset/portal-60d5e6) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 2,716 | [GLB](https://polyfork.dev/cdn/portal-60d5e6.glb) · [module](https://polyfork.dev/cdn/portal-60d5e6.mjs) |
-| [Portal Generator](https://polyfork.dev/asset/portal-generator-e033a6) |  | 688 | [GLB](https://polyfork.dev/cdn/portal-generator-e033a6.glb) · [module](https://polyfork.dev/cdn/portal-generator-e033a6.mjs) |
-| [Porte-Cochère Drive Tile](https://polyfork.dev/asset/porte-coch-re-drive-6806b4) | [Hotel Casino kit](../kits/casino-3dd029.md) | 842 | [GLB](https://polyfork.dev/cdn/porte-coch-re-drive-6806b4.glb) · [module](https://polyfork.dev/cdn/porte-coch-re-drive-6806b4.mjs) |
-| [POS Terminal](https://polyfork.dev/asset/pos-terminal-f1273c) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 610 | [GLB](https://polyfork.dev/cdn/pos-terminal-f1273c.glb) · [module](https://polyfork.dev/cdn/pos-terminal-f1273c.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)

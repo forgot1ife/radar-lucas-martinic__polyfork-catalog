@@ -1,6 +1,6 @@
 # Vehicles
 
-247 free low-poly models. [All types](../README.md#browse-by-type)
+248 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -205,6 +205,7 @@
 | [Small Fishing Boat](https://polyfork.dev/asset/small-fishing-boat-4ac0e3) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 2,999 | [GLB](https://polyfork.dev/cdn/small-fishing-boat-4ac0e3.glb) · [module](https://polyfork.dev/cdn/small-fishing-boat-4ac0e3.mjs) |
 | [Snowmobile](https://polyfork.dev/asset/snowmobile-e0fef3) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 2,653 | [GLB](https://polyfork.dev/cdn/snowmobile-e0fef3.glb) · [module](https://polyfork.dev/cdn/snowmobile-e0fef3.mjs) |
 | [Stagecoach](https://polyfork.dev/asset/stagecoach-94db88) | [Frontier Town](../kits/frontier-town-a0085b.md) | 2,654 | [GLB](https://polyfork.dev/cdn/stagecoach-94db88.glb) · [module](https://polyfork.dev/cdn/stagecoach-94db88.mjs) |
+| [Star's Motorhome](https://polyfork.dev/asset/star-s-motorhome-be275d) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,968 | [GLB](https://polyfork.dev/cdn/star-s-motorhome-be275d.glb) · [module](https://polyfork.dev/cdn/star-s-motorhome-be275d.mjs) |
 | [Station-wagon-70s](https://polyfork.dev/asset/station-wagon-70s-11d67b) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 4,005 | [GLB](https://polyfork.dev/cdn/station-wagon-70s-11d67b.glb) · [module](https://polyfork.dev/cdn/station-wagon-70s-11d67b.mjs) |
 | [Steam mule tractor](https://polyfork.dev/asset/steam-mule-tractor-00badc) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 3,000 | [GLB](https://polyfork.dev/cdn/steam-mule-tractor-00badc.glb) · [module](https://polyfork.dev/cdn/steam-mule-tractor-00badc.mjs) |
 | [Stretch Limousine](https://polyfork.dev/asset/stretch-limousine-284b73) | [Hotel Casino kit](../kits/casino-3dd029.md) | 2,690 | [GLB](https://polyfork.dev/cdn/stretch-limousine-284b73.glb) · [module](https://polyfork.dev/cdn/stretch-limousine-284b73.mjs) |

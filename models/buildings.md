@@ -1,6 +1,6 @@
 # Buildings
 
-539 free low-poly models. [All types](../README.md#browse-by-type)
+542 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](buildings-2.md)
 
@@ -91,6 +91,7 @@ Page **1** [2](buildings-2.md)
 | [Christmas Lights Shop](https://polyfork.dev/asset/christmas-lights-shop-62612d) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,462 | [GLB](https://polyfork.dev/cdn/christmas-lights-shop-62612d.glb) · [module](https://polyfork.dev/cdn/christmas-lights-shop-62612d.mjs) |
 | [Christmas Market Stall](https://polyfork.dev/asset/christmas-market-stall-e0ebe9) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,937 | [GLB](https://polyfork.dev/cdn/christmas-market-stall-e0ebe9.glb) · [module](https://polyfork.dev/cdn/christmas-market-stall-e0ebe9.mjs) |
 | [Church Nave Wall](https://polyfork.dev/asset/church-nave-wall-a6f070) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,196 | [GLB](https://polyfork.dev/cdn/church-nave-wall-a6f070.glb) · [module](https://polyfork.dev/cdn/church-nave-wall-a6f070.mjs) |
+| [Cinema Ticket Booth](https://polyfork.dev/asset/cinema-ticket-booth-b2da4b) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) |  | [GLB](https://polyfork.dev/cdn/cinema-ticket-booth-b2da4b.glb) · [module](https://polyfork.dev/cdn/cinema-ticket-booth-b2da4b.mjs) |
 | [City Gate](https://polyfork.dev/asset/city-gate-77d012) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 3,936 | [GLB](https://polyfork.dev/cdn/city-gate-77d012.glb) · [module](https://polyfork.dev/cdn/city-gate-77d012.mjs) |
 | [City Wall Run](https://polyfork.dev/asset/city-wall-run-1f4c31) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,322 | [GLB](https://polyfork.dev/cdn/city-wall-run-1f4c31.glb) · [module](https://polyfork.dev/cdn/city-wall-run-1f4c31.mjs) |
 | [Civic Dome Pavilion](https://polyfork.dev/asset/civic-dome-pavilion-97ea07) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 1,140 | [GLB](https://polyfork.dev/cdn/civic-dome-pavilion-97ea07.glb) · [module](https://polyfork.dev/cdn/civic-dome-pavilion-97ea07.mjs) |
@@ -153,6 +154,7 @@ Page **1** [2](buildings-2.md)
 | [Engine Shed](https://polyfork.dev/asset/engine-shed-eff627) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 1,906 | [GLB](https://polyfork.dev/cdn/engine-shed-eff627.glb) · [module](https://polyfork.dev/cdn/engine-shed-eff627.mjs) |
 | [Entablature Run](https://polyfork.dev/asset/entablature-run-d0f84b) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,336 | [GLB](https://polyfork.dev/cdn/entablature-run-d0f84b.glb) · [module](https://polyfork.dev/cdn/entablature-run-d0f84b.mjs) |
 | [Entrance Canopy](https://polyfork.dev/asset/entrance-canopy-8378c5) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 824 | [GLB](https://polyfork.dev/cdn/entrance-canopy-8378c5.glb) · [module](https://polyfork.dev/cdn/entrance-canopy-8378c5.mjs) |
+| [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,471 | [GLB](https://polyfork.dev/cdn/european-village-front-2b8509.glb) · [module](https://polyfork.dev/cdn/european-village-front-2b8509.mjs) |
 | [Exterior Staircase Run](https://polyfork.dev/asset/exterior-staircase-run-4e34ea) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 1,020 | [GLB](https://polyfork.dev/cdn/exterior-staircase-run-4e34ea.glb) · [module](https://polyfork.dev/cdn/exterior-staircase-run-4e34ea.mjs) |
 | [Exterior Wall](https://polyfork.dev/asset/exterior-wall-1m-solid-eb2bbe) | [University](../kits/university-959b66.md) | 560 | [GLB](https://polyfork.dev/cdn/exterior-wall-1m-solid-eb2bbe.glb) · [module](https://polyfork.dev/cdn/exterior-wall-1m-solid-eb2bbe.mjs) |
 | [Facade Wall Module](https://polyfork.dev/asset/facade-wall-module-31f5ab) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 490 | [GLB](https://polyfork.dev/cdn/facade-wall-module-31f5ab.glb) · [module](https://polyfork.dev/cdn/facade-wall-module-31f5ab.mjs) |
@@ -427,6 +429,7 @@ Page **1** [2](buildings-2.md)
 | [Smuggler Cave Mouth](https://polyfork.dev/asset/smuggler-cave-mouth-69a07e) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 1,027 | [GLB](https://polyfork.dev/cdn/smuggler-cave-mouth-69a07e.glb) · [module](https://polyfork.dev/cdn/smuggler-cave-mouth-69a07e.mjs) |
 | [Solar Panel Wing](https://polyfork.dev/asset/solar-panel-wing-a66d89) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 1,268 | [GLB](https://polyfork.dev/cdn/solar-panel-wing-a66d89.glb) · [module](https://polyfork.dev/cdn/solar-panel-wing-a66d89.mjs) |
 | [Soldiers' Tent](https://polyfork.dev/asset/soldiers-tent-4bd5b9) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,400 | [GLB](https://polyfork.dev/cdn/soldiers-tent-4bd5b9.glb) · [module](https://polyfork.dev/cdn/soldiers-tent-4bd5b9.mjs) |
+| [Sound Stage](https://polyfork.dev/asset/sound-stage-3a655b) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,164 | [GLB](https://polyfork.dev/cdn/sound-stage-3a655b.glb) · [module](https://polyfork.dev/cdn/sound-stage-3a655b.mjs) |
 | [Souvenir Stand](https://polyfork.dev/asset/souvenir-stand-4ab3f6) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 2,100 | [GLB](https://polyfork.dev/cdn/souvenir-stand-4ab3f6.glb) · [module](https://polyfork.dev/cdn/souvenir-stand-4ab3f6.mjs) |
 | [Spinning Teacup Ride](https://polyfork.dev/asset/spinning-teacup-ride-878c01) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 2,910 | [GLB](https://polyfork.dev/cdn/spinning-teacup-ride-878c01.glb) · [module](https://polyfork.dev/cdn/spinning-teacup-ride-878c01.mjs) |
 | [Spiral Stair Shaft](https://polyfork.dev/asset/spiral-stair-shaft-80de26) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 1,614 | [GLB](https://polyfork.dev/cdn/spiral-stair-shaft-80de26.glb) · [module](https://polyfork.dev/cdn/spiral-stair-shaft-80de26.mjs) |
@@ -503,7 +506,4 @@ Page **1** [2](buildings-2.md)
 | [Turning Stair Landing](https://polyfork.dev/asset/turning-stair-landing-066019) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,060 | [GLB](https://polyfork.dev/cdn/turning-stair-landing-066019.glb) · [module](https://polyfork.dev/cdn/turning-stair-landing-066019.mjs) |
 | [Turnstile Bank](https://polyfork.dev/asset/turnstile-bank-9294b4) | [Stadium](../kits/stadium-5db167.md) | 1,336 | [GLB](https://polyfork.dev/cdn/turnstile-bank-9294b4.glb) · [module](https://polyfork.dev/cdn/turnstile-bank-9294b4.mjs) |
 | [Two-Storey Family House](https://polyfork.dev/asset/two-storey-family-house-c63c4a) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 1,027 | [GLB](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.glb) · [module](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.mjs) |
-| [Two-Storey Shophouse](https://polyfork.dev/asset/two-storey-shophouse-183790) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 1,250 | [GLB](https://polyfork.dev/cdn/two-storey-shophouse-183790.glb) · [module](https://polyfork.dev/cdn/two-storey-shophouse-183790.mjs) |
-| [Two-Story House](https://polyfork.dev/asset/two-story-house-40f6dc) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,554 | [GLB](https://polyfork.dev/cdn/two-story-house-40f6dc.glb) · [module](https://polyfork.dev/cdn/two-story-house-40f6dc.mjs) |
-| [Undertaker's](https://polyfork.dev/asset/undertaker-s-3e1285) | [Frontier Town](../kits/frontier-town-a0085b.md) | 950 | [GLB](https://polyfork.dev/cdn/undertaker-s-3e1285.glb) · [module](https://polyfork.dev/cdn/undertaker-s-3e1285.mjs) |
 Page **1** [2](buildings-2.md)

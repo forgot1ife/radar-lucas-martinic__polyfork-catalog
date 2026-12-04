@@ -1,11 +1,14 @@
 # Buildings
 
-539 free low-poly models. [All types](../README.md#browse-by-type)
+542 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Two-Storey Shophouse](https://polyfork.dev/asset/two-storey-shophouse-183790) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 1,250 | [GLB](https://polyfork.dev/cdn/two-storey-shophouse-183790.glb) · [module](https://polyfork.dev/cdn/two-storey-shophouse-183790.mjs) |
+| [Two-Story House](https://polyfork.dev/asset/two-story-house-40f6dc) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,554 | [GLB](https://polyfork.dev/cdn/two-story-house-40f6dc.glb) · [module](https://polyfork.dev/cdn/two-story-house-40f6dc.mjs) |
+| [Undertaker's](https://polyfork.dev/asset/undertaker-s-3e1285) | [Frontier Town](../kits/frontier-town-a0085b.md) | 950 | [GLB](https://polyfork.dev/cdn/undertaker-s-3e1285.glb) · [module](https://polyfork.dev/cdn/undertaker-s-3e1285.mjs) |
 | [Underwater Research Habitat](https://polyfork.dev/asset/underwater-research-habitat-5d9100) | [Coral Reef](../kits/coral-reef-a7128a.md) | 1,865 | [GLB](https://polyfork.dev/cdn/underwater-research-habitat-5d9100.glb) · [module](https://polyfork.dev/cdn/underwater-research-habitat-5d9100.mjs) |
 | [Upturned Clay Flowerpot](https://polyfork.dev/asset/upturned-clay-flowerpot-de9221) | [Insect World kit](../kits/insect-world-e44b9f.md) | 994 | [GLB](https://polyfork.dev/cdn/upturned-clay-flowerpot-de9221.glb) · [module](https://polyfork.dev/cdn/upturned-clay-flowerpot-de9221.mjs) |
 | [Vault Strongroom](https://polyfork.dev/asset/vault-strongroom-d2c032) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 2,190 | [GLB](https://polyfork.dev/cdn/vault-strongroom-d2c032.glb) · [module](https://polyfork.dev/cdn/vault-strongroom-d2c032.mjs) |

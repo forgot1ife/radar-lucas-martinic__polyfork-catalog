@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**3,820 free low-poly 3D models and 39 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**3,836 free low-poly 3D models and 39 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -136,7 +136,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 - [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 2 parts so far
 - [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 67 parts so far
 - [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 59 parts so far
-- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 17 parts so far
+- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 28 parts so far
 - [Hotel Casino kit](kits/casino-3dd029.md), 122 parts so far
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 54 parts so far
 - [Insect World kit](kits/insect-world-e44b9f.md), 58 parts so far
@@ -150,17 +150,17 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 - [Storybook Sandbox](kits/this-is-a-whimsical-dd1bde.md), 60 parts so far
 - [Three Kingdoms Settlements](kits/three-kingdoms-settlements-a-1e817b.md), 63 parts so far
 - [University](kits/university-959b66.md), 61 parts so far
-- [Warlord Horsemen kit](kits/warlord-horsemen-kit-ea3863.md), 46 parts so far
+- [Warlord Horsemen kit](kits/warlord-horsemen-kit-ea3863.md), 50 parts so far
 
 ## Browse by type
 
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 320 |
-| [Buildings](models/buildings.md) | 539 |
-| [Vehicles](models/vehicles.md) | 247 |
-| [Props](models/props.md) | 2,348 |
+| [Animals](models/animals.md) | 325 |
+| [Buildings](models/buildings.md) | 542 |
+| [Vehicles](models/vehicles.md) | 248 |
+| [Props](models/props.md) | 2,355 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |

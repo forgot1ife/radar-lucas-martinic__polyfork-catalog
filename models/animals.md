@@ -1,6 +1,6 @@
 # Animals
 
-320 free low-poly models. [All types](../README.md#browse-by-type)
+325 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -50,8 +50,10 @@
 | [Cardinalfish](https://polyfork.dev/asset/cardinalfish-base) |  | 3,760 | [GLB](https://polyfork.dev/cdn/cardinalfish-base.glb) · [module](https://polyfork.dev/cdn/cardinalfish-base.mjs) |
 | [Caroler](https://polyfork.dev/asset/caroler-base) |  | 3,895 | [GLB](https://polyfork.dev/cdn/caroler-base.glb) · [module](https://polyfork.dev/cdn/caroler-base.mjs) |
 | [Cat](https://polyfork.dev/asset/cat-base) |  | 1,966 | [GLB](https://polyfork.dev/cdn/cat-base.glb) · [module](https://polyfork.dev/cdn/cat-base.mjs) |
+| [Cat option B](https://polyfork.dev/asset/cat-option-b-base) |  | 3,176 | [GLB](https://polyfork.dev/cdn/cat-option-b-base.glb) · [module](https://polyfork.dev/cdn/cat-option-b-base.mjs) |
 | [Cathedral angel](https://polyfork.dev/asset/cathedral-angel-base) |  | 4,944 | [GLB](https://polyfork.dev/cdn/cathedral-angel-base.glb) · [module](https://polyfork.dev/cdn/cathedral-angel-base.mjs) |
 | [Cathedral statue](https://polyfork.dev/asset/cathedral-statue-base) |  | 4,939 | [GLB](https://polyfork.dev/cdn/cathedral-statue-base.glb) · [module](https://polyfork.dev/cdn/cathedral-statue-base.mjs) |
+| [Cavalry Captain](https://polyfork.dev/asset/cavalry-captain-4f97a5) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,968 | [GLB](https://polyfork.dev/cdn/cavalry-captain-4f97a5.glb) · [module](https://polyfork.dev/cdn/cavalry-captain-4f97a5.mjs) |
 | [Centaur](https://polyfork.dev/asset/centaur-base) |  | 4,544 | [GLB](https://polyfork.dev/cdn/centaur-base.glb) · [module](https://polyfork.dev/cdn/centaur-base.mjs) |
 | [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,982 | [GLB](https://polyfork.dev/cdn/fire-cultist-05e52e.glb) · [module](https://polyfork.dev/cdn/fire-cultist-05e52e.mjs) |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 3,106 | [GLB](https://polyfork.dev/cdn/chestnut-cavalry-horse-d12395.glb) · [module](https://polyfork.dev/cdn/chestnut-cavalry-horse-d12395.mjs) |
@@ -104,6 +106,7 @@
 | [Elf hunter](https://polyfork.dev/asset/elf-hunter-base) |  | 5,544 | [GLB](https://polyfork.dev/cdn/elf-hunter-base.glb) · [module](https://polyfork.dev/cdn/elf-hunter-base.mjs) |
 | [Elf mage](https://polyfork.dev/asset/elf-mage-base) |  | 5,626 | [GLB](https://polyfork.dev/cdn/elf-mage-base.glb) · [module](https://polyfork.dev/cdn/elf-mage-base.mjs) |
 | [Elf toymaker](https://polyfork.dev/asset/elf-toymaker-base) |  | 4,006 | [GLB](https://polyfork.dev/cdn/elf-toymaker-base.glb) · [module](https://polyfork.dev/cdn/elf-toymaker-base.mjs) |
+| [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,954 | [GLB](https://polyfork.dev/cdn/elite-heavy-lancer-4295d5.glb) · [module](https://polyfork.dev/cdn/elite-heavy-lancer-4295d5.mjs) |
 | [Ember-Cracked Hound](https://polyfork.dev/asset/ember-dog-50b92d) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 3,924 | [GLB](https://polyfork.dev/cdn/ember-dog-50b92d.glb) · [module](https://polyfork.dev/cdn/ember-dog-50b92d.mjs) |
 | [Ember-Cracked Troll](https://polyfork.dev/asset/ashen-troll-base) |  | 4,983 | [GLB](https://polyfork.dev/cdn/ashen-troll-base.glb) · [module](https://polyfork.dev/cdn/ashen-troll-base.mjs) |
 | [Erhu musician](https://polyfork.dev/asset/erhu-musician-base) |  | 4,854 | [GLB](https://polyfork.dev/cdn/erhu-musician-base.glb) · [module](https://polyfork.dev/cdn/erhu-musician-base.mjs) |
@@ -278,6 +281,7 @@
 | [Spectral stag](https://polyfork.dev/asset/spectral-stag-base) |  | 2,726 | [GLB](https://polyfork.dev/cdn/spectral-stag-base.glb) · [module](https://polyfork.dev/cdn/spectral-stag-base.mjs) |
 | [Stag beetle](https://polyfork.dev/asset/stag-beetle-base) |  | 2,706 | [GLB](https://polyfork.dev/cdn/stag-beetle-base.glb) · [module](https://polyfork.dev/cdn/stag-beetle-base.mjs) |
 | [Stag-Skull Wendigo Hunter](https://polyfork.dev/asset/wendigo-hunter-base) |  | 4,956 | [GLB](https://polyfork.dev/cdn/wendigo-hunter-base.glb) · [module](https://polyfork.dev/cdn/wendigo-hunter-base.mjs) |
+| [Standard Bearer Rider](https://polyfork.dev/asset/standard-bearer-rider-7db290) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,964 | [GLB](https://polyfork.dev/cdn/standard-bearer-rider-7db290.glb) · [module](https://polyfork.dev/cdn/standard-bearer-rider-7db290.mjs) |
 | [Standing double bass player](https://polyfork.dev/asset/standing-double-bass-player-base) |  | 6,024 | [GLB](https://polyfork.dev/cdn/standing-double-bass-player-base.glb) · [module](https://polyfork.dev/cdn/standing-double-bass-player-base.mjs) |
 | [Standing percussionist](https://polyfork.dev/asset/standing-percussionist-base) |  | 4,862 | [GLB](https://polyfork.dev/cdn/standing-percussionist-base.glb) · [module](https://polyfork.dev/cdn/standing-percussionist-base.mjs) |
 | [Star-Barked Tree Golem](https://polyfork.dev/asset/iridescent-treegolem-base) |  | 4,670 | [GLB](https://polyfork.dev/cdn/iridescent-treegolem-base.glb) · [module](https://polyfork.dev/cdn/iridescent-treegolem-base.mjs) |
@@ -317,6 +321,7 @@
 | [Wire-Bound Skeleton Warrior](https://polyfork.dev/asset/skeleton-warrior-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/skeleton-warrior-base.glb) · [module](https://polyfork.dev/cdn/skeleton-warrior-base.mjs) |
 | [Wolf](https://polyfork.dev/asset/wolf-base) |  | 2,874 | [GLB](https://polyfork.dev/cdn/wolf-base.glb) · [module](https://polyfork.dev/cdn/wolf-base.mjs) |
 | [Wood ant](https://polyfork.dev/asset/wood-ant-base) |  | 2,268 | [GLB](https://polyfork.dev/cdn/wood-ant-base.glb) · [module](https://polyfork.dev/cdn/wood-ant-base.mjs) |
+| [Wuhuan Auxiliary Horse Archer](https://polyfork.dev/asset/wuhuan-auxiliary-horse-archer-80b8be) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,987 | [GLB](https://polyfork.dev/cdn/wuhuan-auxiliary-horse-archer-80b8be.glb) · [module](https://polyfork.dev/cdn/wuhuan-auxiliary-horse-archer-80b8be.mjs) |
 | [Xoloitzcuintli](https://polyfork.dev/asset/xoloitzcuintli-1cd7c8) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,994 | [GLB](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.glb) · [module](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.mjs) |
 | [Yard shunter driver](https://polyfork.dev/asset/yard-shunter-driver-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/yard-shunter-driver-base.glb) · [module](https://polyfork.dev/cdn/yard-shunter-driver-base.mjs) |
 | [Yellow tang](https://polyfork.dev/asset/yellow-tang-base) |  | 2,804 | [GLB](https://polyfork.dev/cdn/yellow-tang-base.glb) · [module](https://polyfork.dev/cdn/yellow-tang-base.mjs) |
