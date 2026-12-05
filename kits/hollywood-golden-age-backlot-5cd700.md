@@ -2,7 +2,7 @@
 
 <img src="../covers/hollywood-golden-age-backlot-5cd700.jpg" width="480" alt="Hollywood Backlot 1960s-70s low-poly 3D kit">
 
-In production, 28 parts so far. Every part below is already free to use.
+In production, 29 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/hollywood-golden-age-backlot-5cd700) · [All kits](../README.md#kits)
 
@@ -47,6 +47,9 @@ In production, 28 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/studio-commissary-a5a785"><img src="https://polyfork.dev/files/studio-commissary-a5a785/renders/hero.png?v=1796135855" width="150" alt="Studio Commissary"></a><br><a href="https://polyfork.dev/asset/studio-commissary-a5a785">Studio Commissary</a><br><sub><a href="https://polyfork.dev/cdn/studio-commissary-a5a785.glb">GLB</a> · <a href="https://polyfork.dev/cdn/studio-commissary-a5a785.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/studio-water-tower-52a41f"><img src="https://polyfork.dev/files/studio-water-tower-52a41f/renders/hero.png?v=1796151274" width="150" alt="Studio Water Tower"></a><br><a href="https://polyfork.dev/asset/studio-water-tower-52a41f">Studio Water Tower</a><br><sub><a href="https://polyfork.dev/cdn/studio-water-tower-52a41f.glb">GLB</a> · <a href="https://polyfork.dev/cdn/studio-water-tower-52a41f.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/suburban-sitcom-house-front-55c679"><img src="https://polyfork.dev/files/suburban-sitcom-house-front-55c679/renders/hero.png?v=1796153022" width="150" alt="Suburban Sitcom House Front"></a><br><a href="https://polyfork.dev/asset/suburban-sitcom-house-front-55c679">Suburban Sitcom House Front</a><br><sub><a href="https://polyfork.dev/cdn/suburban-sitcom-house-front-55c679.glb">GLB</a> · <a href="https://polyfork.dev/cdn/suburban-sitcom-house-front-55c679.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/western-picture-horse-2cb44d"><img src="https://polyfork.dev/files/western-picture-horse-2cb44d/renders/hero.png?v=1796412958" width="150" alt="Western Picture Horse"></a><br><a href="https://polyfork.dev/asset/western-picture-horse-2cb44d">Western Picture Horse</a><br><sub><a href="https://polyfork.dev/cdn/western-picture-horse-2cb44d.glb">GLB</a> · <a href="https://polyfork.dev/cdn/western-picture-horse-2cb44d.mjs">module</a></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/western-street-false-front-5af8e0"><img src="https://polyfork.dev/files/western-street-false-front-5af8e0/renders/hero.png?v=1796246406" width="150" alt="Western Street False Front"></a><br><a href="https://polyfork.dev/asset/western-street-false-front-5af8e0">Western Street False Front</a><br><sub><a href="https://polyfork.dev/cdn/western-street-false-front-5af8e0.glb">GLB</a> · <a href="https://polyfork.dev/cdn/western-street-false-front-5af8e0.mjs">module</a></sub></td>
 </tr>
 </table>

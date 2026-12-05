@@ -1,11 +1,12 @@
 # Props
 
-2,355 free low-poly models. [All types](../README.md#browse-by-type)
+2,366 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/core-rulebook-4aedc7.glb) · [module](https://polyfork.dev/cdn/core-rulebook-4aedc7.mjs) |
 | [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 729 | [GLB](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.glb) · [module](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.mjs) |
 | [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 690 | [GLB](https://polyfork.dev/cdn/corn-crop-b71f2f.glb) · [module](https://polyfork.dev/cdn/corn-crop-b71f2f.mjs) |
 | [Corn Maze Wall Run](https://polyfork.dev/asset/corn-maze-wall-run-22b0da) | [Halloween Night](../kits/halloween-night-46ade4.md) | 1,263 | [GLB](https://polyfork.dev/cdn/corn-maze-wall-run-22b0da.glb) · [module](https://polyfork.dev/cdn/corn-maze-wall-run-22b0da.mjs) |
@@ -117,6 +118,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Dirt Trail Strip](https://polyfork.dev/asset/dirt-trail-strip-1be7a6) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 112 | [GLB](https://polyfork.dev/cdn/dirt-trail-strip-1be7a6.glb) · [module](https://polyfork.dev/cdn/dirt-trail-strip-1be7a6.mjs) |
 | [Discus Cage](https://polyfork.dev/asset/discus-cage-2e0e7b) | [Stadium](../kits/stadium-5db167.md) | 372 | [GLB](https://polyfork.dev/cdn/discus-cage-2e0e7b.glb) · [module](https://polyfork.dev/cdn/discus-cage-2e0e7b.mjs) |
 | [Dishwasher](https://polyfork.dev/asset/dishwasher-977d65) | [Open Plan](../kits/open-plan-b2ebd3.md) | 492 | [GLB](https://polyfork.dev/cdn/dishwasher-977d65.glb) · [module](https://polyfork.dev/cdn/dishwasher-977d65.mjs) |
+| [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 172 | [GLB](https://polyfork.dev/cdn/display-plinth-7360f7.glb) · [module](https://polyfork.dev/cdn/display-plinth-7360f7.mjs) |
 | [Dive Marker Buoy](https://polyfork.dev/asset/dive-marker-buoy-21beb7) | [Coral Reef](../kits/coral-reef-a7128a.md) | 514 | [GLB](https://polyfork.dev/cdn/dive-marker-buoy-21beb7.glb) · [module](https://polyfork.dev/cdn/dive-marker-buoy-21beb7.mjs) |
 | [Divination Orb](https://polyfork.dev/asset/divination-orb-115d77) |  | 688 | [GLB](https://polyfork.dev/cdn/divination-orb-115d77.glb) · [module](https://polyfork.dev/cdn/divination-orb-115d77.mjs) |
 | [Dock Bumper](https://polyfork.dev/asset/dock-bumper-94978d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 660 | [GLB](https://polyfork.dev/cdn/dock-bumper-94978d.glb) · [module](https://polyfork.dev/cdn/dock-bumper-94978d.mjs) |
@@ -126,6 +128,8 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Dock Shelter](https://polyfork.dev/asset/dock-shelter-c75166) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 486 | [GLB](https://polyfork.dev/cdn/dock-shelter-c75166.glb) · [module](https://polyfork.dev/cdn/dock-shelter-c75166.mjs) |
 | [Dock Traffic Light](https://polyfork.dev/asset/dock-traffic-light-7ccd77) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 590 | [GLB](https://polyfork.dev/cdn/dock-traffic-light-7ccd77.glb) · [module](https://polyfork.dev/cdn/dock-traffic-light-7ccd77.mjs) |
 | [Docking Clamp](https://polyfork.dev/asset/docking-clamp-b749c6) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 734 | [GLB](https://polyfork.dev/cdn/docking-clamp-b749c6.glb) · [module](https://polyfork.dev/cdn/docking-clamp-b749c6.mjs) |
+| [Dodecahedron](https://polyfork.dev/asset/dodecahedron-ce4dc1) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 258 | [GLB](https://polyfork.dev/cdn/dodecahedron-ce4dc1.glb) · [module](https://polyfork.dev/cdn/dodecahedron-ce4dc1.mjs) |
+| [Dodgem Rink](https://polyfork.dev/asset/dodgem-rink-59f641) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 1,146 | [GLB](https://polyfork.dev/cdn/dodgem-rink-59f641.glb) · [module](https://polyfork.dev/cdn/dodgem-rink-59f641.mjs) |
 | [Dolly Track Run](https://polyfork.dev/asset/dolly-track-run-01e799) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 696 | [GLB](https://polyfork.dev/cdn/dolly-track-run-01e799.glb) · [module](https://polyfork.dev/cdn/dolly-track-run-01e799.mjs) |
 | [Dome Tent](https://polyfork.dev/asset/dome-tent-9ee59d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 751 | [GLB](https://polyfork.dev/cdn/dome-tent-9ee59d.glb) · [module](https://polyfork.dev/cdn/dome-tent-9ee59d.mjs) |
 | [Door Set](https://polyfork.dev/asset/door-set-single-swing-d50024) | [Research Lab](../kits/research-lab-9b9b5d.md) | 387 | [GLB](https://polyfork.dev/cdn/door-set-single-swing-d50024.glb) · [module](https://polyfork.dev/cdn/door-set-single-swing-d50024.mjs) |
@@ -502,8 +506,4 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Initiative Tent Card](https://polyfork.dev/asset/initiative-tent-card-2fe4ff) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 490 | [GLB](https://polyfork.dev/cdn/initiative-tent-card-2fe4ff.glb) · [module](https://polyfork.dev/cdn/initiative-tent-card-2fe4ff.mjs) |
 | [Injector](https://polyfork.dev/asset/injector-f08bef) |  | 838 | [GLB](https://polyfork.dev/cdn/injector-f08bef.glb) · [module](https://polyfork.dev/cdn/injector-f08bef.mjs) |
 | [Input Field](https://polyfork.dev/asset/input-field-02a402) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 748 | [GLB](https://polyfork.dev/cdn/input-field-02a402.glb) · [module](https://polyfork.dev/cdn/input-field-02a402.mjs) |
-| [Instrument Trolley](https://polyfork.dev/asset/instrument-trolley-bb1ff7) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 576 | [GLB](https://polyfork.dev/cdn/instrument-trolley-bb1ff7.glb) · [module](https://polyfork.dev/cdn/instrument-trolley-bb1ff7.mjs) |
-| [Interior Door Leaf](https://polyfork.dev/asset/interior-door-leaf-a02f28) | [Open Plan](../kits/open-plan-b2ebd3.md) | 402 | [GLB](https://polyfork.dev/cdn/interior-door-leaf-a02f28.glb) · [module](https://polyfork.dev/cdn/interior-door-leaf-a02f28.mjs) |
-| [Iron Chandelier](https://polyfork.dev/asset/iron-chandelier-1337dc) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 754 | [GLB](https://polyfork.dev/cdn/iron-chandelier-1337dc.glb) · [module](https://polyfork.dev/cdn/iron-chandelier-1337dc.mjs) |
-| [Iron Ingot](https://polyfork.dev/asset/iron-ingot-36697d) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 108 | [GLB](https://polyfork.dev/cdn/iron-ingot-36697d.glb) · [module](https://polyfork.dev/cdn/iron-ingot-36697d.mjs) |
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)

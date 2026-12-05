@@ -1,6 +1,6 @@
 # Props
 
-2,355 free low-poly models. [All types](../README.md#browse-by-type)
+2,366 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
@@ -380,6 +380,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Chest Key](https://polyfork.dev/asset/chest-key-458007) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 550 | [GLB](https://polyfork.dev/cdn/chest-key-458007.glb) · [module](https://polyfork.dev/cdn/chest-key-458007.mjs) |
 | [Chest of Drawers](https://polyfork.dev/asset/chest-of-drawers-cbe3e7) | [Open Plan](../kits/open-plan-b2ebd3.md) | 392 | [GLB](https://polyfork.dev/cdn/chest-of-drawers-cbe3e7.glb) · [module](https://polyfork.dev/cdn/chest-of-drawers-cbe3e7.mjs) |
 | [Chest Padlock](https://polyfork.dev/asset/chest-padlock-7dc32e) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 632 | [GLB](https://polyfork.dev/cdn/chest-padlock-7dc32e.glb) · [module](https://polyfork.dev/cdn/chest-padlock-7dc32e.mjs) |
+| [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 460 | [GLB](https://polyfork.dev/cdn/chew-bone-09082d.glb) · [module](https://polyfork.dev/cdn/chew-bone-09082d.mjs) |
 | [Chicha Barrel](https://polyfork.dev/asset/chicha-barrel-77037f) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 880 | [GLB](https://polyfork.dev/cdn/chicha-barrel-77037f.glb) · [module](https://polyfork.dev/cdn/chicha-barrel-77037f.mjs) |
 | [Chicha Chuico](https://polyfork.dev/asset/chicha-chuico-c45103) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 960 | [GLB](https://polyfork.dev/cdn/chicha-chuico-c45103.glb) · [module](https://polyfork.dev/cdn/chicha-chuico-c45103.mjs) |
 | [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 799 | [GLB](https://polyfork.dev/cdn/child-s-grave-d45e1a.glb) · [module](https://polyfork.dev/cdn/child-s-grave-d45e1a.mjs) |
@@ -505,5 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Coralline Encrusting Patch](https://polyfork.dev/asset/coralline-encrusting-patch-9c403a) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 608 | [GLB](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.glb) · [module](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.mjs) |
 | [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 550 | [GLB](https://polyfork.dev/cdn/cordwood-pile-b5229b.glb) · [module](https://polyfork.dev/cdn/cordwood-pile-b5229b.mjs) |
 | [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 672 | [GLB](https://polyfork.dev/cdn/core-drill-rig-3b355e.glb) · [module](https://polyfork.dev/cdn/core-drill-rig-3b355e.mjs) |
-| [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/core-rulebook-4aedc7.glb) · [module](https://polyfork.dev/cdn/core-rulebook-4aedc7.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

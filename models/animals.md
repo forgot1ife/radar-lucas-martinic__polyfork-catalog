@@ -1,6 +1,6 @@
 # Animals
 
-325 free low-poly models. [All types](../README.md#browse-by-type)
+328 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -29,7 +29,7 @@
 | [Bell warden](https://polyfork.dev/asset/bell-warden-base) |  | 4,924 | [GLB](https://polyfork.dev/cdn/bell-warden-base.glb) · [module](https://polyfork.dev/cdn/bell-warden-base.mjs) |
 | [Bell-Helmed Warden](https://polyfork.dev/asset/bell-warden-838915) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,924 | [GLB](https://polyfork.dev/cdn/bell-warden-838915.glb) · [module](https://polyfork.dev/cdn/bell-warden-838915.mjs) |
 | [Black Bear](https://polyfork.dev/asset/black-bear-adbdc7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 2,542 | [GLB](https://polyfork.dev/cdn/black-bear-adbdc7.glb) · [module](https://polyfork.dev/cdn/black-bear-adbdc7.mjs) |
-| [Black Cat](https://polyfork.dev/asset/arched-black-cat-407cf6) | [Halloween Night](../kits/halloween-night-46ade4.md) | 1,922 | [GLB](https://polyfork.dev/cdn/arched-black-cat-407cf6.glb) · [module](https://polyfork.dev/cdn/arched-black-cat-407cf6.mjs) |
+| [Black Cat](https://polyfork.dev/asset/arched-black-cat-407cf6) | [Halloween Night](../kits/halloween-night-46ade4.md) | 3,040 | [GLB](https://polyfork.dev/cdn/arched-black-cat-407cf6.glb) · [module](https://polyfork.dev/cdn/arched-black-cat-407cf6.mjs) |
 | [Black smith](https://polyfork.dev/asset/black-smith-base) |  | 4,953 | [GLB](https://polyfork.dev/cdn/black-smith-base.glb) · [module](https://polyfork.dev/cdn/black-smith-base.mjs) |
 | [Bloated Drowned Seaman](https://polyfork.dev/asset/undead-seaman-base) |  | 4,964 | [GLB](https://polyfork.dev/cdn/undead-seaman-base.glb) · [module](https://polyfork.dev/cdn/undead-seaman-base.mjs) |
 | [Bloom elemental](https://polyfork.dev/asset/bloom-elemental-base) |  | 4,997 | [GLB](https://polyfork.dev/cdn/bloom-elemental-base.glb) · [module](https://polyfork.dev/cdn/bloom-elemental-base.mjs) |
@@ -215,6 +215,7 @@
 | [Ox](https://polyfork.dev/asset/ox-base) |  | 2,614 | [GLB](https://polyfork.dev/cdn/ox-base.glb) · [module](https://polyfork.dev/cdn/ox-base.mjs) |
 | [Pack Donkey](https://polyfork.dev/asset/pack-donkey-c69029) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 3,760 | [GLB](https://polyfork.dev/cdn/pack-donkey-c69029.glb) · [module](https://polyfork.dev/cdn/pack-donkey-c69029.mjs) |
 | [Pack mule](https://polyfork.dev/asset/pack-mule-base) |  | 2,930 | [GLB](https://polyfork.dev/cdn/pack-mule-base.glb) · [module](https://polyfork.dev/cdn/pack-mule-base.mjs) |
+| [Packing station packer](https://polyfork.dev/asset/packing-station-packer-base) |  | 4,852 | [GLB](https://polyfork.dev/cdn/packing-station-packer-base.glb) · [module](https://polyfork.dev/cdn/packing-station-packer-base.mjs) |
 | [Pale-Eyed Crypt Bat](https://polyfork.dev/asset/bat-base) |  | 2,974 | [GLB](https://polyfork.dev/cdn/bat-base.glb) · [module](https://polyfork.dev/cdn/bat-base.mjs) |
 | [Parasaurolophus](https://polyfork.dev/asset/parasaurolophus-base) |  | 3,316 | [GLB](https://polyfork.dev/cdn/parasaurolophus-base.glb) · [module](https://polyfork.dev/cdn/parasaurolophus-base.mjs) |
 | [Parent carrying a cut tree](https://polyfork.dev/asset/parent-carrying-a-cut-tree-base) |  | 3,986 | [GLB](https://polyfork.dev/cdn/parent-carrying-a-cut-tree-base.glb) · [module](https://polyfork.dev/cdn/parent-carrying-a-cut-tree-base.mjs) |
@@ -315,6 +316,8 @@
 | [Velociraptor](https://polyfork.dev/asset/velociraptor-base) |  | 3,938 | [GLB](https://polyfork.dev/cdn/velociraptor-base.glb) · [module](https://polyfork.dev/cdn/velociraptor-base.mjs) |
 | [Village Chicken](https://polyfork.dev/asset/village-chicken-9ba715) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,190 | [GLB](https://polyfork.dev/cdn/village-chicken-9ba715.glb) · [module](https://polyfork.dev/cdn/village-chicken-9ba715.mjs) |
 | [Visitor with a camera](https://polyfork.dev/asset/visitor-with-a-camera-base) |  | 4,946 | [GLB](https://polyfork.dev/cdn/visitor-with-a-camera-base.glb) · [module](https://polyfork.dev/cdn/visitor-with-a-camera-base.mjs) |
+| [Warehouse apprentice](https://polyfork.dev/asset/warehouse-apprentice-base) |  | 4,936 | [GLB](https://polyfork.dev/cdn/warehouse-apprentice-base.glb) · [module](https://polyfork.dev/cdn/warehouse-apprentice-base.mjs) |
+| [Western Picture Horse](https://polyfork.dev/asset/western-picture-horse-2cb44d) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,000 | [GLB](https://polyfork.dev/cdn/western-picture-horse-2cb44d.glb) · [module](https://polyfork.dev/cdn/western-picture-horse-2cb44d.mjs) |
 | [Whisperer](https://polyfork.dev/asset/whisperer-base) |  | 4,806 | [GLB](https://polyfork.dev/cdn/whisperer-base.glb) · [module](https://polyfork.dev/cdn/whisperer-base.mjs) |
 | [Wide-Jawed Ghoul](https://polyfork.dev/asset/flesh-eater-base) |  | 3,194 | [GLB](https://polyfork.dev/cdn/flesh-eater-base.glb) · [module](https://polyfork.dev/cdn/flesh-eater-base.mjs) |
 | [Wild Horse](https://polyfork.dev/asset/wild-horse-047e93) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 2,997 | [GLB](https://polyfork.dev/cdn/wild-horse-047e93.glb) · [module](https://polyfork.dev/cdn/wild-horse-047e93.mjs) |

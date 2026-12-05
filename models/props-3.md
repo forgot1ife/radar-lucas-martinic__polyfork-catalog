@@ -1,11 +1,15 @@
 # Props
 
-2,355 free low-poly models. [All types](../README.md#browse-by-type)
+2,366 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Instrument Trolley](https://polyfork.dev/asset/instrument-trolley-bb1ff7) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 576 | [GLB](https://polyfork.dev/cdn/instrument-trolley-bb1ff7.glb) · [module](https://polyfork.dev/cdn/instrument-trolley-bb1ff7.mjs) |
+| [Interior Door Leaf](https://polyfork.dev/asset/interior-door-leaf-a02f28) | [Open Plan](../kits/open-plan-b2ebd3.md) | 402 | [GLB](https://polyfork.dev/cdn/interior-door-leaf-a02f28.glb) · [module](https://polyfork.dev/cdn/interior-door-leaf-a02f28.mjs) |
+| [Iron Chandelier](https://polyfork.dev/asset/iron-chandelier-1337dc) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 754 | [GLB](https://polyfork.dev/cdn/iron-chandelier-1337dc.glb) · [module](https://polyfork.dev/cdn/iron-chandelier-1337dc.mjs) |
+| [Iron Ingot](https://polyfork.dev/asset/iron-ingot-36697d) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 108 | [GLB](https://polyfork.dev/cdn/iron-ingot-36697d.glb) · [module](https://polyfork.dev/cdn/iron-ingot-36697d.mjs) |
 | [Iron Lamellar Cuirass](https://polyfork.dev/asset/iron-lamellar-cuirass-4729c9) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 1,500 | [GLB](https://polyfork.dev/cdn/iron-lamellar-cuirass-4729c9.glb) · [module](https://polyfork.dev/cdn/iron-lamellar-cuirass-4729c9.mjs) |
 | [Iron Ore Chunk](https://polyfork.dev/asset/iron-ore-chunk-1df386) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 666 | [GLB](https://polyfork.dev/cdn/iron-ore-chunk-1df386.glb) · [module](https://polyfork.dev/cdn/iron-ore-chunk-1df386.mjs) |
 | [Iron Ore Deposit](https://polyfork.dev/asset/iron-ore-deposit-577b67) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 802 | [GLB](https://polyfork.dev/cdn/iron-ore-deposit-577b67.glb) · [module](https://polyfork.dev/cdn/iron-ore-deposit-577b67.mjs) |
@@ -188,6 +192,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Maple Tree](https://polyfork.dev/asset/maple-tree-65fa12) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 422 | [GLB](https://polyfork.dev/cdn/maple-tree-65fa12.glb) · [module](https://polyfork.dev/cdn/maple-tree-65fa12.mjs) |
 | [Maraca](https://polyfork.dev/asset/maraca-dc6dce) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 738 | [GLB](https://polyfork.dev/cdn/maraca-dc6dce.glb) · [module](https://polyfork.dev/cdn/maraca-dc6dce.mjs) |
 | [Marble Exedra Bench](https://polyfork.dev/asset/marble-exedra-bench-f4e2d8) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,278 | [GLB](https://polyfork.dev/cdn/marble-exedra-bench-f4e2d8.glb) · [module](https://polyfork.dev/cdn/marble-exedra-bench-f4e2d8.mjs) |
+| [Marble Guardian Lion](https://polyfork.dev/asset/marble-guardian-lion-30db72) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,240 | [GLB](https://polyfork.dev/cdn/marble-guardian-lion-30db72.glb) · [module](https://polyfork.dev/cdn/marble-guardian-lion-30db72.mjs) |
 | [Marble Inlay Floor Tile](https://polyfork.dev/asset/marble-inlay-floor-tile-12f451) | [Hotel Casino kit](../kits/casino-3dd029.md) | 368 | [GLB](https://polyfork.dev/cdn/marble-inlay-floor-tile-12f451.glb) · [module](https://polyfork.dev/cdn/marble-inlay-floor-tile-12f451.mjs) |
 | [Marble Paving Tile](https://polyfork.dev/asset/marble-paving-tile-6e1ce4) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 392 | [GLB](https://polyfork.dev/cdn/marble-paving-tile-6e1ce4.glb) · [module](https://polyfork.dev/cdn/marble-paving-tile-6e1ce4.mjs) |
 | [Marble Statue on a Plinth](https://polyfork.dev/asset/marble-statue-on-a-a2c1e7) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,787 | [GLB](https://polyfork.dev/cdn/marble-statue-on-a-a2c1e7.glb) · [module](https://polyfork.dev/cdn/marble-statue-on-a-a2c1e7.mjs) |
@@ -398,6 +403,8 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Paper Shredder](https://polyfork.dev/asset/paper-shredder-5366a6) | [Office](../kits/office-794453.md) | 564 | [GLB](https://polyfork.dev/cdn/paper-shredder-5366a6.glb) · [module](https://polyfork.dev/cdn/paper-shredder-5366a6.mjs) |
 | [Paper Stack](https://polyfork.dev/asset/paper-stack-713359) | [Office](../kits/office-794453.md) | 466 | [GLB](https://polyfork.dev/cdn/paper-stack-713359.glb) · [module](https://polyfork.dev/cdn/paper-stack-713359.mjs) |
 | [PAPI Unit](https://polyfork.dev/asset/papi-unit-adc7c4) | [Airport](../kits/airport-43b137.md) | 826 | [GLB](https://polyfork.dev/cdn/papi-unit-adc7c4.glb) · [module](https://polyfork.dev/cdn/papi-unit-adc7c4.mjs) |
+| [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,483 | [GLB](https://polyfork.dev/cdn/papyrus-clump-dbcb0b.glb) · [module](https://polyfork.dev/cdn/papyrus-clump-dbcb0b.mjs) |
+| [Park Bench](https://polyfork.dev/asset/park-bench-3059dc) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 860 | [GLB](https://polyfork.dev/cdn/park-bench-3059dc.glb) · [module](https://polyfork.dev/cdn/park-bench-3059dc.mjs) |
 | [Park Bench](https://polyfork.dev/asset/park-bench-dc8b62) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 756 | [GLB](https://polyfork.dev/cdn/park-bench-dc8b62.glb) · [module](https://polyfork.dev/cdn/park-bench-dc8b62.mjs) |
 | [Park Drinking Fountain](https://polyfork.dev/asset/park-drinking-fountain-b1c25b) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 742 | [GLB](https://polyfork.dev/cdn/park-drinking-fountain-b1c25b.glb) · [module](https://polyfork.dev/cdn/park-drinking-fountain-b1c25b.mjs) |
 | [Parking Lot Tile](https://polyfork.dev/asset/parking-lot-tile-227439) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 324 | [GLB](https://polyfork.dev/cdn/parking-lot-tile-227439.glb) · [module](https://polyfork.dev/cdn/parking-lot-tile-227439.mjs) |
@@ -499,11 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Poplar Row Run](https://polyfork.dev/asset/poplar-row-run-cdc69f) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 339 | [GLB](https://polyfork.dev/cdn/poplar-row-run-cdc69f.glb) · [module](https://polyfork.dev/cdn/poplar-row-run-cdc69f.mjs) |
 | [Porch Awning Run](https://polyfork.dev/asset/porch-awning-run-4c0d13) | [Frontier Town](../kits/frontier-town-a0085b.md) | 362 | [GLB](https://polyfork.dev/cdn/porch-awning-run-4c0d13.glb) · [module](https://polyfork.dev/cdn/porch-awning-run-4c0d13.mjs) |
 | [Porch Cobweb Drape](https://polyfork.dev/asset/porch-cobweb-drape-6c2f0f) | [Halloween Night](../kits/halloween-night-46ade4.md) | 748 | [GLB](https://polyfork.dev/cdn/porch-cobweb-drape-6c2f0f.glb) · [module](https://polyfork.dev/cdn/porch-cobweb-drape-6c2f0f.mjs) |
-| [Porch Pumpkin Display](https://polyfork.dev/asset/porch-pumpkin-display-bbc997) | [Halloween Night](../kits/halloween-night-46ade4.md) | 873 | [GLB](https://polyfork.dev/cdn/porch-pumpkin-display-bbc997.glb) · [module](https://polyfork.dev/cdn/porch-pumpkin-display-bbc997.mjs) |
-| [Porch Rail Garland Run](https://polyfork.dev/asset/porch-rail-garland-run-e2ba7e) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 960 | [GLB](https://polyfork.dev/cdn/porch-rail-garland-run-e2ba7e.glb) · [module](https://polyfork.dev/cdn/porch-rail-garland-run-e2ba7e.mjs) |
-| [Porch Rocking Chair](https://polyfork.dev/asset/porch-rocking-chair-89b2d7) | [Frontier Town](../kits/frontier-town-a0085b.md) | 582 | [GLB](https://polyfork.dev/cdn/porch-rocking-chair-89b2d7.glb) · [module](https://polyfork.dev/cdn/porch-rocking-chair-89b2d7.mjs) |
-| [Porch Straw Bale](https://polyfork.dev/asset/porch-straw-bale-c47f80) | [Halloween Night](../kits/halloween-night-46ade4.md) | 756 | [GLB](https://polyfork.dev/cdn/porch-straw-bale-c47f80.glb) · [module](https://polyfork.dev/cdn/porch-straw-bale-c47f80.mjs) |
-| [Poro Paving Tile](https://polyfork.dev/asset/poro-paving-tile-2b46ac) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 864 | [GLB](https://polyfork.dev/cdn/poro-paving-tile-2b46ac.glb) · [module](https://polyfork.dev/cdn/poro-paving-tile-2b46ac.mjs) |
-| [Portable Device Charging Dock](https://polyfork.dev/asset/portable-device-charging-dock-b175a5) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 882 | [GLB](https://polyfork.dev/cdn/portable-device-charging-dock-b175a5.glb) · [module](https://polyfork.dev/cdn/portable-device-charging-dock-b175a5.mjs) |
-| [Portable Party Speaker](https://polyfork.dev/asset/portable-party-speaker-92cdc1) | [Skatepark kit](../kits/skatepark-0922a9.md) | 780 | [GLB](https://polyfork.dev/cdn/portable-party-speaker-92cdc1.glb) · [module](https://polyfork.dev/cdn/portable-party-speaker-92cdc1.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)

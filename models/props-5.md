@@ -1,11 +1,20 @@
 # Props
 
-2,355 free low-poly models. [All types](../README.md#browse-by-type)
+2,366 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Swallowtail Chrysalis](https://polyfork.dev/asset/swallowtail-chrysalis-bde444) | [Insect World kit](../kits/insect-world-e44b9f.md) | 660 | [GLB](https://polyfork.dev/cdn/swallowtail-chrysalis-bde444.glb) · [module](https://polyfork.dev/cdn/swallowtail-chrysalis-bde444.mjs) |
+| [Swim Raft](https://polyfork.dev/asset/swim-raft-6aefb5) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 832 | [GLB](https://polyfork.dev/cdn/swim-raft-6aefb5.glb) · [module](https://polyfork.dev/cdn/swim-raft-6aefb5.mjs) |
+| [Swinging Censer](https://polyfork.dev/asset/swinging-censer-bfd4ad) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 811 | [GLB](https://polyfork.dev/cdn/swinging-censer-bfd4ad.glb) · [module](https://polyfork.dev/cdn/swinging-censer-bfd4ad.mjs) |
+| [Swivel Gun](https://polyfork.dev/asset/swivel-gun-e06c4e) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 664 | [GLB](https://polyfork.dev/cdn/swivel-gun-e06c4e.glb) · [module](https://polyfork.dev/cdn/swivel-gun-e06c4e.mjs) |
+| [Sword](https://polyfork.dev/asset/sword-0e681b) |  | 458 | [GLB](https://polyfork.dev/cdn/sword-0e681b.glb) · [module](https://polyfork.dev/cdn/sword-0e681b.mjs) |
+| [Sycamore Fig Tree](https://polyfork.dev/asset/sycamore-fig-tree-f57765) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,483 | [GLB](https://polyfork.dev/cdn/sycamore-fig-tree-f57765.glb) · [module](https://polyfork.dev/cdn/sycamore-fig-tree-f57765.mjs) |
+| [Sycamore Seed](https://polyfork.dev/asset/sycamore-seed-24e5a2) | [Insect World kit](../kits/insect-world-e44b9f.md) | 658 | [GLB](https://polyfork.dev/cdn/sycamore-seed-24e5a2.glb) · [module](https://polyfork.dev/cdn/sycamore-seed-24e5a2.mjs) |
+| [Tab Bar](https://polyfork.dev/asset/tab-bar-02457c) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 812 | [GLB](https://polyfork.dev/cdn/tab-bar-02457c.glb) · [module](https://polyfork.dev/cdn/tab-bar-02457c.mjs) |
+| [Table Acropora](https://polyfork.dev/asset/table-acropora-883e0a) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 736 | [GLB](https://polyfork.dev/cdn/table-acropora-883e0a.glb) · [module](https://polyfork.dev/cdn/table-acropora-883e0a.mjs) |
 | [Table Candle Lantern](https://polyfork.dev/asset/table-candle-lantern-a7b5af) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 442 | [GLB](https://polyfork.dev/cdn/table-candle-lantern-a7b5af.glb) · [module](https://polyfork.dev/cdn/table-candle-lantern-a7b5af.mjs) |
 | [Table Coral](https://polyfork.dev/asset/table-coral-193fa6) | [Coral Reef](../kits/coral-reef-a7128a.md) | 396 | [GLB](https://polyfork.dev/cdn/table-coral-193fa6.glb) · [module](https://polyfork.dev/cdn/table-coral-193fa6.mjs) |
 | [Table Game Chair](https://polyfork.dev/asset/table-game-chair-ffa6c1) | [Hotel Casino kit](../kits/casino-3dd029.md) | 848 | [GLB](https://polyfork.dev/cdn/table-game-chair-ffa6c1.glb) · [module](https://polyfork.dev/cdn/table-game-chair-ffa6c1.mjs) |
@@ -117,6 +126,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Toy Figurine](https://polyfork.dev/asset/card-standee-9e8044) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 960 | [GLB](https://polyfork.dev/cdn/card-standee-9e8044.glb) · [module](https://polyfork.dev/cdn/card-standee-9e8044.mjs) |
 | [Toy Rocket](https://polyfork.dev/asset/toy-rocket-e51241) |  | 618 | [GLB](https://polyfork.dev/cdn/toy-rocket-e51241.glb) · [module](https://polyfork.dev/cdn/toy-rocket-e51241.mjs) |
 | [Toy Shelf](https://polyfork.dev/asset/toy-shelf-3b4390) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 1,437 | [GLB](https://polyfork.dev/cdn/toy-shelf-3b4390.glb) · [module](https://polyfork.dev/cdn/toy-shelf-3b4390.mjs) |
+| [Toy Town Road](https://polyfork.dev/asset/toy-town-road-acf9d4) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 168 | [GLB](https://polyfork.dev/cdn/toy-town-road-acf9d4.glb) · [module](https://polyfork.dev/cdn/toy-town-road-acf9d4.mjs) |
 | [Traffic Cone](https://polyfork.dev/asset/traffic-cone-247748) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 376 | [GLB](https://polyfork.dev/cdn/traffic-cone-247748.glb) · [module](https://polyfork.dev/cdn/traffic-cone-247748.mjs) |
 | [Traffic Cone](https://polyfork.dev/asset/traffic-cone-33e81e) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 200 | [GLB](https://polyfork.dev/cdn/traffic-cone-33e81e.glb) · [module](https://polyfork.dev/cdn/traffic-cone-33e81e.mjs) |
 | [Traffic Light](https://polyfork.dev/asset/traffic-light-b217a2) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 714 | [GLB](https://polyfork.dev/cdn/traffic-light-b217a2.glb) · [module](https://polyfork.dev/cdn/traffic-light-b217a2.mjs) |
@@ -218,6 +228,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Volcanic Boulder Cluster](https://polyfork.dev/asset/volcanic-boulder-cluster-7e29ea) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 648 | [GLB](https://polyfork.dev/cdn/volcanic-boulder-cluster-7e29ea.glb) · [module](https://polyfork.dev/cdn/volcanic-boulder-cluster-7e29ea.mjs) |
 | [VOR Navigation Beacon](https://polyfork.dev/asset/vor-navigation-beacon-9b32ff) | [Airport](../kits/airport-43b137.md) | 840 | [GLB](https://polyfork.dev/cdn/vor-navigation-beacon-9b32ff.glb) · [module](https://polyfork.dev/cdn/vor-navigation-beacon-9b32ff.mjs) |
 | [Vortex Mixer](https://polyfork.dev/asset/vortex-mixer-16aaab) | [Research Lab](../kits/research-lab-9b9b5d.md) | 504 | [GLB](https://polyfork.dev/cdn/vortex-mixer-16aaab.glb) · [module](https://polyfork.dev/cdn/vortex-mixer-16aaab.mjs) |
+| [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 835 | [GLB](https://polyfork.dev/cdn/votive-relief-stele-bbe671.glb) · [module](https://polyfork.dev/cdn/votive-relief-stele-bbe671.mjs) |
 | [Waist Belt with Belt Hook](https://polyfork.dev/asset/waist-belt-with-belt-d06d94) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 724 | [GLB](https://polyfork.dev/cdn/waist-belt-with-belt-d06d94.glb) · [module](https://polyfork.dev/cdn/waist-belt-with-belt-d06d94.mjs) |
 | [Waiting Room Chair](https://polyfork.dev/asset/waiting-room-chair-5e20cc) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 474 | [GLB](https://polyfork.dev/cdn/waiting-room-chair-5e20cc.glb) · [module](https://polyfork.dev/cdn/waiting-room-chair-5e20cc.mjs) |
 | [Walk-in Fume Hood](https://polyfork.dev/asset/walk-in-fume-hood-bbc294) | [Research Lab](../kits/research-lab-9b9b5d.md) | 580 | [GLB](https://polyfork.dev/cdn/walk-in-fume-hood-bbc294.glb) · [module](https://polyfork.dev/cdn/walk-in-fume-hood-bbc294.mjs) |
