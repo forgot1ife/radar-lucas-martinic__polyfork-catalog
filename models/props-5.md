@@ -1,11 +1,22 @@
 # Props
 
-2,366 free low-poly models. [All types](../README.md#browse-by-type)
+2,377 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Sunflower Seed](https://polyfork.dev/asset/sunflower-seed-b4fbbd) | [Insect World kit](../kits/insect-world-e44b9f.md) | 440 | [GLB](https://polyfork.dev/cdn/sunflower-seed-b4fbbd.glb) · [module](https://polyfork.dev/cdn/sunflower-seed-b4fbbd.mjs) |
+| [Supply Canister](https://polyfork.dev/asset/supply-canister-4b70f5) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 520 | [GLB](https://polyfork.dev/cdn/supply-canister-4b70f5.glb) · [module](https://polyfork.dev/cdn/supply-canister-4b70f5.mjs) |
+| [Supply Crate](https://polyfork.dev/asset/supply-crate-57aa8d) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 538 | [GLB](https://polyfork.dev/cdn/supply-crate-57aa8d.glb) · [module](https://polyfork.dev/cdn/supply-crate-57aa8d.mjs) |
+| [Supply Shelving Rack](https://polyfork.dev/asset/supply-shelving-rack-ae446a) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 636 | [GLB](https://polyfork.dev/cdn/supply-shelving-rack-ae446a.glb) · [module](https://polyfork.dev/cdn/supply-shelving-rack-ae446a.mjs) |
+| [Surface Pipe Run](https://polyfork.dev/asset/surface-pipe-run-62c4b3) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 504 | [GLB](https://polyfork.dev/cdn/surface-pipe-run-62c4b3.glb) · [module](https://polyfork.dev/cdn/surface-pipe-run-62c4b3.mjs) |
+| [Surgical Light](https://polyfork.dev/asset/surgical-light-7628dd) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 572 | [GLB](https://polyfork.dev/cdn/surgical-light-7628dd.glb) · [module](https://polyfork.dev/cdn/surgical-light-7628dd.mjs) |
+| [Surveillance Radar Head](https://polyfork.dev/asset/surveillance-radar-head-8e6bd0) | [Airport](../kits/airport-43b137.md) | 762 | [GLB](https://polyfork.dev/cdn/surveillance-radar-head-8e6bd0.glb) · [module](https://polyfork.dev/cdn/surveillance-radar-head-8e6bd0.mjs) |
+| [Survey Flag](https://polyfork.dev/asset/survey-flag-fa500f) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 308 | [GLB](https://polyfork.dev/cdn/survey-flag-fa500f.glb) · [module](https://polyfork.dev/cdn/survey-flag-fa500f.mjs) |
+| [Survival Door Insert](https://polyfork.dev/asset/survival-door-insert-3b50a8) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 840 | [GLB](https://polyfork.dev/cdn/survival-door-insert-3b50a8.glb) · [module](https://polyfork.dev/cdn/survival-door-insert-3b50a8.mjs) |
+| [Suspended Ceiling Grid Panel](https://polyfork.dev/asset/suspended-ceiling-grid-panel-ea01a3) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 308 | [GLB](https://polyfork.dev/cdn/suspended-ceiling-grid-panel-ea01a3.glb) · [module](https://polyfork.dev/cdn/suspended-ceiling-grid-panel-ea01a3.mjs) |
+| [Suspension Footbridge](https://polyfork.dev/asset/suspension-footbridge-cd21b1) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 1,164 | [GLB](https://polyfork.dev/cdn/suspension-footbridge-cd21b1.glb) · [module](https://polyfork.dev/cdn/suspension-footbridge-cd21b1.mjs) |
 | [Swallowtail Chrysalis](https://polyfork.dev/asset/swallowtail-chrysalis-bde444) | [Insect World kit](../kits/insect-world-e44b9f.md) | 660 | [GLB](https://polyfork.dev/cdn/swallowtail-chrysalis-bde444.glb) · [module](https://polyfork.dev/cdn/swallowtail-chrysalis-bde444.mjs) |
 | [Swim Raft](https://polyfork.dev/asset/swim-raft-6aefb5) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 832 | [GLB](https://polyfork.dev/cdn/swim-raft-6aefb5.glb) · [module](https://polyfork.dev/cdn/swim-raft-6aefb5.mjs) |
 | [Swinging Censer](https://polyfork.dev/asset/swinging-censer-bfd4ad) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 811 | [GLB](https://polyfork.dev/cdn/swinging-censer-bfd4ad.glb) · [module](https://polyfork.dev/cdn/swinging-censer-bfd4ad.mjs) |

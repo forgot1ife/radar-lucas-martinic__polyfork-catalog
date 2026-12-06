@@ -1,6 +1,6 @@
 # Buildings
 
-542 free low-poly models. [All types](../README.md#browse-by-type)
+543 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](buildings-2.md)
 
@@ -461,6 +461,7 @@ Page **1** [2](buildings-2.md)
 | [Structural Column Casing](https://polyfork.dev/asset/structural-column-casing-bc5956) | [Office](../kits/office-794453.md) | 1,248 | [GLB](https://polyfork.dev/cdn/structural-column-casing-bc5956.glb) · [module](https://polyfork.dev/cdn/structural-column-casing-bc5956.mjs) |
 | [Structural Corner Joint Shoe](https://polyfork.dev/asset/structural-corner-joint-shoe-47be8d) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,696 | [GLB](https://polyfork.dev/cdn/structural-corner-joint-shoe-47be8d.glb) · [module](https://polyfork.dev/cdn/structural-corner-joint-shoe-47be8d.mjs) |
 | [Studio Commissary](https://polyfork.dev/asset/studio-commissary-a5a785) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,330 | [GLB](https://polyfork.dev/cdn/studio-commissary-a5a785.glb) · [module](https://polyfork.dev/cdn/studio-commissary-a5a785.mjs) |
+| [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,838 | [GLB](https://polyfork.dev/cdn/studio-main-gate-58d7a2.glb) · [module](https://polyfork.dev/cdn/studio-main-gate-58d7a2.mjs) |
 | [Studio Water Tower](https://polyfork.dev/asset/studio-water-tower-52a41f) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,204 | [GLB](https://polyfork.dev/cdn/studio-water-tower-52a41f.glb) · [module](https://polyfork.dev/cdn/studio-water-tower-52a41f.mjs) |
 | [Stylobate Step Run](https://polyfork.dev/asset/stylobate-step-run-599ac9) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,758 | [GLB](https://polyfork.dev/cdn/stylobate-step-run-599ac9.glb) · [module](https://polyfork.dev/cdn/stylobate-step-run-599ac9.mjs) |
 | [Suburban Sitcom House Front](https://polyfork.dev/asset/suburban-sitcom-house-front-55c679) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,212 | [GLB](https://polyfork.dev/cdn/suburban-sitcom-house-front-55c679.glb) · [module](https://polyfork.dev/cdn/suburban-sitcom-house-front-55c679.mjs) |
@@ -505,5 +506,4 @@ Page **1** [2](buildings-2.md)
 | [Tupa Stone Tower](https://polyfork.dev/asset/tupa-stone-tower-801c13) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 1,786 | [GLB](https://polyfork.dev/cdn/tupa-stone-tower-801c13.glb) · [module](https://polyfork.dev/cdn/tupa-stone-tower-801c13.mjs) |
 | [Turning Stair Landing](https://polyfork.dev/asset/turning-stair-landing-066019) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,060 | [GLB](https://polyfork.dev/cdn/turning-stair-landing-066019.glb) · [module](https://polyfork.dev/cdn/turning-stair-landing-066019.mjs) |
 | [Turnstile Bank](https://polyfork.dev/asset/turnstile-bank-9294b4) | [Stadium](../kits/stadium-5db167.md) | 1,336 | [GLB](https://polyfork.dev/cdn/turnstile-bank-9294b4.glb) · [module](https://polyfork.dev/cdn/turnstile-bank-9294b4.mjs) |
-| [Two-Storey Family House](https://polyfork.dev/asset/two-storey-family-house-c63c4a) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 1,027 | [GLB](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.glb) · [module](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.mjs) |
 Page **1** [2](buildings-2.md)

@@ -1,11 +1,14 @@
 # Props
 
-2,366 free low-poly models. [All types](../README.md#browse-by-type)
+2,377 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Coralline Encrusting Patch](https://polyfork.dev/asset/coralline-encrusting-patch-9c403a) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 608 | [GLB](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.glb) · [module](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.mjs) |
+| [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 550 | [GLB](https://polyfork.dev/cdn/cordwood-pile-b5229b.glb) · [module](https://polyfork.dev/cdn/cordwood-pile-b5229b.mjs) |
+| [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 672 | [GLB](https://polyfork.dev/cdn/core-drill-rig-3b355e.glb) · [module](https://polyfork.dev/cdn/core-drill-rig-3b355e.mjs) |
 | [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/core-rulebook-4aedc7.glb) · [module](https://polyfork.dev/cdn/core-rulebook-4aedc7.mjs) |
 | [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 729 | [GLB](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.glb) · [module](https://polyfork.dev/cdn/corked-potion-vial-a6e7e9.mjs) |
 | [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 690 | [GLB](https://polyfork.dev/cdn/corn-crop-b71f2f.glb) · [module](https://polyfork.dev/cdn/corn-crop-b71f2f.mjs) |
@@ -28,6 +31,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Crater Terrain Blob](https://polyfork.dev/asset/crater-terrain-blob-bd6af6) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 400 | [GLB](https://polyfork.dev/cdn/crater-terrain-blob-bd6af6.glb) · [module](https://polyfork.dev/cdn/crater-terrain-blob-bd6af6.mjs) |
 | [Creek Footbridge](https://polyfork.dev/asset/creek-footbridge-d35cf7) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 780 | [GLB](https://polyfork.dev/cdn/creek-footbridge-d35cf7.glb) · [module](https://polyfork.dev/cdn/creek-footbridge-d35cf7.mjs) |
 | [Creosote Bush](https://polyfork.dev/asset/creosote-bush-5b17d5) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 1,543 | [GLB](https://polyfork.dev/cdn/creosote-bush-5b17d5.glb) · [module](https://polyfork.dev/cdn/creosote-bush-5b17d5.mjs) |
+| [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 572 | [GLB](https://polyfork.dev/cdn/crescent-moon-460c02.glb) · [module](https://polyfork.dev/cdn/crescent-moon-460c02.mjs) |
 | [Crescent Velvet Booth](https://polyfork.dev/asset/crescent-velvet-booth-c97ac6) | [Hotel Casino kit](../kits/casino-3dd029.md) | 698 | [GLB](https://polyfork.dev/cdn/crescent-velvet-booth-c97ac6.glb) · [module](https://polyfork.dev/cdn/crescent-velvet-booth-c97ac6.mjs) |
 | [Crimson Saddle Cloth](https://polyfork.dev/asset/crimson-saddle-cloth-c1b48e) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 868 | [GLB](https://polyfork.dev/cdn/crimson-saddle-cloth-c1b48e.glb) · [module](https://polyfork.dev/cdn/crimson-saddle-cloth-c1b48e.mjs) |
 | [Crockery Set](https://polyfork.dev/asset/crockery-set-43bd4b) | [Open Plan](../kits/open-plan-b2ebd3.md) | 688 | [GLB](https://polyfork.dev/cdn/crockery-set-43bd4b.glb) · [module](https://polyfork.dev/cdn/crockery-set-43bd4b.mjs) |
@@ -116,6 +120,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Dirt Terrain Blob](https://polyfork.dev/asset/dirt-terrain-blob-94e829) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 364 | [GLB](https://polyfork.dev/cdn/dirt-terrain-blob-94e829.glb) · [module](https://polyfork.dev/cdn/dirt-terrain-blob-94e829.mjs) |
 | [Dirt Tile](https://polyfork.dev/asset/dirt-tile-6f4470) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 518 | [GLB](https://polyfork.dev/cdn/dirt-tile-6f4470.glb) · [module](https://polyfork.dev/cdn/dirt-tile-6f4470.mjs) |
 | [Dirt Trail Strip](https://polyfork.dev/asset/dirt-trail-strip-1be7a6) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 112 | [GLB](https://polyfork.dev/cdn/dirt-trail-strip-1be7a6.glb) · [module](https://polyfork.dev/cdn/dirt-trail-strip-1be7a6.mjs) |
+| [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 172 | [GLB](https://polyfork.dev/cdn/discotheque-dance-floor-8c1b5b.glb) · [module](https://polyfork.dev/cdn/discotheque-dance-floor-8c1b5b.mjs) |
 | [Discus Cage](https://polyfork.dev/asset/discus-cage-2e0e7b) | [Stadium](../kits/stadium-5db167.md) | 372 | [GLB](https://polyfork.dev/cdn/discus-cage-2e0e7b.glb) · [module](https://polyfork.dev/cdn/discus-cage-2e0e7b.mjs) |
 | [Dishwasher](https://polyfork.dev/asset/dishwasher-977d65) | [Open Plan](../kits/open-plan-b2ebd3.md) | 492 | [GLB](https://polyfork.dev/cdn/dishwasher-977d65.glb) · [module](https://polyfork.dev/cdn/dishwasher-977d65.mjs) |
 | [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 172 | [GLB](https://polyfork.dev/cdn/display-plinth-7360f7.glb) · [module](https://polyfork.dev/cdn/display-plinth-7360f7.mjs) |
@@ -170,6 +175,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Emboque](https://polyfork.dev/asset/emboque-bfbc2e) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 798 | [GLB](https://polyfork.dev/cdn/emboque-bfbc2e.glb) · [module](https://polyfork.dev/cdn/emboque-bfbc2e.mjs) |
 | [Emerald Ore Deposit](https://polyfork.dev/asset/emerald-ore-deposit-4f0566) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 702 | [GLB](https://polyfork.dev/cdn/emerald-ore-deposit-4f0566.glb) · [module](https://polyfork.dev/cdn/emerald-ore-deposit-4f0566.mjs) |
 | [Emoji Reaction Bubble](https://polyfork.dev/asset/emoji-reaction-bubble-3e0321) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 988 | [GLB](https://polyfork.dev/cdn/emoji-reaction-bubble-3e0321.glb) · [module](https://polyfork.dev/cdn/emoji-reaction-bubble-3e0321.mjs) |
+| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 870 | [GLB](https://polyfork.dev/cdn/empty-picture-frame-513a3d.glb) · [module](https://polyfork.dev/cdn/empty-picture-frame-513a3d.mjs) |
 | [Encrusted Cargo Crate](https://polyfork.dev/asset/encrusted-cargo-crate-ce0760) | [Coral Reef](../kits/coral-reef-a7128a.md) | 744 | [GLB](https://polyfork.dev/cdn/encrusted-cargo-crate-ce0760.glb) · [module](https://polyfork.dev/cdn/encrusted-cargo-crate-ce0760.mjs) |
 | [Encrusted Reef Boulder](https://polyfork.dev/asset/encrusted-reef-boulder-972d95) | [Coral Reef](../kits/coral-reef-a7128a.md) | 724 | [GLB](https://polyfork.dev/cdn/encrusted-reef-boulder-972d95.glb) · [module](https://polyfork.dev/cdn/encrusted-reef-boulder-972d95.mjs) |
 | [Energy Cell](https://polyfork.dev/asset/energy-cell-1ee279) |  | 504 | [GLB](https://polyfork.dev/cdn/energy-cell-1ee279.glb) · [module](https://polyfork.dev/cdn/energy-cell-1ee279.mjs) |
@@ -500,10 +506,4 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [ILS Localizer Antenna Array](https://polyfork.dev/asset/ils-localizer-antenna-array-f094b7) | [Airport](../kits/airport-43b137.md) | 726 | [GLB](https://polyfork.dev/cdn/ils-localizer-antenna-array-f094b7.glb) · [module](https://polyfork.dev/cdn/ils-localizer-antenna-array-f094b7.mjs) |
 | [Incline Track](https://polyfork.dev/asset/incline-track-b10620) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 574 | [GLB](https://polyfork.dev/cdn/incline-track-b10620.glb) · [module](https://polyfork.dev/cdn/incline-track-b10620.mjs) |
 | [Infantry Mortar](https://polyfork.dev/asset/infantry-mortar-5b6799) |  | 442 | [GLB](https://polyfork.dev/cdn/infantry-mortar-5b6799.glb) · [module](https://polyfork.dev/cdn/infantry-mortar-5b6799.mjs) |
-| [Inflatable Team Tunnel](https://polyfork.dev/asset/inflatable-team-tunnel-c71c5c) | [Stadium](../kits/stadium-5db167.md) | 772 | [GLB](https://polyfork.dev/cdn/inflatable-team-tunnel-c71c5c.glb) · [module](https://polyfork.dev/cdn/inflatable-team-tunnel-c71c5c.mjs) |
-| [Ingot Mould](https://polyfork.dev/asset/ingot-mould-413a2c) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 440 | [GLB](https://polyfork.dev/cdn/ingot-mould-413a2c.glb) · [module](https://polyfork.dev/cdn/ingot-mould-413a2c.mjs) |
-| [Ingot Stack](https://polyfork.dev/asset/ingot-stack-73e1e8) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 376 | [GLB](https://polyfork.dev/cdn/ingot-stack-73e1e8.glb) · [module](https://polyfork.dev/cdn/ingot-stack-73e1e8.mjs) |
-| [Initiative Tent Card](https://polyfork.dev/asset/initiative-tent-card-2fe4ff) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 490 | [GLB](https://polyfork.dev/cdn/initiative-tent-card-2fe4ff.glb) · [module](https://polyfork.dev/cdn/initiative-tent-card-2fe4ff.mjs) |
-| [Injector](https://polyfork.dev/asset/injector-f08bef) |  | 838 | [GLB](https://polyfork.dev/cdn/injector-f08bef.glb) · [module](https://polyfork.dev/cdn/injector-f08bef.mjs) |
-| [Input Field](https://polyfork.dev/asset/input-field-02a402) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 748 | [GLB](https://polyfork.dev/cdn/input-field-02a402.glb) · [module](https://polyfork.dev/cdn/input-field-02a402.mjs) |
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)

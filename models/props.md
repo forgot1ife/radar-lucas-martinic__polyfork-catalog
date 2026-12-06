@@ -1,11 +1,12 @@
 # Props
 
-2,366 free low-poly models. [All types](../README.md#browse-by-type)
+2,377 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,102 | [GLB](https://polyfork.dev/cdn/1960s-colour-tv-studio-d78513.glb) · [module](https://polyfork.dev/cdn/1960s-colour-tv-studio-d78513.mjs) |
 | [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,190 | [GLB](https://polyfork.dev/cdn/1970s-daylight-discharge-lamp-4113bd.glb) · [module](https://polyfork.dev/cdn/1970s-daylight-discharge-lamp-4113bd.mjs) |
 | [35 mm Reflex Camera on Tripod](https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,076 | [GLB](https://polyfork.dev/cdn/35-mm-reflex-camera-dc12e7.glb) · [module](https://polyfork.dev/cdn/35-mm-reflex-camera-dc12e7.mjs) |
 | [A-Frame Cut Tree Rack](https://polyfork.dev/asset/a-frame-cut-tree-7bb743) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 742 | [GLB](https://polyfork.dev/cdn/a-frame-cut-tree-7bb743.glb) · [module](https://polyfork.dev/cdn/a-frame-cut-tree-7bb743.mjs) |
@@ -112,6 +113,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Backyard Swing Set](https://polyfork.dev/asset/backyard-swing-set-38637e) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 568 | [GLB](https://polyfork.dev/cdn/backyard-swing-set-38637e.glb) · [module](https://polyfork.dev/cdn/backyard-swing-set-38637e.mjs) |
 | [Backyard Trampoline](https://polyfork.dev/asset/backyard-trampoline-2779ec) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 588 | [GLB](https://polyfork.dev/cdn/backyard-trampoline-2779ec.glb) · [module](https://polyfork.dev/cdn/backyard-trampoline-2779ec.mjs) |
 | [Baggage Reclaim Carousel](https://polyfork.dev/asset/baggage-reclaim-carousel-7ceef0) | [Airport](../kits/airport-43b137.md) | 276 | [GLB](https://polyfork.dev/cdn/baggage-reclaim-carousel-7ceef0.glb) · [module](https://polyfork.dev/cdn/baggage-reclaim-carousel-7ceef0.mjs) |
+| [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 958 | [GLB](https://polyfork.dev/cdn/balance-scale-61163b.glb) · [module](https://polyfork.dev/cdn/balance-scale-61163b.mjs) |
 | [Ball Bin](https://polyfork.dev/asset/ball-bin-3198fe) |  | 724 | [GLB](https://polyfork.dev/cdn/ball-bin-3198fe.glb) · [module](https://polyfork.dev/cdn/ball-bin-3198fe.mjs) |
 | [Ball Cart](https://polyfork.dev/asset/ball-cart-8274fd) | [Stadium](../kits/stadium-5db167.md) | 1,155 | [GLB](https://polyfork.dev/cdn/ball-cart-8274fd.glb) · [module](https://polyfork.dev/cdn/ball-cart-8274fd.mjs) |
 | [Ballast Heap](https://polyfork.dev/asset/ballast-heap-2fb138) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 808 | [GLB](https://polyfork.dev/cdn/ballast-heap-2fb138.glb) · [module](https://polyfork.dev/cdn/ballast-heap-2fb138.mjs) |
@@ -357,6 +359,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Ceramic Pot Stall](https://polyfork.dev/asset/ceramic-pot-stall-7e9181) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 816 | [GLB](https://polyfork.dev/cdn/ceramic-pot-stall-7e9181.glb) · [module](https://polyfork.dev/cdn/ceramic-pot-stall-7e9181.mjs) |
 | [Chafing Dish](https://polyfork.dev/asset/chafing-dish-fe3524) | [Hotel Casino kit](../kits/casino-3dd029.md) | 808 | [GLB](https://polyfork.dev/cdn/chafing-dish-fe3524.glb) · [module](https://polyfork.dev/cdn/chafing-dish-fe3524.mjs) |
 | [Chain Crew Set](https://polyfork.dev/asset/chain-crew-set-f2efdc) | [Stadium](../kits/stadium-5db167.md) | 944 | [GLB](https://polyfork.dev/cdn/chain-crew-set-f2efdc.glb) · [module](https://polyfork.dev/cdn/chain-crew-set-f2efdc.mjs) |
+| [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 600 | [GLB](https://polyfork.dev/cdn/chain-segment-0ef5e7.glb) · [module](https://polyfork.dev/cdn/chain-segment-0ef5e7.mjs) |
 | [Chain-Link Fence Run](https://polyfork.dev/asset/chain-link-fence-run-6c3d68) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 572 | [GLB](https://polyfork.dev/cdn/chain-link-fence-run-6c3d68.glb) · [module](https://polyfork.dev/cdn/chain-link-fence-run-6c3d68.mjs) |
 | [Chained Book Lectern](https://polyfork.dev/asset/chained-book-lectern-381597) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 724 | [GLB](https://polyfork.dev/cdn/chained-book-lectern-381597.glb) · [module](https://polyfork.dev/cdn/chained-book-lectern-381597.mjs) |
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) |  | 740 | [GLB](https://polyfork.dev/cdn/chakram-fe3ecf.glb) · [module](https://polyfork.dev/cdn/chakram-fe3ecf.mjs) |
@@ -503,7 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Coral Frag Rack](https://polyfork.dev/asset/coral-frag-rack-a0e7f9) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 972 | [GLB](https://polyfork.dev/cdn/coral-frag-rack-a0e7f9.glb) · [module](https://polyfork.dev/cdn/coral-frag-rack-a0e7f9.mjs) |
 | [Coral Pinnacle](https://polyfork.dev/asset/coral-pinnacle-0d9756) | [Coral Reef](../kits/coral-reef-a7128a.md) | 630 | [GLB](https://polyfork.dev/cdn/coral-pinnacle-0d9756.glb) · [module](https://polyfork.dev/cdn/coral-pinnacle-0d9756.mjs) |
 | [Coral Rubble Seabed Tile](https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f) | [Coral Reef](../kits/coral-reef-a7128a.md) | 520 | [GLB](https://polyfork.dev/cdn/coral-rubble-seabed-tile-772a1f.glb) · [module](https://polyfork.dev/cdn/coral-rubble-seabed-tile-772a1f.mjs) |
-| [Coralline Encrusting Patch](https://polyfork.dev/asset/coralline-encrusting-patch-9c403a) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 608 | [GLB](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.glb) · [module](https://polyfork.dev/cdn/coralline-encrusting-patch-9c403a.mjs) |
-| [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 550 | [GLB](https://polyfork.dev/cdn/cordwood-pile-b5229b.glb) · [module](https://polyfork.dev/cdn/cordwood-pile-b5229b.mjs) |
-| [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 672 | [GLB](https://polyfork.dev/cdn/core-drill-rig-3b355e.glb) · [module](https://polyfork.dev/cdn/core-drill-rig-3b355e.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

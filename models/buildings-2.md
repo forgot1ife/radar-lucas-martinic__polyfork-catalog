@@ -1,11 +1,12 @@
 # Buildings
 
-542 free low-poly models. [All types](../README.md#browse-by-type)
+543 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Two-Storey Family House](https://polyfork.dev/asset/two-storey-family-house-c63c4a) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 1,027 | [GLB](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.glb) · [module](https://polyfork.dev/cdn/two-storey-family-house-c63c4a.mjs) |
 | [Two-Storey Shophouse](https://polyfork.dev/asset/two-storey-shophouse-183790) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 1,250 | [GLB](https://polyfork.dev/cdn/two-storey-shophouse-183790.glb) · [module](https://polyfork.dev/cdn/two-storey-shophouse-183790.mjs) |
 | [Two-Story House](https://polyfork.dev/asset/two-story-house-40f6dc) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,554 | [GLB](https://polyfork.dev/cdn/two-story-house-40f6dc.glb) · [module](https://polyfork.dev/cdn/two-story-house-40f6dc.mjs) |
 | [Undertaker's](https://polyfork.dev/asset/undertaker-s-3e1285) | [Frontier Town](../kits/frontier-town-a0085b.md) | 950 | [GLB](https://polyfork.dev/cdn/undertaker-s-3e1285.glb) · [module](https://polyfork.dev/cdn/undertaker-s-3e1285.mjs) |
