@@ -1,11 +1,16 @@
 # Buildings
 
-546 free low-poly models. [All types](../README.md#browse-by-type)
+551 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Toy Town Hospital](https://polyfork.dev/asset/toy-town-hospital-81dd0c) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 2,242 | [GLB](https://polyfork.dev/cdn/toy-town-hospital-81dd0c.glb) · [module](https://polyfork.dev/cdn/toy-town-hospital-81dd0c.mjs) |
+| [Toy Town School](https://polyfork.dev/asset/toy-town-school-fa7bb1) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 2,707 | [GLB](https://polyfork.dev/cdn/toy-town-school-fa7bb1.glb) · [module](https://polyfork.dev/cdn/toy-town-school-fa7bb1.mjs) |
+| [Transit Station Module](https://polyfork.dev/asset/transit-station-module-ffb6c1) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 692 | [GLB](https://polyfork.dev/cdn/transit-station-module-ffb6c1.glb) · [module](https://polyfork.dev/cdn/transit-station-module-ffb6c1.mjs) |
+| [Trapdoor Pit](https://polyfork.dev/asset/trapdoor-pit-8d9a78) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 1,470 | [GLB](https://polyfork.dev/cdn/trapdoor-pit-8d9a78.glb) · [module](https://polyfork.dev/cdn/trapdoor-pit-8d9a78.mjs) |
+| [Treasury](https://polyfork.dev/asset/treasury-3fa069) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 3,148 | [GLB](https://polyfork.dev/cdn/treasury-3fa069.glb) · [module](https://polyfork.dev/cdn/treasury-3fa069.mjs) |
 | [Tupa Stone Tower](https://polyfork.dev/asset/tupa-stone-tower-801c13) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 1,786 | [GLB](https://polyfork.dev/cdn/tupa-stone-tower-801c13.glb) · [module](https://polyfork.dev/cdn/tupa-stone-tower-801c13.mjs) |
 | [Turning Stair Landing](https://polyfork.dev/asset/turning-stair-landing-066019) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,060 | [GLB](https://polyfork.dev/cdn/turning-stair-landing-066019.glb) · [module](https://polyfork.dev/cdn/turning-stair-landing-066019.mjs) |
 | [Turnstile Bank](https://polyfork.dev/asset/turnstile-bank-9294b4) | [Stadium](../kits/stadium-5db167.md) | 1,336 | [GLB](https://polyfork.dev/cdn/turnstile-bank-9294b4.glb) · [module](https://polyfork.dev/cdn/turnstile-bank-9294b4.mjs) |
@@ -21,9 +26,9 @@ Page [1](buildings.md) **2**
 | [Vented Chemical Storage Cabinet](https://polyfork.dev/asset/vented-chemical-storage-cabinet-91b061) | [Research Lab](../kits/research-lab-9b9b5d.md) | 1,143 | [GLB](https://polyfork.dev/cdn/vented-chemical-storage-cabinet-91b061.glb) · [module](https://polyfork.dev/cdn/vented-chemical-storage-cabinet-91b061.mjs) |
 | [Vertical Farm Tower](https://polyfork.dev/asset/vertical-farm-tower-77d887) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 860 | [GLB](https://polyfork.dev/cdn/vertical-farm-tower-77d887.glb) · [module](https://polyfork.dev/cdn/vertical-farm-tower-77d887.mjs) |
 | [Village Gatehouse](https://polyfork.dev/asset/village-gatehouse-181a9e) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,628 | [GLB](https://polyfork.dev/cdn/village-gatehouse-181a9e.glb) · [module](https://polyfork.dev/cdn/village-gatehouse-181a9e.mjs) |
-| [Village Shopfront](https://polyfork.dev/asset/village-shopfront-d3088e) |  | 2,208 | [GLB](https://polyfork.dev/cdn/village-shopfront-d3088e.glb) · [module](https://polyfork.dev/cdn/village-shopfront-d3088e.mjs) |
+| [Village Shopfront](https://polyfork.dev/asset/village-shopfront-d3088e) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 2,208 | [GLB](https://polyfork.dev/cdn/village-shopfront-d3088e.glb) · [module](https://polyfork.dev/cdn/village-shopfront-d3088e.mjs) |
 | [Village Tavern](https://polyfork.dev/asset/village-tavern-4e94e3) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,996 | [GLB](https://polyfork.dev/cdn/village-tavern-4e94e3.glb) · [module](https://polyfork.dev/cdn/village-tavern-4e94e3.mjs) |
-| [Vine Pergola Run](https://polyfork.dev/asset/vine-pergola-run-6e5929) |  | 3,270 | [GLB](https://polyfork.dev/cdn/vine-pergola-run-6e5929.glb) · [module](https://polyfork.dev/cdn/vine-pergola-run-6e5929.mjs) |
+| [Vine Pergola Run](https://polyfork.dev/asset/vine-pergola-run-6e5929) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 3,270 | [GLB](https://polyfork.dev/cdn/vine-pergola-run-6e5929.glb) · [module](https://polyfork.dev/cdn/vine-pergola-run-6e5929.mjs) |
 | [Votive Naiskos Shrine](https://polyfork.dev/asset/votive-naiskos-shrine-ccebf2) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 2,030 | [GLB](https://polyfork.dev/cdn/votive-naiskos-shrine-ccebf2.glb) · [module](https://polyfork.dev/cdn/votive-naiskos-shrine-ccebf2.mjs) |
 | [Wall Bench Spine](https://polyfork.dev/asset/wall-bench-spine-8c30d2) | [Research Lab](../kits/research-lab-9b9b5d.md) | 704 | [GLB](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.glb) · [module](https://polyfork.dev/cdn/wall-bench-spine-8c30d2.mjs) |
 | [Wall Breach Repair Insert](https://polyfork.dev/asset/wall-breach-repair-insert-13ce6b) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 1,346 | [GLB](https://polyfork.dev/cdn/wall-breach-repair-insert-13ce6b.glb) · [module](https://polyfork.dev/cdn/wall-breach-repair-insert-13ce6b.mjs) |
@@ -44,7 +49,7 @@ Page [1](buildings.md) **2**
 | [Water Tower](https://polyfork.dev/asset/water-tower-7eb7ec) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 1,927 | [GLB](https://polyfork.dev/cdn/water-tower-7eb7ec.glb) · [module](https://polyfork.dev/cdn/water-tower-7eb7ec.mjs) |
 | [Water Tower](https://polyfork.dev/asset/water-tower-dd6200) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 2,024 | [GLB](https://polyfork.dev/cdn/water-tower-dd6200.glb) · [module](https://polyfork.dev/cdn/water-tower-dd6200.mjs) |
 | [Water Trip-Hammer Mill](https://polyfork.dev/asset/water-trip-hammer-mill-c301d5) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,764 | [GLB](https://polyfork.dev/cdn/water-trip-hammer-mill-c301d5.glb) · [module](https://polyfork.dev/cdn/water-trip-hammer-mill-c301d5.mjs) |
-| [Waterfront Taverna](https://polyfork.dev/asset/waterfront-taverna-4e63bf) |  | 2,140 | [GLB](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.glb) · [module](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.mjs) |
+| [Waterfront Taverna](https://polyfork.dev/asset/waterfront-taverna-4e63bf) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 2,140 | [GLB](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.glb) · [module](https://polyfork.dev/cdn/waterfront-taverna-4e63bf.mjs) |
 | [Western Street False Front](https://polyfork.dev/asset/western-street-false-front-5af8e0) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,000 | [GLB](https://polyfork.dev/cdn/western-street-false-front-5af8e0.glb) · [module](https://polyfork.dev/cdn/western-street-false-front-5af8e0.mjs) |
 | [Wide Shophouse](https://polyfork.dev/asset/wide-shophouse-089f20) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 988 | [GLB](https://polyfork.dev/cdn/wide-shophouse-089f20.glb) · [module](https://polyfork.dev/cdn/wide-shophouse-089f20.mjs) |
 | [Wild Honeycomb Panel](https://polyfork.dev/asset/wild-honeycomb-panel-877542) | [Insect World kit](../kits/insect-world-e44b9f.md) | 1,972 | [GLB](https://polyfork.dev/cdn/wild-honeycomb-panel-877542.glb) · [module](https://polyfork.dev/cdn/wild-honeycomb-panel-877542.mjs) |
