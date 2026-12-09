@@ -1,6 +1,6 @@
 # Animals
 
-342 free low-poly models. [All types](../README.md#browse-by-type)
+344 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -75,6 +75,7 @@
 | [Court jester](https://polyfork.dev/asset/court-jester-base) |  | 4,840 | [GLB](https://polyfork.dev/cdn/court-jester-base.glb) · [module](https://polyfork.dev/cdn/court-jester-base.mjs) |
 | [Cove Parrot](https://polyfork.dev/asset/cove-parrot-17850c) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 2,964 | [GLB](https://polyfork.dev/cdn/cove-parrot-17850c.glb) · [module](https://polyfork.dev/cdn/cove-parrot-17850c.mjs) |
 | [Cow](https://polyfork.dev/asset/cow-base) |  | 2,538 | [GLB](https://polyfork.dev/cdn/cow-base.glb) · [module](https://polyfork.dev/cdn/cow-base.mjs) |
+| [Cowboy extra](https://polyfork.dev/asset/cowboy-extra-base) |  | 4,950 | [GLB](https://polyfork.dev/cdn/cowboy-extra-base.glb) · [module](https://polyfork.dev/cdn/cowboy-extra-base.mjs) |
 | [Crocodile](https://polyfork.dev/asset/crocodile-base) |  | 3,670 | [GLB](https://polyfork.dev/cdn/crocodile-base.glb) · [module](https://polyfork.dev/cdn/crocodile-base.mjs) |
 | [Crossbowman](https://polyfork.dev/asset/crossbowman-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/crossbowman-base.glb) · [module](https://polyfork.dev/cdn/crossbowman-base.mjs) |
 | [Crow](https://polyfork.dev/asset/crow-base) |  | 2,996 | [GLB](https://polyfork.dev/cdn/crow-base.glb) · [module](https://polyfork.dev/cdn/crow-base.mjs) |
@@ -181,6 +182,7 @@
 | [Kite kid](https://polyfork.dev/asset/kite-kid-base) |  | 3,024 | [GLB](https://polyfork.dev/cdn/kite-kid-base.glb) · [module](https://polyfork.dev/cdn/kite-kid-base.mjs) |
 | [Koi](https://polyfork.dev/asset/koi-base) |  | 3,508 | [GLB](https://polyfork.dev/cdn/koi-base.glb) · [module](https://polyfork.dev/cdn/koi-base.mjs) |
 | [Lancer Rider](https://polyfork.dev/asset/lancer-rider-12d854) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 5,000 | [GLB](https://polyfork.dev/cdn/lancer-rider-12d854.glb) · [module](https://polyfork.dev/cdn/lancer-rider-12d854.mjs) |
+| [Leading lady](https://polyfork.dev/asset/leading-lady-base) |  | 4,908 | [GLB](https://polyfork.dev/cdn/leading-lady-base.glb) · [module](https://polyfork.dev/cdn/leading-lady-base.mjs) |
 | [Leading man](https://polyfork.dev/asset/leading-man-base) |  | 4,986 | [GLB](https://polyfork.dev/cdn/leading-man-base.glb) · [module](https://polyfork.dev/cdn/leading-man-base.mjs) |
 | [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 4,986 | [GLB](https://polyfork.dev/cdn/leading-man-d3366a.glb) · [module](https://polyfork.dev/cdn/leading-man-d3366a.mjs) |
 | [Leaf-Shawled Forest Witch](https://polyfork.dev/asset/forest-witch-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/forest-witch-base.glb) · [module](https://polyfork.dev/cdn/forest-witch-base.mjs) |

@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**3,928 free low-poly 3D models and 40 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**3,930 free low-poly 3D models and 40 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -161,7 +161,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 342 |
+| [Animals](models/animals.md) | 344 |
 | [Buildings](models/buildings.md) | 551 |
 | [Vehicles](models/vehicles.md) | 259 |
 | [Props](models/props.md) | 2,410 |
