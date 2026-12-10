@@ -1,11 +1,23 @@
 # Props
 
-2,410 free low-poly models. [All types](../README.md#browse-by-type)
+2,430 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Horse Rear Barding](https://polyfork.dev/asset/horse-rear-barding-0309c8) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 884 | [GLB](https://polyfork.dev/cdn/horse-rear-barding-0309c8.glb) · [module](https://polyfork.dev/cdn/horse-rear-barding-0309c8.mjs) |
+| [Horse Tether Rail](https://polyfork.dev/asset/horse-tether-rail-b26462) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 676 | [GLB](https://polyfork.dev/cdn/horse-tether-rail-b26462.glb) · [module](https://polyfork.dev/cdn/horse-tether-rail-b26462.mjs) |
+| [Hospital Bed](https://polyfork.dev/asset/hospital-bed-31132d) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 730 | [GLB](https://polyfork.dev/cdn/hospital-bed-31132d.glb) · [module](https://polyfork.dev/cdn/hospital-bed-31132d.mjs) |
+| [Hot Dog Cart](https://polyfork.dev/asset/hot-dog-cart-115192) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 764 | [GLB](https://polyfork.dev/cdn/hot-dog-cart-115192.glb) · [module](https://polyfork.dev/cdn/hot-dog-cart-115192.mjs) |
+| [Hot Spring Pool](https://polyfork.dev/asset/hot-spring-pool-26312c) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 680 | [GLB](https://polyfork.dev/cdn/hot-spring-pool-26312c.glb) · [module](https://polyfork.dev/cdn/hot-spring-pool-26312c.mjs) |
+| [Hotel Ice Machine](https://polyfork.dev/asset/hotel-ice-machine-e71ab2) | [Hotel Casino kit](../kits/casino-3dd029.md) | 474 | [GLB](https://polyfork.dev/cdn/hotel-ice-machine-e71ab2.glb) · [module](https://polyfork.dev/cdn/hotel-ice-machine-e71ab2.mjs) |
+| [Hotel King Bed](https://polyfork.dev/asset/hotel-king-bed-c15761) | [Hotel Casino kit](../kits/casino-3dd029.md) | 597 | [GLB](https://polyfork.dev/cdn/hotel-king-bed-c15761.glb) · [module](https://polyfork.dev/cdn/hotel-king-bed-c15761.mjs) |
+| [Housekeeping Cart](https://polyfork.dev/asset/housekeeping-cart-4df085) | [Hotel Casino kit](../kits/casino-3dd029.md) | 908 | [GLB](https://polyfork.dev/cdn/housekeeping-cart-4df085.glb) · [module](https://polyfork.dev/cdn/housekeeping-cart-4df085.mjs) |
+| [Huaso Spurs](https://polyfork.dev/asset/huaso-spurs-d78230) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 816 | [GLB](https://polyfork.dev/cdn/huaso-spurs-d78230.glb) · [module](https://polyfork.dev/cdn/huaso-spurs-d78230.mjs) |
+| [Huddle Booth](https://polyfork.dev/asset/huddle-booth-4d63e7) | [Office](../kits/office-794453.md) | 516 | [GLB](https://polyfork.dev/cdn/huddle-booth-4d63e7.glb) · [module](https://polyfork.dev/cdn/huddle-booth-4d63e7.mjs) |
+| [Hue Gourd Vessel](https://polyfork.dev/asset/hue-gourd-vessel-47af0f) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 872 | [GLB](https://polyfork.dev/cdn/hue-gourd-vessel-47af0f.glb) · [module](https://polyfork.dev/cdn/hue-gourd-vessel-47af0f.mjs) |
+| [Hung Stocking Set](https://polyfork.dev/asset/hung-stocking-set-6191aa) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 1,222 | [GLB](https://polyfork.dev/cdn/hung-stocking-set-6191aa.glb) · [module](https://polyfork.dev/cdn/hung-stocking-set-6191aa.mjs) |
 | [HVAC Condenser Unit](https://polyfork.dev/asset/hvac-condenser-unit-a41b8d) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 494 | [GLB](https://polyfork.dev/cdn/hvac-condenser-unit-a41b8d.glb) · [module](https://polyfork.dev/cdn/hvac-condenser-unit-a41b8d.mjs) |
 | [Hydraulic Car Lift](https://polyfork.dev/asset/hydraulic-car-lift-a5dd34) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 834 | [GLB](https://polyfork.dev/cdn/hydraulic-car-lift-a5dd34.glb) · [module](https://polyfork.dev/cdn/hydraulic-car-lift-a5dd34.mjs) |
 | [IBC Tote](https://polyfork.dev/asset/ibc-tote-88385a) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 926 | [GLB](https://polyfork.dev/cdn/ibc-tote-88385a.glb) · [module](https://polyfork.dev/cdn/ibc-tote-88385a.mjs) |
@@ -494,16 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)
 | [Pit Podium](https://polyfork.dev/asset/pit-podium-c70397) | [Hotel Casino kit](../kits/casino-3dd029.md) | 588 | [GLB](https://polyfork.dev/cdn/pit-podium-c70397.glb) · [module](https://polyfork.dev/cdn/pit-podium-c70397.mjs) |
 | [Pitch Marker Post](https://polyfork.dev/asset/pitch-marker-post-a87f8f) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 158 | [GLB](https://polyfork.dev/cdn/pitch-marker-post-a87f8f.glb) · [module](https://polyfork.dev/cdn/pitch-marker-post-a87f8f.mjs) |
 | [Pitch Roller](https://polyfork.dev/asset/pitch-roller-21c373) | [Stadium](../kits/stadium-5db167.md) | 592 | [GLB](https://polyfork.dev/cdn/pitch-roller-21c373.glb) · [module](https://polyfork.dev/cdn/pitch-roller-21c373.mjs) |
-| [Pitch Torch](https://polyfork.dev/asset/pitch-torch-79d752) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 679 | [GLB](https://polyfork.dev/cdn/pitch-torch-79d752.glb) · [module](https://polyfork.dev/cdn/pitch-torch-79d752.mjs) |
-| [Plane Tree](https://polyfork.dev/asset/plane-tree-01be2e) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,037 | [GLB](https://polyfork.dev/cdn/plane-tree-01be2e.glb) · [module](https://polyfork.dev/cdn/plane-tree-01be2e.mjs) |
-| [Plank Bench](https://polyfork.dev/asset/plank-bench-c46528) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 402 | [GLB](https://polyfork.dev/cdn/plank-bench-c46528.glb) · [module](https://polyfork.dev/cdn/plank-bench-c46528.mjs) |
-| [Plank Trough](https://polyfork.dev/asset/plank-trough-baf3d5) | [Frontier Town](../kits/frontier-town-a0085b.md) | 590 | [GLB](https://polyfork.dev/cdn/plank-trough-baf3d5.glb) · [module](https://polyfork.dev/cdn/plank-trough-baf3d5.mjs) |
-| [Plank Walkway Tile](https://polyfork.dev/asset/plank-walkway-tile-667ff1) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 182 | [GLB](https://polyfork.dev/cdn/plank-walkway-tile-667ff1.glb) · [module](https://polyfork.dev/cdn/plank-walkway-tile-667ff1.mjs) |
-| [Plant Fibre Retting Trough](https://polyfork.dev/asset/plant-fibre-retting-trough-0e8969) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 840 | [GLB](https://polyfork.dev/cdn/plant-fibre-retting-trough-0e8969.glb) · [module](https://polyfork.dev/cdn/plant-fibre-retting-trough-0e8969.mjs) |
-| [Planter](https://polyfork.dev/asset/planter-f0dab0) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 260 | [GLB](https://polyfork.dev/cdn/planter-f0dab0.glb) · [module](https://polyfork.dev/cdn/planter-f0dab0.mjs) |
-| [Planter Trough Divider](https://polyfork.dev/asset/planter-trough-divider-1b0ead) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 332 | [GLB](https://polyfork.dev/cdn/planter-trough-divider-1b0ead.glb) · [module](https://polyfork.dev/cdn/planter-trough-divider-1b0ead.mjs) |
-| [Plaster Ceiling Panel](https://polyfork.dev/asset/plaster-ceiling-panel-c4727a) | [Open Plan](../kits/open-plan-b2ebd3.md) | 416 | [GLB](https://polyfork.dev/cdn/plaster-ceiling-panel-c4727a.glb) · [module](https://polyfork.dev/cdn/plaster-ceiling-panel-c4727a.mjs) |
-| [Plastic Drum](https://polyfork.dev/asset/plastic-drum-da992f) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 616 | [GLB](https://polyfork.dev/cdn/plastic-drum-da992f.glb) · [module](https://polyfork.dev/cdn/plastic-drum-da992f.mjs) |
-| [Plate Montipora](https://polyfork.dev/asset/plate-montipora-eac399) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 552 | [GLB](https://polyfork.dev/cdn/plate-montipora-eac399.glb) · [module](https://polyfork.dev/cdn/plate-montipora-eac399.mjs) |
-| [Platform Barrow](https://polyfork.dev/asset/platform-barrow-784665) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 882 | [GLB](https://polyfork.dev/cdn/platform-barrow-784665.glb) · [module](https://polyfork.dev/cdn/platform-barrow-784665.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md)

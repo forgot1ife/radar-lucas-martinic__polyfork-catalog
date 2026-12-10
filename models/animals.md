@@ -1,6 +1,6 @@
 # Animals
 
-344 free low-poly models. [All types](../README.md#browse-by-type)
+346 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -48,10 +48,10 @@
 | [Butterfly](https://polyfork.dev/asset/butterfly-base) |  | 3,611 | [GLB](https://polyfork.dev/cdn/butterfly-base.glb) · [module](https://polyfork.dev/cdn/butterfly-base.mjs) |
 | [Camel](https://polyfork.dev/asset/camel-base) |  | 3,364 | [GLB](https://polyfork.dev/cdn/camel-base.glb) · [module](https://polyfork.dev/cdn/camel-base.mjs) |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) |  | 4,964 | [GLB](https://polyfork.dev/cdn/camera-operator-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-base.mjs) |
+| [Camera operator 7fa9e9](https://polyfork.dev/asset/camera-operator-7fa9e9-base) |  | 4,980 | [GLB](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.mjs) |
 | [Cardinalfish](https://polyfork.dev/asset/cardinalfish-base) |  | 3,760 | [GLB](https://polyfork.dev/cdn/cardinalfish-base.glb) · [module](https://polyfork.dev/cdn/cardinalfish-base.mjs) |
 | [Caroler](https://polyfork.dev/asset/caroler-base) |  | 3,895 | [GLB](https://polyfork.dev/cdn/caroler-base.glb) · [module](https://polyfork.dev/cdn/caroler-base.mjs) |
-| [Cat](https://polyfork.dev/asset/cat-base) |  | 1,966 | [GLB](https://polyfork.dev/cdn/cat-base.glb) · [module](https://polyfork.dev/cdn/cat-base.mjs) |
-| [Cat option B](https://polyfork.dev/asset/cat-option-b-base) |  | 3,176 | [GLB](https://polyfork.dev/cdn/cat-option-b-base.glb) · [module](https://polyfork.dev/cdn/cat-option-b-base.mjs) |
+| [Cat](https://polyfork.dev/asset/cat-option-b-base) |  | 3,176 | [GLB](https://polyfork.dev/cdn/cat-option-b-base.glb) · [module](https://polyfork.dev/cdn/cat-option-b-base.mjs) |
 | [Cathedral angel](https://polyfork.dev/asset/cathedral-angel-base) |  | 4,944 | [GLB](https://polyfork.dev/cdn/cathedral-angel-base.glb) · [module](https://polyfork.dev/cdn/cathedral-angel-base.mjs) |
 | [Cathedral statue](https://polyfork.dev/asset/cathedral-statue-base) |  | 4,939 | [GLB](https://polyfork.dev/cdn/cathedral-statue-base.glb) · [module](https://polyfork.dev/cdn/cathedral-statue-base.mjs) |
 | [Cavalry Captain](https://polyfork.dev/asset/cavalry-captain-4f97a5) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,968 | [GLB](https://polyfork.dev/cdn/cavalry-captain-4f97a5.glb) · [module](https://polyfork.dev/cdn/cavalry-captain-4f97a5.mjs) |
@@ -179,6 +179,7 @@
 | [Human-Faced Wax Moth](https://polyfork.dev/asset/honey-moth-base) |  | 3,773 | [GLB](https://polyfork.dev/cdn/honey-moth-base.glb) · [module](https://polyfork.dev/cdn/honey-moth-base.mjs) |
 | [Jellyfish](https://polyfork.dev/asset/jellyfish-base) |  | 3,500 | [GLB](https://polyfork.dev/cdn/jellyfish-base.glb) · [module](https://polyfork.dev/cdn/jellyfish-base.mjs) |
 | [Kid in a puffy coat](https://polyfork.dev/asset/kid-in-a-puffy-coat-base) |  | 4,130 | [GLB](https://polyfork.dev/cdn/kid-in-a-puffy-coat-base.glb) · [module](https://polyfork.dev/cdn/kid-in-a-puffy-coat-base.mjs) |
+| [King cobra](https://polyfork.dev/asset/king-cobra-base) |  | 3,326 | [GLB](https://polyfork.dev/cdn/king-cobra-base.glb) · [module](https://polyfork.dev/cdn/king-cobra-base.mjs) |
 | [Kite kid](https://polyfork.dev/asset/kite-kid-base) |  | 3,024 | [GLB](https://polyfork.dev/cdn/kite-kid-base.glb) · [module](https://polyfork.dev/cdn/kite-kid-base.mjs) |
 | [Koi](https://polyfork.dev/asset/koi-base) |  | 3,508 | [GLB](https://polyfork.dev/cdn/koi-base.glb) · [module](https://polyfork.dev/cdn/koi-base.mjs) |
 | [Lancer Rider](https://polyfork.dev/asset/lancer-rider-12d854) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 5,000 | [GLB](https://polyfork.dev/cdn/lancer-rider-12d854.glb) · [module](https://polyfork.dev/cdn/lancer-rider-12d854.mjs) |
@@ -344,6 +345,7 @@
 | [Xoloitzcuintli](https://polyfork.dev/asset/xoloitzcuintli-1cd7c8) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,994 | [GLB](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.glb) · [module](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.mjs) |
 | [Yard shunter driver](https://polyfork.dev/asset/yard-shunter-driver-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/yard-shunter-driver-base.glb) · [module](https://polyfork.dev/cdn/yard-shunter-driver-base.mjs) |
 | [Yellow tang](https://polyfork.dev/asset/yellow-tang-base) |  | 2,804 | [GLB](https://polyfork.dev/cdn/yellow-tang-base.glb) · [module](https://polyfork.dev/cdn/yellow-tang-base.mjs) |
+| [Young director](https://polyfork.dev/asset/young-director-base) |  | 4,984 | [GLB](https://polyfork.dev/cdn/young-director-base.glb) · [module](https://polyfork.dev/cdn/young-director-base.mjs) |
 | [Young father](https://polyfork.dev/asset/young-father-base) |  | 4,980 | [GLB](https://polyfork.dev/cdn/young-father-base.glb) · [module](https://polyfork.dev/cdn/young-father-base.mjs) |
 | [Young Lancer](https://polyfork.dev/asset/young-lancer-104dc9) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,963 | [GLB](https://polyfork.dev/cdn/young-lancer-104dc9.glb) · [module](https://polyfork.dev/cdn/young-lancer-104dc9.mjs) |
 | [Zebra](https://polyfork.dev/asset/zebra-base) |  | 3,986 | [GLB](https://polyfork.dev/cdn/zebra-base.glb) · [module](https://polyfork.dev/cdn/zebra-base.mjs) |

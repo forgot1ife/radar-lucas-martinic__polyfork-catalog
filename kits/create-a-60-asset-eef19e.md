@@ -2,7 +2,7 @@
 
 <img src="../covers/create-a-60-asset-eef19e.jpg" width="480" alt="Mythic Menagerie low-poly 3D kit">
 
-In production, 9 parts so far. Every part below is already free to use.
+In production, 10 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/create-a-60-asset-eef19e) · [All kits](../README.md#kits)
 
@@ -21,5 +21,6 @@ In production, 9 parts so far. Every part below is already free to use.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/pet-food-bag-54d3a4"><img src="https://polyfork.dev/files/pet-food-bag-54d3a4/renders/hero.png?v=1796700433" width="150" alt="Pet Food Bag"></a><br><a href="https://polyfork.dev/asset/pet-food-bag-54d3a4">Pet Food Bag</a><br><sub><a href="https://polyfork.dev/cdn/pet-food-bag-54d3a4.glb">GLB</a> · <a href="https://polyfork.dev/cdn/pet-food-bag-54d3a4.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c"><img src="https://polyfork.dev/files/rubber-bone-chew-toy-f44b9c/renders/hero.png?v=1796823525" width="150" alt="Rubber Bone Chew Toy"></a><br><a href="https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c">Rubber Bone Chew Toy</a><br><sub><a href="https://polyfork.dev/cdn/rubber-bone-chew-toy-f44b9c.glb">GLB</a> · <a href="https://polyfork.dev/cdn/rubber-bone-chew-toy-f44b9c.mjs">module</a></sub></td>
 </tr>
 </table>
