@@ -1,6 +1,6 @@
 # Props
 
-2,430 free low-poly models. [All types](../README.md#browse-by-type)
+2,454 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 
@@ -38,6 +38,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Alcove Bookcase](https://polyfork.dev/asset/alcove-bookcase-83894d) | [Open Plan](../kits/open-plan-b2ebd3.md) | 520 | [GLB](https://polyfork.dev/cdn/alcove-bookcase-83894d.glb) · [module](https://polyfork.dev/cdn/alcove-bookcase-83894d.mjs) |
 | [Alebrije](https://polyfork.dev/asset/alebrije-ea2ca0) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 711 | [GLB](https://polyfork.dev/cdn/alebrije-ea2ca0.glb) · [module](https://polyfork.dev/cdn/alebrije-ea2ca0.mjs) |
 | [Alley Concrete Tile](https://polyfork.dev/asset/alley-concrete-tile-56117b) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 44 | [GLB](https://polyfork.dev/cdn/alley-concrete-tile-56117b.glb) · [module](https://polyfork.dev/cdn/alley-concrete-tile-56117b.mjs) |
+| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,430 | [GLB](https://polyfork.dev/cdn/allotment-plot-tile-2dc160.glb) · [module](https://polyfork.dev/cdn/allotment-plot-tile-2dc160.mjs) |
 | [Alpine Bench](https://polyfork.dev/asset/alpine-bench-32fa62) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 740 | [GLB](https://polyfork.dev/cdn/alpine-bench-32fa62.glb) · [module](https://polyfork.dev/cdn/alpine-bench-32fa62.mjs) |
 | [Alpine Fingerpost](https://polyfork.dev/asset/alpine-fingerpost-d47349) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 646 | [GLB](https://polyfork.dev/cdn/alpine-fingerpost-d47349.glb) · [module](https://polyfork.dev/cdn/alpine-fingerpost-d47349.mjs) |
 | [Altar Figurine](https://polyfork.dev/asset/altar-figurine-908964) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 814 | [GLB](https://polyfork.dev/cdn/altar-figurine-908964.glb) · [module](https://polyfork.dev/cdn/altar-figurine-908964.mjs) |
@@ -155,6 +156,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Basket of Humitas](https://polyfork.dev/asset/basket-of-humitas-3cb716) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 772 | [GLB](https://polyfork.dev/cdn/basket-of-humitas-3cb716.glb) · [module](https://polyfork.dev/cdn/basket-of-humitas-3cb716.mjs) |
 | [Basket of Produce](https://polyfork.dev/asset/basket-of-produce-7420cf) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 766 | [GLB](https://polyfork.dev/cdn/basket-of-produce-7420cf.glb) · [module](https://polyfork.dev/cdn/basket-of-produce-7420cf.mjs) |
 | [Basketball Backboard](https://polyfork.dev/asset/basketball-backboard-2624e9) |  | 724 | [GLB](https://polyfork.dev/cdn/basketball-backboard-2624e9.glb) · [module](https://polyfork.dev/cdn/basketball-backboard-2624e9.mjs) |
+| [Baskets of Grain and Fruit](https://polyfork.dev/asset/baskets-of-grain-and-25ba90) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 992 | [GLB](https://polyfork.dev/cdn/baskets-of-grain-and-25ba90.glb) · [module](https://polyfork.dev/cdn/baskets-of-grain-and-25ba90.mjs) |
 | [Bass Clarinet](https://polyfork.dev/asset/bass-clarinet-244d78) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,724 | [GLB](https://polyfork.dev/cdn/bass-clarinet-244d78.glb) · [module](https://polyfork.dev/cdn/bass-clarinet-244d78.mjs) |
 | [Bassoon](https://polyfork.dev/asset/bassoon-224d4a) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,292 | [GLB](https://polyfork.dev/cdn/bassoon-224d4a.glb) · [module](https://polyfork.dev/cdn/bassoon-224d4a.mjs) |
 | [Batch Brew Urn](https://polyfork.dev/asset/batch-brew-urn-f54a3b) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 424 | [GLB](https://polyfork.dev/cdn/batch-brew-urn-f54a3b.glb) · [module](https://polyfork.dev/cdn/batch-brew-urn-f54a3b.mjs) |
@@ -461,6 +463,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Coffered Ceiling Panel](https://polyfork.dev/asset/coffered-ceiling-panel-b3510f) | [Hotel Casino kit](../kits/casino-3dd029.md) | 500 | [GLB](https://polyfork.dev/cdn/coffered-ceiling-panel-b3510f.glb) · [module](https://polyfork.dev/cdn/coffered-ceiling-panel-b3510f.mjs) |
 | [Coffin Prop](https://polyfork.dev/asset/coffin-prop-d62082) | [Halloween Night](../kits/halloween-night-46ade4.md) | 712 | [GLB](https://polyfork.dev/cdn/coffin-prop-d62082.glb) · [module](https://polyfork.dev/cdn/coffin-prop-d62082.mjs) |
 | [Coin Hoard Heap](https://polyfork.dev/asset/coin-hoard-heap-07b6e4) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 970 | [GLB](https://polyfork.dev/cdn/coin-hoard-heap-07b6e4.glb) · [module](https://polyfork.dev/cdn/coin-hoard-heap-07b6e4.mjs) |
+| [Coin Locker Bank](https://polyfork.dev/asset/coin-locker-bank-0d0d51) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 998 | [GLB](https://polyfork.dev/cdn/coin-locker-bank-0d0d51.glb) · [module](https://polyfork.dev/cdn/coin-locker-bank-0d0d51.mjs) |
 | [Collapse Rubble Mound](https://polyfork.dev/asset/collapse-rubble-mound-4fbfed) |  | 754 | [GLB](https://polyfork.dev/cdn/collapse-rubble-mound-4fbfed.glb) · [module](https://polyfork.dev/cdn/collapse-rubble-mound-4fbfed.mjs) |
 | [Colonial Lamp Post](https://polyfork.dev/asset/colonial-lamp-post-eb85f8) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 795 | [GLB](https://polyfork.dev/cdn/colonial-lamp-post-eb85f8.glb) · [module](https://polyfork.dev/cdn/colonial-lamp-post-eb85f8.mjs) |
 | [Colour Swatch Picker](https://polyfork.dev/asset/colour-swatch-picker-118762) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 952 | [GLB](https://polyfork.dev/cdn/colour-swatch-picker-118762.glb) · [module](https://polyfork.dev/cdn/colour-swatch-picker-118762.mjs) |
@@ -503,7 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Conductor's Podium](https://polyfork.dev/asset/conductor-s-podium-e53ba7) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 536 | [GLB](https://polyfork.dev/cdn/conductor-s-podium-e53ba7.glb) · [module](https://polyfork.dev/cdn/conductor-s-podium-e53ba7.mjs) |
 | [Cone Toy Tree](https://polyfork.dev/asset/cone-toy-tree-4a5365) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 430 | [GLB](https://polyfork.dev/cdn/cone-toy-tree-4a5365.glb) · [module](https://polyfork.dev/cdn/cone-toy-tree-4a5365.mjs) |
 | [Conference Camera Bar](https://polyfork.dev/asset/conference-camera-bar-419e10) | [Office](../kits/office-794453.md) | 736 | [GLB](https://polyfork.dev/cdn/conference-camera-bar-419e10.glb) · [module](https://polyfork.dev/cdn/conference-camera-bar-419e10.mjs) |
-| [Conical Lamellar Helmet](https://polyfork.dev/asset/conical-lamellar-helmet-73231a) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 1,000 | [GLB](https://polyfork.dev/cdn/conical-lamellar-helmet-73231a.glb) · [module](https://polyfork.dev/cdn/conical-lamellar-helmet-73231a.mjs) |
-| [Construct Cube](https://polyfork.dev/asset/construct-cube-1ea9dd) |  | 928 | [GLB](https://polyfork.dev/cdn/construct-cube-1ea9dd.glb) · [module](https://polyfork.dev/cdn/construct-cube-1ea9dd.mjs) |
-| [Construction Dumpster](https://polyfork.dev/asset/construction-dumpster-2de7ae) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 516 | [GLB](https://polyfork.dev/cdn/construction-dumpster-2de7ae.glb) · [module](https://polyfork.dev/cdn/construction-dumpster-2de7ae.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)

@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**3,962 free low-poly 3D models and 40 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**4,038 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -100,53 +100,53 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <td align="center" valign="top" width="33%"><a href="kits/hospital-kit-2ebfcb.md"><img src="covers/hospital-kit-2ebfcb.jpg" alt="Hospital kit low-poly 3D kit"><br><strong>Hospital kit</strong></a><br><sub>57 parts</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="kits/japanese-suburban-city-street-baa482.md"><img src="covers/japanese-suburban-city-street-baa482.jpg" alt="Little Tokyo kit low-poly 3D kit"><br><strong>Little Tokyo kit</strong></a><br><sub>56 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/japanese-suburban-city-street-baa482.md"><img src="covers/japanese-suburban-city-street-baa482.jpg" alt="Little Tokyo kit low-poly 3D kit"><br><strong>Little Tokyo kit</strong></a><br><sub>57 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/loot-lode-kit-63191e.md"><img src="covers/loot-lode-kit-63191e.jpg" alt="Loot &amp; Lode kit low-poly 3D kit"><br><strong>Loot &amp; Lode kit</strong></a><br><sub>67 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/medieval-village-kit-ca0b43.md"><img src="covers/medieval-village-kit-ca0b43.jpg" alt="Medieval Village Kit low-poly 3D kit"><br><strong>Medieval Village Kit</strong></a><br><sub>60 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/mediterranean-island-village-4ac936.md"><img src="covers/mediterranean-island-village-4ac936.jpg" alt="Mediterranean Island Village low-poly 3D kit"><br><strong>Mediterranean Island Village</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/modern-restaurant-cafe-01ea4c.md"><img src="covers/modern-restaurant-cafe-01ea4c.jpg" alt="Modern Restaurant Cafe kit low-poly 3D kit"><br><strong>Modern Restaurant Cafe kit</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/the-ultimate-rpg-character-a066e1.md"><img src="covers/the-ultimate-rpg-character-a066e1.jpg" alt="Mythic Character Vault low-poly 3D kit"><br><strong>Mythic Character Vault</strong></a><br><sub>68 parts</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="kits/nature-forest-kit-f29d6a.md"><img src="covers/nature-forest-kit-f29d6a.jpg" alt="Nature &amp; Forest Kit low-poly 3D kit"><br><strong>Nature &amp; Forest Kit</strong></a><br><sub>59 parts</sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%"><a href="kits/neighborhood-pathways-kit-a992cf.md"><img src="covers/neighborhood-pathways-kit-a992cf.jpg" alt="Neighborhood Pathways kit low-poly 3D kit"><br><strong>Neighborhood Pathways kit</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>86 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/office-794453.md"><img src="covers/office-794453.jpg" alt="Office low-poly 3D kit"><br><strong>Office</strong></a><br><sub>60 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>90 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/office-794453.md"><img src="covers/office-794453.jpg" alt="Office low-poly 3D kit"><br><strong>Office</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/office-reefscape-kit-1afd7c.md"><img src="covers/office-reefscape-kit-1afd7c.jpg" alt="Office Reefscape kit low-poly 3D kit"><br><strong>Office Reefscape kit</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/pirate-cove-2ebea4.md"><img src="covers/pirate-cove-2ebea4.jpg" alt="Pirate Cove kit low-poly 3D kit"><br><strong>Pirate Cove kit</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/racing-cars-kit-660d53.md"><img src="covers/racing-cars-kit-660d53.jpg" alt="Retro Cars Kit low-poly 3D kit"><br><strong>Retro Cars Kit</strong></a><br><sub>29 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/racing-cars-kit-660d53.md"><img src="covers/racing-cars-kit-660d53.jpg" alt="Retro Cars Kit low-poly 3D kit"><br><strong>Retro Cars Kit</strong></a><br><sub>29 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/skatepark-0922a9.md"><img src="covers/skatepark-0922a9.jpg" alt="Skatepark kit low-poly 3D kit"><br><strong>Skatepark kit</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/salvage-commons-d0be9f.md"><img src="covers/salvage-commons-d0be9f.jpg" alt="Sky Town low-poly 3D kit"><br><strong>Sky Town</strong></a><br><sub>62 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/space-base-kit-cf65de.md"><img src="covers/space-base-kit-cf65de.jpg" alt="Space Base Kit low-poly 3D kit"><br><strong>Space Base Kit</strong></a><br><sub>61 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/space-base-kit-cf65de.md"><img src="covers/space-base-kit-cf65de.jpg" alt="Space Base Kit low-poly 3D kit"><br><strong>Space Base Kit</strong></a><br><sub>61 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/spaceship-wars-kit-234642.md"><img src="covers/spaceship-wars-kit-234642.jpg" alt="Spaceship Wars Kit low-poly 3D kit"><br><strong>Spaceship Wars Kit</strong></a><br><sub>29 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/stadium-5db167.md"><img src="covers/stadium-5db167.jpg" alt="Stadium low-poly 3D kit"><br><strong>Stadium</strong></a><br><sub>71 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/this-is-a-whimsical-dd1bde.md"><img src="covers/this-is-a-whimsical-dd1bde.jpg" alt="Storybook Sandbox low-poly 3D kit"><br><strong>Storybook Sandbox</strong></a><br><sub>63 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/this-is-a-whimsical-dd1bde.md"><img src="covers/this-is-a-whimsical-dd1bde.jpg" alt="Storybook Sandbox low-poly 3D kit"><br><strong>Storybook Sandbox</strong></a><br><sub>63 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/symphony-stagecraft-kit-bf2de0.md"><img src="covers/symphony-stagecraft-kit-bf2de0.jpg" alt="Symphony Stagecraft kit low-poly 3D kit"><br><strong>Symphony Stagecraft kit</strong></a><br><sub>64 parts</sub></td>
 </tr>
 </table>
 
 ### In production
 
-- [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 19 parts so far
-- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 6 parts so far
+- [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 47 parts so far
+- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 16 parts so far
 - [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 67 parts so far
 - [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 59 parts so far
-- [Generic World City and Countryside](kits/generic-world-city-and-8242ad.md), 7 parts so far
-- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 70 parts so far
+- [Generic World City and Countryside](kits/generic-world-city-and-8242ad.md), 38 parts so far
+- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 72 parts so far
 - [Hotel Casino kit](kits/casino-3dd029.md), 122 parts so far
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 59 parts so far
 - [Insect World kit](kits/insect-world-e44b9f.md), 58 parts so far
 - [Medieval Japan](kits/medieval-japan-cb01ad.md), 60 parts so far
-- [Mediterranean Island Village](kits/mediterranean-island-village-4ac936.md), 60 parts so far
 - [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 19 parts so far
 - [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 10 parts so far
 - [Myths of Olympus](kits/myths-of-olympus-d03622.md), 71 parts so far
@@ -163,10 +163,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 346 |
-| [Buildings](models/buildings.md) | 561 |
-| [Vehicles](models/vehicles.md) | 259 |
-| [Props](models/props.md) | 2,430 |
+| [Animals](models/animals.md) | 350 |
+| [Buildings](models/buildings.md) | 602 |
+| [Vehicles](models/vehicles.md) | 266 |
+| [Props](models/props.md) | 2,454 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |

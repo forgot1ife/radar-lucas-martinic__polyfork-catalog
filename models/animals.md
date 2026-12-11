@@ -1,6 +1,6 @@
 # Animals
 
-346 free low-poly models. [All types](../README.md#browse-by-type)
+350 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -47,6 +47,7 @@
 | [Burro With Marigold Panniers](https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 3,336 | [GLB](https://polyfork.dev/cdn/burro-with-marigold-panniers-1f04ab.glb) · [module](https://polyfork.dev/cdn/burro-with-marigold-panniers-1f04ab.mjs) |
 | [Butterfly](https://polyfork.dev/asset/butterfly-base) |  | 3,611 | [GLB](https://polyfork.dev/cdn/butterfly-base.glb) · [module](https://polyfork.dev/cdn/butterfly-base.mjs) |
 | [Camel](https://polyfork.dev/asset/camel-base) |  | 3,364 | [GLB](https://polyfork.dev/cdn/camel-base.glb) · [module](https://polyfork.dev/cdn/camel-base.mjs) |
+| [Camera Operator](https://polyfork.dev/asset/camera-operator-7fa9e9) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 4,980 | [GLB](https://polyfork.dev/cdn/camera-operator-7fa9e9.glb) · [module](https://polyfork.dev/cdn/camera-operator-7fa9e9.mjs) |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) |  | 4,964 | [GLB](https://polyfork.dev/cdn/camera-operator-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-base.mjs) |
 | [Camera operator 7fa9e9](https://polyfork.dev/asset/camera-operator-7fa9e9-base) |  | 4,980 | [GLB](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.mjs) |
 | [Cardinalfish](https://polyfork.dev/asset/cardinalfish-base) |  | 3,760 | [GLB](https://polyfork.dev/cdn/cardinalfish-base.glb) · [module](https://polyfork.dev/cdn/cardinalfish-base.mjs) |
@@ -270,6 +271,7 @@
 | [Saddled Horse](https://polyfork.dev/asset/saddled-horse-da86d3) | [Frontier Town](../kits/frontier-town-a0085b.md) | 2,998 | [GLB](https://polyfork.dev/cdn/saddled-horse-da86d3.glb) · [module](https://polyfork.dev/cdn/saddled-horse-da86d3.mjs) |
 | [Santa](https://polyfork.dev/asset/santa-base) |  | 3,766 | [GLB](https://polyfork.dev/cdn/santa-base.glb) · [module](https://polyfork.dev/cdn/santa-base.mjs) |
 | [School crossing patrol](https://polyfork.dev/asset/school-crossing-patrol-base) |  | 4,454 | [GLB](https://polyfork.dev/cdn/school-crossing-patrol-base.glb) · [module](https://polyfork.dev/cdn/school-crossing-patrol-base.mjs) |
+| [Scribe](https://polyfork.dev/asset/scribe-base) |  | 4,950 | [GLB](https://polyfork.dev/cdn/scribe-base.glb) · [module](https://polyfork.dev/cdn/scribe-base.mjs) |
 | [Sea anemone](https://polyfork.dev/asset/sea-anemone-base) |  | 2,704 | [GLB](https://polyfork.dev/cdn/sea-anemone-base.glb) · [module](https://polyfork.dev/cdn/sea-anemone-base.mjs) |
 | [Sea occultist](https://polyfork.dev/asset/sea-occultist-base) |  | 4,990 | [GLB](https://polyfork.dev/cdn/sea-occultist-base.glb) · [module](https://polyfork.dev/cdn/sea-occultist-base.mjs) |
 | [Sea turtle](https://polyfork.dev/asset/sea-turtle-base) |  | 3,998 | [GLB](https://polyfork.dev/cdn/sea-turtle-base.glb) · [module](https://polyfork.dev/cdn/sea-turtle-base.mjs) |
@@ -332,6 +334,7 @@
 | [Varka, the Iron-Fused Smith](https://polyfork.dev/asset/varka-5a6264) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,988 | [GLB](https://polyfork.dev/cdn/varka-5a6264.glb) · [module](https://polyfork.dev/cdn/varka-5a6264.mjs) |
 | [Velociraptor](https://polyfork.dev/asset/velociraptor-base) |  | 3,938 | [GLB](https://polyfork.dev/cdn/velociraptor-base.glb) · [module](https://polyfork.dev/cdn/velociraptor-base.mjs) |
 | [Village Chicken](https://polyfork.dev/asset/village-chicken-9ba715) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,190 | [GLB](https://polyfork.dev/cdn/village-chicken-9ba715.glb) · [module](https://polyfork.dev/cdn/village-chicken-9ba715.mjs) |
+| [Village woman with water jar](https://polyfork.dev/asset/village-woman-with-water-jar-base) |  | 4,930 | [GLB](https://polyfork.dev/cdn/village-woman-with-water-jar-base.glb) · [module](https://polyfork.dev/cdn/village-woman-with-water-jar-base.mjs) |
 | [Visitor with a camera](https://polyfork.dev/asset/visitor-with-a-camera-base) |  | 4,946 | [GLB](https://polyfork.dev/cdn/visitor-with-a-camera-base.glb) · [module](https://polyfork.dev/cdn/visitor-with-a-camera-base.mjs) |
 | [Warehouse apprentice](https://polyfork.dev/asset/warehouse-apprentice-base) |  | 4,936 | [GLB](https://polyfork.dev/cdn/warehouse-apprentice-base.glb) · [module](https://polyfork.dev/cdn/warehouse-apprentice-base.mjs) |
 | [Western Picture Horse](https://polyfork.dev/asset/western-picture-horse-2cb44d) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,000 | [GLB](https://polyfork.dev/cdn/western-picture-horse-2cb44d.glb) · [module](https://polyfork.dev/cdn/western-picture-horse-2cb44d.mjs) |
@@ -341,6 +344,7 @@
 | [Wire-Bound Skeleton Warrior](https://polyfork.dev/asset/skeleton-warrior-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/skeleton-warrior-base.glb) · [module](https://polyfork.dev/cdn/skeleton-warrior-base.mjs) |
 | [Wolf](https://polyfork.dev/asset/wolf-base) |  | 2,874 | [GLB](https://polyfork.dev/cdn/wolf-base.glb) · [module](https://polyfork.dev/cdn/wolf-base.mjs) |
 | [Wood ant](https://polyfork.dev/asset/wood-ant-base) |  | 2,268 | [GLB](https://polyfork.dev/cdn/wood-ant-base.glb) · [module](https://polyfork.dev/cdn/wood-ant-base.mjs) |
+| [Worker](https://polyfork.dev/asset/worker-base) |  | 4,823 | [GLB](https://polyfork.dev/cdn/worker-base.glb) · [module](https://polyfork.dev/cdn/worker-base.mjs) |
 | [Wuhuan Auxiliary Horse Archer](https://polyfork.dev/asset/wuhuan-auxiliary-horse-archer-80b8be) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,987 | [GLB](https://polyfork.dev/cdn/wuhuan-auxiliary-horse-archer-80b8be.glb) · [module](https://polyfork.dev/cdn/wuhuan-auxiliary-horse-archer-80b8be.mjs) |
 | [Xoloitzcuintli](https://polyfork.dev/asset/xoloitzcuintli-1cd7c8) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 2,994 | [GLB](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.glb) · [module](https://polyfork.dev/cdn/xoloitzcuintli-1cd7c8.mjs) |
 | [Yard shunter driver](https://polyfork.dev/asset/yard-shunter-driver-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/yard-shunter-driver-base.glb) · [module](https://polyfork.dev/cdn/yard-shunter-driver-base.mjs) |
