@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**4,038 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**4,118 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -112,7 +112,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/nature-forest-kit-f29d6a.md"><img src="covers/nature-forest-kit-f29d6a.jpg" alt="Nature &amp; Forest Kit low-poly 3D kit"><br><strong>Nature &amp; Forest Kit</strong></a><br><sub>59 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/neighborhood-pathways-kit-a992cf.md"><img src="covers/neighborhood-pathways-kit-a992cf.jpg" alt="Neighborhood Pathways kit low-poly 3D kit"><br><strong>Neighborhood Pathways kit</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>90 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>93 parts</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/office-794453.md"><img src="covers/office-794453.jpg" alt="Office low-poly 3D kit"><br><strong>Office</strong></a><br><sub>60 parts</sub></td>
@@ -137,18 +137,18 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 
 ### In production
 
-- [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 47 parts so far
-- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 16 parts so far
+- [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 68 parts so far
+- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 34 parts so far
 - [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 67 parts so far
 - [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 59 parts so far
-- [Generic World City and Countryside](kits/generic-world-city-and-8242ad.md), 38 parts so far
+- [Generic World City and Countryside](kits/generic-world-city-and-8242ad.md), 57 parts so far
 - [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 72 parts so far
 - [Hotel Casino kit](kits/casino-3dd029.md), 122 parts so far
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 59 parts so far
 - [Insect World kit](kits/insect-world-e44b9f.md), 58 parts so far
 - [Medieval Japan](kits/medieval-japan-cb01ad.md), 60 parts so far
-- [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 19 parts so far
-- [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 10 parts so far
+- [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 36 parts so far
+- [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 11 parts so far
 - [Myths of Olympus](kits/myths-of-olympus-d03622.md), 71 parts so far
 - [Open Plan](kits/open-plan-b2ebd3.md), 63 parts so far
 - [Prehistoric Valley](kits/prehistoric-valley-8638dc.md), 59 parts so far
@@ -163,10 +163,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 350 |
-| [Buildings](models/buildings.md) | 602 |
-| [Vehicles](models/vehicles.md) | 266 |
-| [Props](models/props.md) | 2,454 |
+| [Animals](models/animals.md) | 361 |
+| [Buildings](models/buildings.md) | 625 |
+| [Vehicles](models/vehicles.md) | 271 |
+| [Props](models/props.md) | 2,495 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |

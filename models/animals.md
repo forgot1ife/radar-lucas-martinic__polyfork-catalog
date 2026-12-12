@@ -1,6 +1,6 @@
 # Animals
 
-350 free low-poly models. [All types](../README.md#browse-by-type)
+361 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -47,6 +47,7 @@
 | [Burro With Marigold Panniers](https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 3,336 | [GLB](https://polyfork.dev/cdn/burro-with-marigold-panniers-1f04ab.glb) · [module](https://polyfork.dev/cdn/burro-with-marigold-panniers-1f04ab.mjs) |
 | [Butterfly](https://polyfork.dev/asset/butterfly-base) |  | 3,611 | [GLB](https://polyfork.dev/cdn/butterfly-base.glb) · [module](https://polyfork.dev/cdn/butterfly-base.mjs) |
 | [Camel](https://polyfork.dev/asset/camel-base) |  | 3,364 | [GLB](https://polyfork.dev/cdn/camel-base.glb) · [module](https://polyfork.dev/cdn/camel-base.mjs) |
+| [Camel driver](https://polyfork.dev/asset/camel-driver-base) |  | 4,984 | [GLB](https://polyfork.dev/cdn/camel-driver-base.glb) · [module](https://polyfork.dev/cdn/camel-driver-base.mjs) |
 | [Camera Operator](https://polyfork.dev/asset/camera-operator-7fa9e9) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 4,980 | [GLB](https://polyfork.dev/cdn/camera-operator-7fa9e9.glb) · [module](https://polyfork.dev/cdn/camera-operator-7fa9e9.mjs) |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) |  | 4,964 | [GLB](https://polyfork.dev/cdn/camera-operator-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-base.mjs) |
 | [Camera operator 7fa9e9](https://polyfork.dev/asset/camera-operator-7fa9e9-base) |  | 4,980 | [GLB](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.glb) · [module](https://polyfork.dev/cdn/camera-operator-7fa9e9-base.mjs) |
@@ -84,6 +85,7 @@
 | [Crystal dragon](https://polyfork.dev/asset/crystal-dragon-base) |  | 3,844 | [GLB](https://polyfork.dev/cdn/crystal-dragon-base.glb) · [module](https://polyfork.dev/cdn/crystal-dragon-base.mjs) |
 | [Crystal dragonling](https://polyfork.dev/asset/crystal-dragonling-base) |  | 2,792 | [GLB](https://polyfork.dev/cdn/crystal-dragonling-base.glb) · [module](https://polyfork.dev/cdn/crystal-dragonling-base.mjs) |
 | [Crystal-Antlered Spectral Stag](https://polyfork.dev/asset/spectral-stag-d19dc1) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 2,726 | [GLB](https://polyfork.dev/cdn/spectral-stag-d19dc1.glb) · [module](https://polyfork.dev/cdn/spectral-stag-d19dc1.mjs) |
+| [Cyclist](https://polyfork.dev/asset/cyclist-base) |  | 4,988 | [GLB](https://polyfork.dev/cdn/cyclist-base.glb) · [module](https://polyfork.dev/cdn/cyclist-base.mjs) |
 | [Cyclops](https://polyfork.dev/asset/cyclops-base) |  | 4,986 | [GLB](https://polyfork.dev/cdn/cyclops-base.glb) · [module](https://polyfork.dev/cdn/cyclops-base.mjs) |
 | [Deer](https://polyfork.dev/asset/deer-base) |  | 2,230 | [GLB](https://polyfork.dev/cdn/deer-base.glb) · [module](https://polyfork.dev/cdn/deer-base.mjs) |
 | [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) |  | 2,988 | [GLB](https://polyfork.dev/cdn/desert-scorpion-base.glb) · [module](https://polyfork.dev/cdn/desert-scorpion-base.mjs) |
@@ -120,6 +122,7 @@
 | [Fairy-Tale King](https://polyfork.dev/asset/fairy-tale-king-ca3943) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 4,830 | [GLB](https://polyfork.dev/cdn/fairy-tale-king-ca3943.glb) · [module](https://polyfork.dev/cdn/fairy-tale-king-ca3943.mjs) |
 | [Fairy-Tale Princess](https://polyfork.dev/asset/fairy-tale-princess-c225d8) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 4,992 | [GLB](https://polyfork.dev/cdn/fairy-tale-princess-c225d8.glb) · [module](https://polyfork.dev/cdn/fairy-tale-princess-c225d8.mjs) |
 | [Farm Dog](https://polyfork.dev/asset/farm-dog-723730) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 2,204 | [GLB](https://polyfork.dev/cdn/farm-dog-723730.glb) · [module](https://polyfork.dev/cdn/farm-dog-723730.mjs) |
+| [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) |  | 4,276 | [GLB](https://polyfork.dev/cdn/farm-worker-with-spade-base.glb) · [module](https://polyfork.dev/cdn/farm-worker-with-spade-base.mjs) |
 | [Farmer](https://polyfork.dev/asset/farmer-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/farmer-base.glb) · [module](https://polyfork.dev/cdn/farmer-base.mjs) |
 | [Female Horse Archer](https://polyfork.dev/asset/female-horse-archer-3bf6b8) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 4,894 | [GLB](https://polyfork.dev/cdn/female-horse-archer-3bf6b8.glb) · [module](https://polyfork.dev/cdn/female-horse-archer-3bf6b8.mjs) |
 | [Film director](https://polyfork.dev/asset/film-director-base) |  | 4,346 | [GLB](https://polyfork.dev/cdn/film-director-base.glb) · [module](https://polyfork.dev/cdn/film-director-base.mjs) |
@@ -164,6 +167,7 @@
 | [Harpist](https://polyfork.dev/asset/harpist-base) |  | 5,828 | [GLB](https://polyfork.dev/cdn/harpist-base.glb) · [module](https://polyfork.dev/cdn/harpist-base.mjs) |
 | [Hermit crab](https://polyfork.dev/asset/hermit-crab-base) |  | 2,984 | [GLB](https://polyfork.dev/cdn/hermit-crab-base.glb) · [module](https://polyfork.dev/cdn/hermit-crab-base.mjs) |
 | [Herring gull](https://polyfork.dev/asset/herring-gull-base) |  | 2,994 | [GLB](https://polyfork.dev/cdn/herring-gull-base.glb) · [module](https://polyfork.dev/cdn/herring-gull-base.mjs) |
+| [High priest](https://polyfork.dev/asset/high-priest-base) |  | 4,890 | [GLB](https://polyfork.dev/cdn/high-priest-base.glb) · [module](https://polyfork.dev/cdn/high-priest-base.mjs) |
 | [Hippie extra](https://polyfork.dev/asset/hippie-extra-base) |  | 4,978 | [GLB](https://polyfork.dev/cdn/hippie-extra-base.glb) · [module](https://polyfork.dev/cdn/hippie-extra-base.mjs) |
 | [Hollow-Faced Widow](https://polyfork.dev/asset/mourning-widow-base) |  | 4,988 | [GLB](https://polyfork.dev/cdn/mourning-widow-base.glb) · [module](https://polyfork.dev/cdn/mourning-widow-base.mjs) |
 | [Honeybee](https://polyfork.dev/asset/honeybee-base) |  | 2,972 | [GLB](https://polyfork.dev/cdn/honeybee-base.glb) · [module](https://polyfork.dev/cdn/honeybee-base.mjs) |
@@ -190,6 +194,8 @@
 | [Leaf-Shawled Forest Witch](https://polyfork.dev/asset/forest-witch-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/forest-witch-base.glb) · [module](https://polyfork.dev/cdn/forest-witch-base.mjs) |
 | [Leopard slug](https://polyfork.dev/asset/leopard-slug-base) |  | 3,506 | [GLB](https://polyfork.dev/cdn/leopard-slug-base.glb) · [module](https://polyfork.dev/cdn/leopard-slug-base.mjs) |
 | [Lighthouse keeper](https://polyfork.dev/asset/lighthouse-keeper-base) |  | 4,988 | [GLB](https://polyfork.dev/cdn/lighthouse-keeper-base.glb) · [module](https://polyfork.dev/cdn/lighthouse-keeper-base.mjs) |
+| [Linen wrapped mummy](https://polyfork.dev/asset/linen-wrapped-mummy-base) |  | 4,964 | [GLB](https://polyfork.dev/cdn/linen-wrapped-mummy-base.glb) · [module](https://polyfork.dev/cdn/linen-wrapped-mummy-base.mjs) |
+| [Linen-Wrapped Mummy](https://polyfork.dev/asset/linen-wrapped-mummy-499cd9) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 4,964 | [GLB](https://polyfork.dev/cdn/linen-wrapped-mummy-499cd9.glb) · [module](https://polyfork.dev/cdn/linen-wrapped-mummy-499cd9.mjs) |
 | [Lion](https://polyfork.dev/asset/lion-base) |  | 3,982 | [GLB](https://polyfork.dev/cdn/lion-base.glb) · [module](https://polyfork.dev/cdn/lion-base.mjs) |
 | [Lion pelt hero](https://polyfork.dev/asset/lion-pelt-hero-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/lion-pelt-hero-base.glb) · [module](https://polyfork.dev/cdn/lion-pelt-hero-base.mjs) |
 | [Lion-Pelt Hero](https://polyfork.dev/asset/lion-pelt-hero-c6f47b) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 5,000 | [GLB](https://polyfork.dev/cdn/lion-pelt-hero-c6f47b.glb) · [module](https://polyfork.dev/cdn/lion-pelt-hero-c6f47b.mjs) |
@@ -198,6 +204,7 @@
 | [Lure-Headed Angler](https://polyfork.dev/asset/angler-one-e18fde) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,994 | [GLB](https://polyfork.dev/cdn/angler-one-e18fde.glb) · [module](https://polyfork.dev/cdn/angler-one-e18fde.mjs) |
 | [Magma-Cracked Goblin](https://polyfork.dev/asset/magma-goblin-base) |  | 4,929 | [GLB](https://polyfork.dev/cdn/magma-goblin-base.glb) · [module](https://polyfork.dev/cdn/magma-goblin-base.mjs) |
 | [Makeup artist](https://polyfork.dev/asset/makeup-artist-base) |  | 4,480 | [GLB](https://polyfork.dev/cdn/makeup-artist-base.glb) · [module](https://polyfork.dev/cdn/makeup-artist-base.mjs) |
+| [Man walking](https://polyfork.dev/asset/man-walking-base) |  | 3,922 | [GLB](https://polyfork.dev/cdn/man-walking-base.glb) · [module](https://polyfork.dev/cdn/man-walking-base.mjs) |
 | [Mandarin dragonet](https://polyfork.dev/asset/mandarin-dragonet-base) |  | 3,892 | [GLB](https://polyfork.dev/cdn/mandarin-dragonet-base.glb) · [module](https://polyfork.dev/cdn/mandarin-dragonet-base.mjs) |
 | [Mantis shrimp](https://polyfork.dev/asset/mantis-shrimp-base) |  | 2,977 | [GLB](https://polyfork.dev/cdn/mantis-shrimp-base.glb) · [module](https://polyfork.dev/cdn/mantis-shrimp-base.mjs) |
 | [Masked Plague Nurse](https://polyfork.dev/asset/hospital-nurse-base) |  | 4,956 | [GLB](https://polyfork.dev/cdn/hospital-nurse-base.glb) · [module](https://polyfork.dev/cdn/hospital-nurse-base.mjs) |
@@ -215,6 +222,7 @@
 | [Nail-Haloed Martyr](https://polyfork.dev/asset/shrouded-martyr-base) |  | 4,946 | [GLB](https://polyfork.dev/cdn/shrouded-martyr-base.glb) · [module](https://polyfork.dev/cdn/shrouded-martyr-base.mjs) |
 | [Net mending fisherman](https://polyfork.dev/asset/net-mending-fisherman-base) |  | 4,985 | [GLB](https://polyfork.dev/cdn/net-mending-fisherman-base.glb) · [module](https://polyfork.dev/cdn/net-mending-fisherman-base.mjs) |
 | [Net-Mending Fisherman](https://polyfork.dev/asset/net-mending-fisherman-61e18f) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 4,985 | [GLB](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.glb) · [module](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.mjs) |
+| [Nile boatman](https://polyfork.dev/asset/nile-boatman-base) |  | 4,982 | [GLB](https://polyfork.dev/cdn/nile-boatman-base.glb) · [module](https://polyfork.dev/cdn/nile-boatman-base.mjs) |
 | [Octopus](https://polyfork.dev/asset/octopus-base) |  | 3,936 | [GLB](https://polyfork.dev/cdn/octopus-base.glb) · [module](https://polyfork.dev/cdn/octopus-base.mjs) |
 | [Older woman with a basket](https://polyfork.dev/asset/older-woman-with-a-basket-base) |  | 4,975 | [GLB](https://polyfork.dev/cdn/older-woman-with-a-basket-base.glb) · [module](https://polyfork.dev/cdn/older-woman-with-a-basket-base.mjs) |
 | [One-Eyed Seal Judge](https://polyfork.dev/asset/order-judge-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/order-judge-base.glb) · [module](https://polyfork.dev/cdn/order-judge-base.mjs) |
@@ -238,6 +246,7 @@
 | [Patient on crutches](https://polyfork.dev/asset/patient-on-crutches-base) |  | 4,354 | [GLB](https://polyfork.dev/cdn/patient-on-crutches-base.glb) · [module](https://polyfork.dev/cdn/patient-on-crutches-base.mjs) |
 | [Penguin](https://polyfork.dev/asset/penguin-base) |  | 2,392 | [GLB](https://polyfork.dev/cdn/penguin-base.glb) · [module](https://polyfork.dev/cdn/penguin-base.mjs) |
 | [Petal-Faced Vine Keeper](https://polyfork.dev/asset/bloom-elemental-bbe733) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,997 | [GLB](https://polyfork.dev/cdn/bloom-elemental-bbe733.glb) · [module](https://polyfork.dev/cdn/bloom-elemental-bbe733.mjs) |
+| [Pharaoh](https://polyfork.dev/asset/pharaoh-base) |  | 4,992 | [GLB](https://polyfork.dev/cdn/pharaoh-base.glb) · [module](https://polyfork.dev/cdn/pharaoh-base.mjs) |
 | [Pig](https://polyfork.dev/asset/pig-base) |  | 2,890 | [GLB](https://polyfork.dev/cdn/pig-base.glb) · [module](https://polyfork.dev/cdn/pig-base.mjs) |
 | [Pigeon](https://polyfork.dev/asset/pigeon-base) |  | 2,328 | [GLB](https://polyfork.dev/cdn/pigeon-base.glb) · [module](https://polyfork.dev/cdn/pigeon-base.mjs) |
 | [Pill woodlouse](https://polyfork.dev/asset/pill-woodlouse-base) |  | 2,826 | [GLB](https://polyfork.dev/cdn/pill-woodlouse-base.glb) · [module](https://polyfork.dev/cdn/pill-woodlouse-base.mjs) |
@@ -295,6 +304,7 @@
 | [Snail](https://polyfork.dev/asset/snail-base) |  | 2,532 | [GLB](https://polyfork.dev/cdn/snail-base.glb) · [module](https://polyfork.dev/cdn/snail-base.mjs) |
 | [Snowy Owl](https://polyfork.dev/asset/snowy-owl-9e83d6) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 3,124 | [GLB](https://polyfork.dev/cdn/snowy-owl-9e83d6.glb) · [module](https://polyfork.dev/cdn/snowy-owl-9e83d6.mjs) |
 | [Soot-Wraith Assassin](https://polyfork.dev/asset/ashen-assassin-1ab976) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,874 | [GLB](https://polyfork.dev/cdn/ashen-assassin-1ab976.glb) · [module](https://polyfork.dev/cdn/ashen-assassin-1ab976.mjs) |
+| [Spear guard](https://polyfork.dev/asset/spear-guard-base) |  | 4,949 | [GLB](https://polyfork.dev/cdn/spear-guard-base.glb) · [module](https://polyfork.dev/cdn/spear-guard-base.mjs) |
 | [Spear soldier](https://polyfork.dev/asset/spear-soldier-base) |  | 4,962 | [GLB](https://polyfork.dev/cdn/spear-soldier-base.glb) · [module](https://polyfork.dev/cdn/spear-soldier-base.mjs) |
 | [Spectral stag](https://polyfork.dev/asset/spectral-stag-base) |  | 2,726 | [GLB](https://polyfork.dev/cdn/spectral-stag-base.glb) · [module](https://polyfork.dev/cdn/spectral-stag-base.mjs) |
 | [Stag beetle](https://polyfork.dev/asset/stag-beetle-base) |  | 2,706 | [GLB](https://polyfork.dev/cdn/stag-beetle-base.glb) · [module](https://polyfork.dev/cdn/stag-beetle-base.mjs) |
@@ -337,6 +347,7 @@
 | [Village woman with water jar](https://polyfork.dev/asset/village-woman-with-water-jar-base) |  | 4,930 | [GLB](https://polyfork.dev/cdn/village-woman-with-water-jar-base.glb) · [module](https://polyfork.dev/cdn/village-woman-with-water-jar-base.mjs) |
 | [Visitor with a camera](https://polyfork.dev/asset/visitor-with-a-camera-base) |  | 4,946 | [GLB](https://polyfork.dev/cdn/visitor-with-a-camera-base.glb) · [module](https://polyfork.dev/cdn/visitor-with-a-camera-base.mjs) |
 | [Warehouse apprentice](https://polyfork.dev/asset/warehouse-apprentice-base) |  | 4,936 | [GLB](https://polyfork.dev/cdn/warehouse-apprentice-base.glb) · [module](https://polyfork.dev/cdn/warehouse-apprentice-base.mjs) |
+| [Water buffalo](https://polyfork.dev/asset/water-buffalo-base) |  | 2,862 | [GLB](https://polyfork.dev/cdn/water-buffalo-base.glb) · [module](https://polyfork.dev/cdn/water-buffalo-base.mjs) |
 | [Western Picture Horse](https://polyfork.dev/asset/western-picture-horse-2cb44d) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 3,000 | [GLB](https://polyfork.dev/cdn/western-picture-horse-2cb44d.glb) · [module](https://polyfork.dev/cdn/western-picture-horse-2cb44d.mjs) |
 | [Whisperer](https://polyfork.dev/asset/whisperer-base) |  | 4,806 | [GLB](https://polyfork.dev/cdn/whisperer-base.glb) · [module](https://polyfork.dev/cdn/whisperer-base.mjs) |
 | [Wide-Jawed Ghoul](https://polyfork.dev/asset/flesh-eater-base) |  | 3,194 | [GLB](https://polyfork.dev/cdn/flesh-eater-base.glb) · [module](https://polyfork.dev/cdn/flesh-eater-base.mjs) |
