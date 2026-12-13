@@ -1,11 +1,23 @@
 # Props
 
-2,495 free low-poly models. [All types](../README.md#browse-by-type)
+2,509 free low-poly models. [All types](../README.md#browse-by-type)
 
-Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
+Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Speaker-post](https://polyfork.dev/asset/speaker-post-e1503d) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 528 | [GLB](https://polyfork.dev/cdn/speaker-post-e1503d.glb) · [module](https://polyfork.dev/cdn/speaker-post-e1503d.mjs) |
+| [Speakerphone Puck](https://polyfork.dev/asset/speakerphone-puck-e3eb0d) | [Office](../kits/office-794453.md) | 614 | [GLB](https://polyfork.dev/cdn/speakerphone-puck-e3eb0d.glb) · [module](https://polyfork.dev/cdn/speakerphone-puck-e3eb0d.mjs) |
+| [Spear](https://polyfork.dev/asset/spear-e9824e) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 436 | [GLB](https://polyfork.dev/cdn/spear-e9824e.glb) · [module](https://polyfork.dev/cdn/spear-e9824e.mjs) |
+| [Species ID Plaque](https://polyfork.dev/asset/species-id-plaque-5f73ed) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 180 | [GLB](https://polyfork.dev/cdn/species-id-plaque-5f73ed.glb) · [module](https://polyfork.dev/cdn/species-id-plaque-5f73ed.mjs) |
+| [Spectrophotometer](https://polyfork.dev/asset/spectrophotometer-f79c78) | [Research Lab](../kits/research-lab-9b9b5d.md) | 598 | [GLB](https://polyfork.dev/cdn/spectrophotometer-f79c78.glb) · [module](https://polyfork.dev/cdn/spectrophotometer-f79c78.mjs) |
+| [Speech Bubble](https://polyfork.dev/asset/speech-bubble-c51606) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 686 | [GLB](https://polyfork.dev/cdn/speech-bubble-c51606.glb) · [module](https://polyfork.dev/cdn/speech-bubble-c51606.mjs) |
+| [Speed Limit Sign](https://polyfork.dev/asset/speed-limit-sign-1c55a2) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 823 | [GLB](https://polyfork.dev/cdn/speed-limit-sign-1c55a2.glb) · [module](https://polyfork.dev/cdn/speed-limit-sign-1c55a2.mjs) |
+| [Spell Area Template](https://polyfork.dev/asset/spell-area-template-b76082) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 780 | [GLB](https://polyfork.dev/cdn/spell-area-template-b76082.glb) · [module](https://polyfork.dev/cdn/spell-area-template-b76082.mjs) |
+| [Spell Card](https://polyfork.dev/asset/spell-card-584e86) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 708 | [GLB](https://polyfork.dev/cdn/spell-card-584e86.glb) · [module](https://polyfork.dev/cdn/spell-card-584e86.mjs) |
+| [Spell Effect Marker](https://polyfork.dev/asset/spell-effect-marker-f9f911) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 644 | [GLB](https://polyfork.dev/cdn/spell-effect-marker-f9f911.glb) · [module](https://polyfork.dev/cdn/spell-effect-marker-f9f911.mjs) |
+| [Spell Scroll](https://polyfork.dev/asset/spell-scroll-29d32d) |  | 660 | [GLB](https://polyfork.dev/cdn/spell-scroll-29d32d.glb) · [module](https://polyfork.dev/cdn/spell-scroll-29d32d.mjs) |
+| [Spell Slot Tracker](https://polyfork.dev/asset/spell-slot-tracker-2314dd) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 842 | [GLB](https://polyfork.dev/cdn/spell-slot-tracker-2314dd.glb) · [module](https://polyfork.dev/cdn/spell-slot-tracker-2314dd.mjs) |
 | [Spellbook](https://polyfork.dev/asset/spellbook-1e8dfe) |  | 658 | [GLB](https://polyfork.dev/cdn/spellbook-1e8dfe.glb) · [module](https://polyfork.dev/cdn/spellbook-1e8dfe.mjs) |
 | [Spilled Coin Pile](https://polyfork.dev/asset/spilled-coin-pile-caccf6) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 804 | [GLB](https://polyfork.dev/cdn/spilled-coin-pile-caccf6.glb) · [module](https://polyfork.dev/cdn/spilled-coin-pile-caccf6.mjs) |
 | [Spinner Suitcase](https://polyfork.dev/asset/spinner-suitcase-1a55f1) | [Hotel Casino kit](../kits/casino-3dd029.md) | 838 | [GLB](https://polyfork.dev/cdn/spinner-suitcase-1a55f1.glb) · [module](https://polyfork.dev/cdn/spinner-suitcase-1a55f1.mjs) |
@@ -40,6 +52,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Standing Brazier](https://polyfork.dev/asset/standing-brazier-c9e4ee) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 680 | [GLB](https://polyfork.dev/cdn/standing-brazier-c9e4ee.glb) · [module](https://polyfork.dev/cdn/standing-brazier-c9e4ee.mjs) |
 | [Standing Knight Statue](https://polyfork.dev/asset/standing-knight-statue-8bdcc9) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 760 | [GLB](https://polyfork.dev/cdn/standing-knight-statue-8bdcc9.glb) · [module](https://polyfork.dev/cdn/standing-knight-statue-8bdcc9.mjs) |
 | [Standing Moai](https://polyfork.dev/asset/standing-moai-caa54f) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 1,574 | [GLB](https://polyfork.dev/cdn/standing-moai-caa54f.glb) · [module](https://polyfork.dev/cdn/standing-moai-caa54f.mjs) |
+| [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 986 | [GLB](https://polyfork.dev/cdn/standing-rune-stone-fe9c7e.glb) · [module](https://polyfork.dev/cdn/standing-rune-stone-fe9c7e.mjs) |
 | [Standing Water Pool](https://polyfork.dev/asset/standing-water-pool-daafcb) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 379 | [GLB](https://polyfork.dev/cdn/standing-water-pool-daafcb.glb) · [module](https://polyfork.dev/cdn/standing-water-pool-daafcb.mjs) |
 | [Star Rating Row](https://polyfork.dev/asset/star-rating-row-5d8824) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 938 | [GLB](https://polyfork.dev/cdn/star-rating-row-5d8824.glb) · [module](https://polyfork.dev/cdn/star-rating-row-5d8824.mjs) |
 | [Star Shape](https://polyfork.dev/asset/star-shape-cec9f3) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 640 | [GLB](https://polyfork.dev/cdn/star-shape-cec9f3.glb) · [module](https://polyfork.dev/cdn/star-shape-cec9f3.mjs) |
@@ -285,6 +298,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Trench Plate](https://polyfork.dev/asset/trench-plate-30c3a3) | [Construction Site](../kits/construction-site-9e40b0.md) | 476 | [GLB](https://polyfork.dev/cdn/trench-plate-30c3a3.glb) · [module](https://polyfork.dev/cdn/trench-plate-30c3a3.mjs) |
 | [Tri-Axle Double Decker Bus](https://polyfork.dev/asset/tri-axle-double-decker-f295b5) |  | 2,864 | [GLB](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.glb) · [module](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.mjs) |
 | [Triangle](https://polyfork.dev/asset/triangle-58e13c) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 440 | [GLB](https://polyfork.dev/cdn/triangle-58e13c.glb) · [module](https://polyfork.dev/cdn/triangle-58e13c.mjs) |
+| [Triangular Prism](https://polyfork.dev/asset/triangular-prism-400746) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 86 | [GLB](https://polyfork.dev/cdn/triangular-prism-400746.glb) · [module](https://polyfork.dev/cdn/triangular-prism-400746.mjs) |
 | [Trimmed Foundation Shrub](https://polyfork.dev/asset/trimmed-foundation-shrub-616ce0) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 518 | [GLB](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.glb) · [module](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.mjs) |
 | [Tripod Machine Gun](https://polyfork.dev/asset/tripod-machine-gun-80f906) |  | 558 | [GLB](https://polyfork.dev/cdn/tripod-machine-gun-80f906.glb) · [module](https://polyfork.dev/cdn/tripod-machine-gun-80f906.mjs) |
 | [Trombone](https://polyfork.dev/asset/trombone-f9069e) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 772 | [GLB](https://polyfork.dev/cdn/trombone-f9069e.glb) · [module](https://polyfork.dev/cdn/trombone-f9069e.mjs) |
@@ -492,13 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
 | [Yard Fence Gate Bay](https://polyfork.dev/asset/yard-fence-gate-bay-eb6a30) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 574 | [GLB](https://polyfork.dev/cdn/yard-fence-gate-bay-eb6a30.glb) · [module](https://polyfork.dev/cdn/yard-fence-gate-bay-eb6a30.mjs) |
 | [Yard Fog Machine](https://polyfork.dev/asset/yard-fog-machine-1fa049) | [Halloween Night](../kits/halloween-night-46ade4.md) | 800 | [GLB](https://polyfork.dev/cdn/yard-fog-machine-1fa049.glb) · [module](https://polyfork.dev/cdn/yard-fog-machine-1fa049.mjs) |
 | [Yard Hardstanding Tile](https://polyfork.dev/asset/yard-hardstanding-tile-2afb6a) |  | 28 | [GLB](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.glb) · [module](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.mjs) |
-| [Yard Sign](https://polyfork.dev/asset/yard-sign-f1882f) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 330 | [GLB](https://polyfork.dev/cdn/yard-sign-f1882f.glb) · [module](https://polyfork.dev/cdn/yard-sign-f1882f.mjs) |
-| [Yari Spear](https://polyfork.dev/asset/yari-spear-e72c1f) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 486 | [GLB](https://polyfork.dev/cdn/yari-spear-e72c1f.glb) · [module](https://polyfork.dev/cdn/yari-spear-e72c1f.mjs) |
-| [Yellow Brick Path Slab](https://polyfork.dev/asset/yellow-brick-path-slab-9e8acd) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 840 | [GLB](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.glb) · [module](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.mjs) |
-| [Yoroi Armour Stand](https://polyfork.dev/asset/yoroi-armour-stand-25f9a2) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 726 | [GLB](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.glb) · [module](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.mjs) |
-| [Young Pine](https://polyfork.dev/asset/young-pine-0d7695) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 270 | [GLB](https://polyfork.dev/cdn/young-pine-0d7695.glb) · [module](https://polyfork.dev/cdn/young-pine-0d7695.mjs) |
-| [Yumi Bow And Quiver](https://polyfork.dev/asset/yumi-bow-and-quiver-e30b4a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 632 | [GLB](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.glb) · [module](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.mjs) |
-| [Zen Sand Garden](https://polyfork.dev/asset/zen-sand-garden-79a828) |  | 2,180 | [GLB](https://polyfork.dev/cdn/zen-sand-garden-79a828.glb) · [module](https://polyfork.dev/cdn/zen-sand-garden-79a828.mjs) |
-| [Zoanthid Mat](https://polyfork.dev/asset/zoanthid-mat-54e301) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 700 | [GLB](https://polyfork.dev/cdn/zoanthid-mat-54e301.glb) · [module](https://polyfork.dev/cdn/zoanthid-mat-54e301.mjs) |
-| [Zucchini](https://polyfork.dev/asset/zucchini-6b2fbf) |  | 504 | [GLB](https://polyfork.dev/cdn/zucchini-6b2fbf.glb) · [module](https://polyfork.dev/cdn/zucchini-6b2fbf.mjs) |
-Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5**
+Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)

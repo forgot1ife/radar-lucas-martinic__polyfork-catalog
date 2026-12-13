@@ -1,6 +1,6 @@
 # Animals
 
-361 free low-poly models. [All types](../README.md#browse-by-type)
+363 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -105,6 +105,7 @@
 | [Dwarf knight](https://polyfork.dev/asset/dwarf-knight-base) |  | 6,341 | [GLB](https://polyfork.dev/cdn/dwarf-knight-base.glb) · [module](https://polyfork.dev/cdn/dwarf-knight-base.mjs) |
 | [Dwarf priest](https://polyfork.dev/asset/dwarf-priest-base) |  | 6,366 | [GLB](https://polyfork.dev/cdn/dwarf-priest-base.glb) · [module](https://polyfork.dev/cdn/dwarf-priest-base.mjs) |
 | [Earthworm](https://polyfork.dev/asset/earthworm-base) |  | 3,510 | [GLB](https://polyfork.dev/cdn/earthworm-base.glb) · [module](https://polyfork.dev/cdn/earthworm-base.mjs) |
+| [Egyptian pharaoh](https://polyfork.dev/asset/egyptian-pharaoh-base) |  | 4,990 | [GLB](https://polyfork.dev/cdn/egyptian-pharaoh-base.glb) · [module](https://polyfork.dev/cdn/egyptian-pharaoh-base.mjs) |
 | [Elderly audience member](https://polyfork.dev/asset/elderly-audience-member-base) |  | 4,194 | [GLB](https://polyfork.dev/cdn/elderly-audience-member-base.glb) · [module](https://polyfork.dev/cdn/elderly-audience-member-base.mjs) |
 | [Elephant](https://polyfork.dev/asset/elephant-base) |  | 3,770 | [GLB](https://polyfork.dev/cdn/elephant-base.glb) · [module](https://polyfork.dev/cdn/elephant-base.mjs) |
 | [Elf assassin](https://polyfork.dev/asset/elf-assassin-base) |  | 6,340 | [GLB](https://polyfork.dev/cdn/elf-assassin-base.glb) · [module](https://polyfork.dev/cdn/elf-assassin-base.mjs) |
@@ -224,6 +225,7 @@
 | [Net-Mending Fisherman](https://polyfork.dev/asset/net-mending-fisherman-61e18f) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 4,985 | [GLB](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.glb) · [module](https://polyfork.dev/cdn/net-mending-fisherman-61e18f.mjs) |
 | [Nile boatman](https://polyfork.dev/asset/nile-boatman-base) |  | 4,982 | [GLB](https://polyfork.dev/cdn/nile-boatman-base.glb) · [module](https://polyfork.dev/cdn/nile-boatman-base.mjs) |
 | [Octopus](https://polyfork.dev/asset/octopus-base) |  | 3,936 | [GLB](https://polyfork.dev/cdn/octopus-base.glb) · [module](https://polyfork.dev/cdn/octopus-base.mjs) |
+| [Older person with stick](https://polyfork.dev/asset/older-person-with-stick-base) |  | 4,062 | [GLB](https://polyfork.dev/cdn/older-person-with-stick-base.glb) · [module](https://polyfork.dev/cdn/older-person-with-stick-base.mjs) |
 | [Older woman with a basket](https://polyfork.dev/asset/older-woman-with-a-basket-base) |  | 4,975 | [GLB](https://polyfork.dev/cdn/older-woman-with-a-basket-base.glb) · [module](https://polyfork.dev/cdn/older-woman-with-a-basket-base.mjs) |
 | [One-Eyed Seal Judge](https://polyfork.dev/asset/order-judge-base) |  | 5,000 | [GLB](https://polyfork.dev/cdn/order-judge-base.glb) · [module](https://polyfork.dev/cdn/order-judge-base.mjs) |
 | [Opera baritone](https://polyfork.dev/asset/opera-baritone-base) |  | 4,941 | [GLB](https://polyfork.dev/cdn/opera-baritone-base.glb) · [module](https://polyfork.dev/cdn/opera-baritone-base.mjs) |

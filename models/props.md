@@ -1,8 +1,8 @@
 # Props
 
-2,495 free low-poly models. [All types](../README.md#browse-by-type)
+2,509 free low-poly models. [All types](../README.md#browse-by-type)
 
-Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
+Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -506,4 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Concrete Skate Bump](https://polyfork.dev/asset/concrete-skate-bump-c47f03) | [Skatepark kit](../kits/skatepark-0922a9.md) | 380 | [GLB](https://polyfork.dev/cdn/concrete-skate-bump-c47f03.glb) · [module](https://polyfork.dev/cdn/concrete-skate-bump-c47f03.mjs) |
 | [Concrete Skate Ledge](https://polyfork.dev/asset/concrete-skate-ledge-8e6e95) | [Skatepark kit](../kits/skatepark-0922a9.md) | 100 | [GLB](https://polyfork.dev/cdn/concrete-skate-ledge-8e6e95.glb) · [module](https://polyfork.dev/cdn/concrete-skate-ledge-8e6e95.mjs) |
 | [Concrete Skate Stair Set](https://polyfork.dev/asset/concrete-skate-stair-set-6bc9c8) | [Skatepark kit](../kits/skatepark-0922a9.md) | 226 | [GLB](https://polyfork.dev/cdn/concrete-skate-stair-set-6bc9c8.glb) · [module](https://polyfork.dev/cdn/concrete-skate-stair-set-6bc9c8.mjs) |
-Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md)
+Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)

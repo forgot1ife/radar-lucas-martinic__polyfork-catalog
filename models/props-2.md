@@ -1,8 +1,8 @@
 # Props
 
-2,495 free low-poly models. [All types](../README.md#browse-by-type)
+2,509 free low-poly models. [All types](../README.md#browse-by-type)
 
-Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
+Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -173,6 +173,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Docking Clamp](https://polyfork.dev/asset/docking-clamp-b749c6) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 734 | [GLB](https://polyfork.dev/cdn/docking-clamp-b749c6.glb) · [module](https://polyfork.dev/cdn/docking-clamp-b749c6.mjs) |
 | [Dodecahedron](https://polyfork.dev/asset/dodecahedron-ce4dc1) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 258 | [GLB](https://polyfork.dev/cdn/dodecahedron-ce4dc1.glb) · [module](https://polyfork.dev/cdn/dodecahedron-ce4dc1.mjs) |
 | [Dodgem Rink](https://polyfork.dev/asset/dodgem-rink-59f641) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 1,146 | [GLB](https://polyfork.dev/cdn/dodgem-rink-59f641.glb) · [module](https://polyfork.dev/cdn/dodgem-rink-59f641.mjs) |
+| [Dog Bowl](https://polyfork.dev/asset/dog-bowl-33df47) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 908 | [GLB](https://polyfork.dev/cdn/dog-bowl-33df47.glb) · [module](https://polyfork.dev/cdn/dog-bowl-33df47.mjs) |
 | [Dolly Track Run](https://polyfork.dev/asset/dolly-track-run-01e799) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 696 | [GLB](https://polyfork.dev/cdn/dolly-track-run-01e799.glb) · [module](https://polyfork.dev/cdn/dolly-track-run-01e799.mjs) |
 | [Dome Tent](https://polyfork.dev/asset/dome-tent-9ee59d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 751 | [GLB](https://polyfork.dev/cdn/dome-tent-9ee59d.glb) · [module](https://polyfork.dev/cdn/dome-tent-9ee59d.mjs) |
 | [Domed Birdcage](https://polyfork.dev/asset/domed-birdcage-f11fc3) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 987 | [GLB](https://polyfork.dev/cdn/domed-birdcage-f11fc3.glb) · [module](https://polyfork.dev/cdn/domed-birdcage-f11fc3.mjs) |
@@ -215,6 +216,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Emerald Ore Deposit](https://polyfork.dev/asset/emerald-ore-deposit-4f0566) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 702 | [GLB](https://polyfork.dev/cdn/emerald-ore-deposit-4f0566.glb) · [module](https://polyfork.dev/cdn/emerald-ore-deposit-4f0566.mjs) |
 | [Emoji Reaction Bubble](https://polyfork.dev/asset/emoji-reaction-bubble-3e0321) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 988 | [GLB](https://polyfork.dev/cdn/emoji-reaction-bubble-3e0321.glb) · [module](https://polyfork.dev/cdn/emoji-reaction-bubble-3e0321.mjs) |
 | [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 870 | [GLB](https://polyfork.dev/cdn/empty-picture-frame-513a3d.glb) · [module](https://polyfork.dev/cdn/empty-picture-frame-513a3d.mjs) |
+| [Enclosure Gate](https://polyfork.dev/asset/enclosure-gate-d1a6dc) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 714 | [GLB](https://polyfork.dev/cdn/enclosure-gate-d1a6dc.glb) · [module](https://polyfork.dev/cdn/enclosure-gate-d1a6dc.mjs) |
 | [Encrusted Cargo Crate](https://polyfork.dev/asset/encrusted-cargo-crate-ce0760) | [Coral Reef](../kits/coral-reef-a7128a.md) | 744 | [GLB](https://polyfork.dev/cdn/encrusted-cargo-crate-ce0760.glb) · [module](https://polyfork.dev/cdn/encrusted-cargo-crate-ce0760.mjs) |
 | [Encrusted Reef Boulder](https://polyfork.dev/asset/encrusted-reef-boulder-972d95) | [Coral Reef](../kits/coral-reef-a7128a.md) | 724 | [GLB](https://polyfork.dev/cdn/encrusted-reef-boulder-972d95.glb) · [module](https://polyfork.dev/cdn/encrusted-reef-boulder-972d95.mjs) |
 | [Energy Cell](https://polyfork.dev/asset/energy-cell-1ee279) |  | 504 | [GLB](https://polyfork.dev/cdn/energy-cell-1ee279.glb) · [module](https://polyfork.dev/cdn/energy-cell-1ee279.mjs) |
@@ -255,6 +257,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Farm Lantern](https://polyfork.dev/asset/farm-lantern-747dc8) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 644 | [GLB](https://polyfork.dev/cdn/farm-lantern-747dc8.glb) · [module](https://polyfork.dev/cdn/farm-lantern-747dc8.mjs) |
 | [Feather Duster Worm](https://polyfork.dev/asset/feather-duster-worm-f510b0) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 732 | [GLB](https://polyfork.dev/cdn/feather-duster-worm-f510b0.glb) · [module](https://polyfork.dev/cdn/feather-duster-worm-f510b0.mjs) |
 | [Feather Headdress](https://polyfork.dev/asset/feather-headdress-87df5a) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 790 | [GLB](https://polyfork.dev/cdn/feather-headdress-87df5a.glb) · [module](https://polyfork.dev/cdn/feather-headdress-87df5a.mjs) |
+| [Feather Wand Toy](https://polyfork.dev/asset/feather-wand-toy-d0041b) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 676 | [GLB](https://polyfork.dev/cdn/feather-wand-toy-d0041b.glb) · [module](https://polyfork.dev/cdn/feather-wand-toy-d0041b.mjs) |
 | [Feed Sack](https://polyfork.dev/asset/feed-sack-c84641) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 604 | [GLB](https://polyfork.dev/cdn/feed-sack-c84641.glb) · [module](https://polyfork.dev/cdn/feed-sack-c84641.mjs) |
 | [Fern Clump](https://polyfork.dev/asset/fern-clump-90ff4b) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 1,086 | [GLB](https://polyfork.dev/cdn/fern-clump-90ff4b.glb) · [module](https://polyfork.dev/cdn/fern-clump-90ff4b.mjs) |
 | [Fern Plant](https://polyfork.dev/asset/fern-plant-1559b8) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 802 | [GLB](https://polyfork.dev/cdn/fern-plant-1559b8.glb) · [module](https://polyfork.dev/cdn/fern-plant-1559b8.mjs) |
@@ -496,14 +499,11 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
 | [Haystack](https://polyfork.dev/asset/haystack-77b0dd) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 711 | [GLB](https://polyfork.dev/cdn/haystack-77b0dd.glb) · [module](https://polyfork.dev/cdn/haystack-77b0dd.mjs) |
 | [Hazard Sign Plate](https://polyfork.dev/asset/hazard-sign-plate-d54657) | [Research Lab](../kits/research-lab-9b9b5d.md) | 214 | [GLB](https://polyfork.dev/cdn/hazard-sign-plate-d54657.glb) · [module](https://polyfork.dev/cdn/hazard-sign-plate-d54657.mjs) |
 | [Healing Herb Bundle](https://polyfork.dev/asset/healing-herb-bundle-4d9724) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 770 | [GLB](https://polyfork.dev/cdn/healing-herb-bundle-4d9724.glb) · [module](https://polyfork.dev/cdn/healing-herb-bundle-4d9724.mjs) |
+| [Heart](https://polyfork.dev/asset/heart-472ca5) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 708 | [GLB](https://polyfork.dev/cdn/heart-472ca5.glb) · [module](https://polyfork.dev/cdn/heart-472ca5.mjs) |
 | [Hearth Log Bench](https://polyfork.dev/asset/hearth-log-bench-c3c5ec) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 682 | [GLB](https://polyfork.dev/cdn/hearth-log-bench-c3c5ec.glb) · [module](https://polyfork.dev/cdn/hearth-log-bench-c3c5ec.mjs) |
 | [Heater Shield](https://polyfork.dev/asset/heater-shield-c51b76) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 632 | [GLB](https://polyfork.dev/cdn/heater-shield-c51b76.glb) · [module](https://polyfork.dev/cdn/heater-shield-c51b76.mjs) |
 | [Heavy Timber Picnic Table](https://polyfork.dev/asset/heavy-timber-picnic-table-1ac060) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 640 | [GLB](https://polyfork.dev/cdn/heavy-timber-picnic-table-1ac060.glb) · [module](https://polyfork.dev/cdn/heavy-timber-picnic-table-1ac060.mjs) |
 | [Hedgerow Run](https://polyfork.dev/asset/hedgerow-run-7ffc62) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,261 | [GLB](https://polyfork.dev/cdn/hedgerow-run-7ffc62.glb) · [module](https://polyfork.dev/cdn/hedgerow-run-7ffc62.mjs) |
 | [Helipad Marking Decal](https://polyfork.dev/asset/helipad-marking-decal-e697dd) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 292 | [GLB](https://polyfork.dev/cdn/helipad-marking-decal-e697dd.glb) · [module](https://polyfork.dev/cdn/helipad-marking-decal-e697dd.mjs) |
 | [Helmet with Lamellar Neck Curtain](https://polyfork.dev/asset/helmet-with-lamellar-neck-e1759a) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 840 | [GLB](https://polyfork.dev/cdn/helmet-with-lamellar-neck-e1759a.glb) · [module](https://polyfork.dev/cdn/helmet-with-lamellar-neck-e1759a.mjs) |
-| [Hemisphere](https://polyfork.dev/asset/hemisphere-446fb6) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 548 | [GLB](https://polyfork.dev/cdn/hemisphere-446fb6.glb) · [module](https://polyfork.dev/cdn/hemisphere-446fb6.mjs) |
-| [Hemp Grain Sack](https://polyfork.dev/asset/hemp-grain-sack-f91edc) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 687 | [GLB](https://polyfork.dev/cdn/hemp-grain-sack-f91edc.glb) · [module](https://polyfork.dev/cdn/hemp-grain-sack-f91edc.mjs) |
-| [Hetep Offering Table](https://polyfork.dev/asset/hetep-offering-table-546b86) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,072 | [GLB](https://polyfork.dev/cdn/hetep-offering-table-546b86.glb) · [module](https://polyfork.dev/cdn/hetep-offering-table-546b86.mjs) |
-| [Hexagonal Dice Tray](https://polyfork.dev/asset/hexagonal-dice-tray-883963) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 770 | [GLB](https://polyfork.dev/cdn/hexagonal-dice-tray-883963.glb) · [module](https://polyfork.dev/cdn/hexagonal-dice-tray-883963.mjs) |
-Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md)
+Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
