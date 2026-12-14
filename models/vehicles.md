@@ -1,6 +1,6 @@
 # Vehicles
 
-271 free low-poly models. [All types](../README.md#browse-by-type)
+272 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -121,6 +121,7 @@
 | [Hayride Wagon](https://polyfork.dev/asset/hayride-wagon-1641de) | [Halloween Night](../kits/halloween-night-46ade4.md) | 2,628 | [GLB](https://polyfork.dev/cdn/hayride-wagon-1641de.glb) · [module](https://polyfork.dev/cdn/hayride-wagon-1641de.mjs) |
 | [Heavy Bomber](https://polyfork.dev/asset/heavy-bomber-62be39) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 3,826 | [GLB](https://polyfork.dev/cdn/heavy-bomber-62be39.glb) · [module](https://polyfork.dev/cdn/heavy-bomber-62be39.mjs) |
 | [Helicopter](https://polyfork.dev/asset/helicopter-9d1986) | [Airport](../kits/airport-43b137.md) | 4,429 | [GLB](https://polyfork.dev/cdn/helicopter-9d1986.glb) · [module](https://polyfork.dev/cdn/helicopter-9d1986.mjs) |
+| [High-Speed Train Car](https://polyfork.dev/asset/high-speed-train-car-8eba86) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 4,428 | [GLB](https://polyfork.dev/cdn/high-speed-train-car-8eba86.glb) · [module](https://polyfork.dev/cdn/high-speed-train-car-8eba86.mjs) |
 | [Hopper Wagon](https://polyfork.dev/asset/hopper-wagon-b4c486) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,289 | [GLB](https://polyfork.dev/cdn/hopper-wagon-b4c486.glb) · [module](https://polyfork.dev/cdn/hopper-wagon-b4c486.mjs) |
 | [Horse Plough](https://polyfork.dev/asset/horse-plough-85a82e) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 1,439 | [GLB](https://polyfork.dev/cdn/horse-plough-85a82e.glb) · [module](https://polyfork.dev/cdn/horse-plough-85a82e.mjs) |
 | [Hover Cargo Skiff](https://polyfork.dev/asset/hover-cargo-skiff-cb5a8f) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 1,168 | [GLB](https://polyfork.dev/cdn/hover-cargo-skiff-cb5a8f.glb) · [module](https://polyfork.dev/cdn/hover-cargo-skiff-cb5a8f.mjs) |

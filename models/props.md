@@ -1,6 +1,6 @@
 # Props
 
-2,509 free low-poly models. [All types](../README.md#browse-by-type)
+2,527 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
@@ -158,7 +158,6 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Basket of Humitas](https://polyfork.dev/asset/basket-of-humitas-3cb716) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 772 | [GLB](https://polyfork.dev/cdn/basket-of-humitas-3cb716.glb) · [module](https://polyfork.dev/cdn/basket-of-humitas-3cb716.mjs) |
 | [Basket of Produce](https://polyfork.dev/asset/basket-of-produce-7420cf) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 766 | [GLB](https://polyfork.dev/cdn/basket-of-produce-7420cf.glb) · [module](https://polyfork.dev/cdn/basket-of-produce-7420cf.mjs) |
 | [Basketball Backboard](https://polyfork.dev/asset/basketball-backboard-2624e9) |  | 724 | [GLB](https://polyfork.dev/cdn/basketball-backboard-2624e9.glb) · [module](https://polyfork.dev/cdn/basketball-backboard-2624e9.mjs) |
-| [Baskets of Grain and Fruit](https://polyfork.dev/asset/baskets-of-grain-and-25ba90) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 992 | [GLB](https://polyfork.dev/cdn/baskets-of-grain-and-25ba90.glb) · [module](https://polyfork.dev/cdn/baskets-of-grain-and-25ba90.mjs) |
 | [Bass Clarinet](https://polyfork.dev/asset/bass-clarinet-244d78) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,724 | [GLB](https://polyfork.dev/cdn/bass-clarinet-244d78.glb) · [module](https://polyfork.dev/cdn/bass-clarinet-244d78.mjs) |
 | [Bassoon](https://polyfork.dev/asset/bassoon-224d4a) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,292 | [GLB](https://polyfork.dev/cdn/bassoon-224d4a.glb) · [module](https://polyfork.dev/cdn/bassoon-224d4a.mjs) |
 | [Batch Brew Urn](https://polyfork.dev/asset/batch-brew-urn-f54a3b) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 424 | [GLB](https://polyfork.dev/cdn/batch-brew-urn-f54a3b.glb) · [module](https://polyfork.dev/cdn/batch-brew-urn-f54a3b.mjs) |
@@ -195,6 +194,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Bike Repair Post](https://polyfork.dev/asset/bike-repair-post-1517f2) | [Skatepark kit](../kits/skatepark-0922a9.md) | 750 | [GLB](https://polyfork.dev/cdn/bike-repair-post-1517f2.glb) · [module](https://polyfork.dev/cdn/bike-repair-post-1517f2.mjs) |
 | [Biosafety Cabinet](https://polyfork.dev/asset/biosafety-cabinet-a46204) | [Research Lab](../kits/research-lab-9b9b5d.md) | 498 | [GLB](https://polyfork.dev/cdn/biosafety-cabinet-a46204.glb) · [module](https://polyfork.dev/cdn/biosafety-cabinet-a46204.mjs) |
 | [Birch Tree](https://polyfork.dev/asset/birch-tree-181b33) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 619 | [GLB](https://polyfork.dev/cdn/birch-tree-181b33.glb) · [module](https://polyfork.dev/cdn/birch-tree-181b33.mjs) |
+| [Bird Perch Stand](https://polyfork.dev/asset/bird-perch-stand-9e5513) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 772 | [GLB](https://polyfork.dev/cdn/bird-perch-stand-9e5513.glb) · [module](https://polyfork.dev/cdn/bird-perch-stand-9e5513.mjs) |
 | [Birdhouse Post](https://polyfork.dev/asset/birdhouse-post-66d6c1) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 393 | [GLB](https://polyfork.dev/cdn/birdhouse-post-66d6c1.glb) · [module](https://polyfork.dev/cdn/birdhouse-post-66d6c1.mjs) |
 | [Bistro Chair](https://polyfork.dev/asset/bistro-chair-7c354d) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 624 | [GLB](https://polyfork.dev/cdn/bistro-chair-7c354d.glb) · [module](https://polyfork.dev/cdn/bistro-chair-7c354d.mjs) |
 | [Bistro Table](https://polyfork.dev/asset/bistro-table-877a6d) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 208 | [GLB](https://polyfork.dev/cdn/bistro-table-877a6d.glb) · [module](https://polyfork.dev/cdn/bistro-table-877a6d.mjs) |
@@ -319,7 +319,6 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Cannonball](https://polyfork.dev/asset/cannonball-f87cdc) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 338 | [GLB](https://polyfork.dev/cdn/cannonball-f87cdc.glb) · [module](https://polyfork.dev/cdn/cannonball-f87cdc.mjs) |
 | [Canoe Rack](https://polyfork.dev/asset/canoe-rack-c8126e) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 856 | [GLB](https://polyfork.dev/cdn/canoe-rack-c8126e.glb) · [module](https://polyfork.dev/cdn/canoe-rack-c8126e.mjs) |
 | [Canopic Chest](https://polyfork.dev/asset/canopic-chest-f2b3fb) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,000 | [GLB](https://polyfork.dev/cdn/canopic-chest-f2b3fb.glb) · [module](https://polyfork.dev/cdn/canopic-chest-f2b3fb.mjs) |
-| [Canopic Jars](https://polyfork.dev/asset/canopic-jars-fed990) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 963 | [GLB](https://polyfork.dev/cdn/canopic-jars-fed990.glb) · [module](https://polyfork.dev/cdn/canopic-jars-fed990.mjs) |
 | [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 708 | [GLB](https://polyfork.dev/cdn/cantilever-rack-7923a7.glb) · [module](https://polyfork.dev/cdn/cantilever-rack-7923a7.mjs) |
 | [Cantina Table](https://polyfork.dev/asset/cantina-table-ef03e3) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 587 | [GLB](https://polyfork.dev/cdn/cantina-table-ef03e3.glb) · [module](https://polyfork.dev/cdn/cantina-table-ef03e3.mjs) |
 | [Canvas Ridge Tent](https://polyfork.dev/asset/canvas-ridge-tent-f0df0d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 724 | [GLB](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.glb) · [module](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.mjs) |
@@ -352,6 +351,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Castle Drawbridge](https://polyfork.dev/asset/castle-drawbridge-3c119c) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 1,224 | [GLB](https://polyfork.dev/cdn/castle-drawbridge-3c119c.glb) · [module](https://polyfork.dev/cdn/castle-drawbridge-3c119c.mjs) |
 | [Castle Garden Topiary](https://polyfork.dev/asset/castle-garden-topiary-1ab3ea) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 328 | [GLB](https://polyfork.dev/cdn/castle-garden-topiary-1ab3ea.glb) · [module](https://polyfork.dev/cdn/castle-garden-topiary-1ab3ea.mjs) |
 | [Casualty Stretcher](https://polyfork.dev/asset/casualty-stretcher-965771) |  | 656 | [GLB](https://polyfork.dev/cdn/casualty-stretcher-965771.glb) · [module](https://polyfork.dev/cdn/casualty-stretcher-965771.mjs) |
+| [Cat Food Bowl](https://polyfork.dev/asset/cat-food-bowl-584f56) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 536 | [GLB](https://polyfork.dev/cdn/cat-food-bowl-584f56.glb) · [module](https://polyfork.dev/cdn/cat-food-bowl-584f56.mjs) |
 | [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 780 | [GLB](https://polyfork.dev/cdn/cat-grass-planter-dbe3aa.glb) · [module](https://polyfork.dev/cdn/cat-grass-planter-dbe3aa.mjs) |
 | [Cat Tree](https://polyfork.dev/asset/cat-tree-3278e2) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 878 | [GLB](https://polyfork.dev/cdn/cat-tree-3278e2.glb) · [module](https://polyfork.dev/cdn/cat-tree-3278e2.mjs) |
 | [Cattail Reed](https://polyfork.dev/asset/cattail-reed-6abbb3) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 388 | [GLB](https://polyfork.dev/cdn/cattail-reed-6abbb3.glb) · [module](https://polyfork.dev/cdn/cattail-reed-6abbb3.mjs) |

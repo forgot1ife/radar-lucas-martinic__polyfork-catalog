@@ -1,11 +1,29 @@
 # Props
 
-2,509 free low-poly models. [All types](../README.md#browse-by-type)
+2,527 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Wool Rug](https://polyfork.dev/asset/wool-rug-ab2bd1) | [Open Plan](../kits/open-plan-b2ebd3.md) | 668 | [GLB](https://polyfork.dev/cdn/wool-rug-ab2bd1.glb) · [module](https://polyfork.dev/cdn/wool-rug-ab2bd1.mjs) |
+| [Worktop Run](https://polyfork.dev/asset/worktop-run-643552) | [Open Plan](../kits/open-plan-b2ebd3.md) | 180 | [GLB](https://polyfork.dev/cdn/worktop-run-643552.glb) · [module](https://polyfork.dev/cdn/worktop-run-643552.mjs) |
+| [Woven Storage Basket](https://polyfork.dev/asset/woven-storage-basket-983d80) | [Open Plan](../kits/open-plan-b2ebd3.md) | 672 | [GLB](https://polyfork.dev/cdn/woven-storage-basket-983d80.glb) · [module](https://polyfork.dev/cdn/woven-storage-basket-983d80.mjs) |
+| [Wraith Miniature](https://polyfork.dev/asset/wraith-miniature-3e4524) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 940 | [GLB](https://polyfork.dev/cdn/wraith-miniature-3e4524.glb) · [module](https://polyfork.dev/cdn/wraith-miniature-3e4524.mjs) |
+| [Wrapped Present Pile](https://polyfork.dev/asset/wrapped-present-pile-b2ddd9) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 788 | [GLB](https://polyfork.dev/cdn/wrapped-present-pile-b2ddd9.glb) · [module](https://polyfork.dev/cdn/wrapped-present-pile-b2ddd9.mjs) |
+| [Wreckage Chunk](https://polyfork.dev/asset/wreckage-chunk-39ddf9) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 666 | [GLB](https://polyfork.dev/cdn/wreckage-chunk-39ddf9.glb) · [module](https://polyfork.dev/cdn/wreckage-chunk-39ddf9.mjs) |
+| [Wrecked Hull Section](https://polyfork.dev/asset/wrecked-hull-section-ca6755) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 705 | [GLB](https://polyfork.dev/cdn/wrecked-hull-section-ca6755.glb) · [module](https://polyfork.dev/cdn/wrecked-hull-section-ca6755.mjs) |
+| [Wrist Menu Band](https://polyfork.dev/asset/wrist-menu-band-ce6cae) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 800 | [GLB](https://polyfork.dev/cdn/wrist-menu-band-ce6cae.glb) · [module](https://polyfork.dev/cdn/wrist-menu-band-ce6cae.mjs) |
+| [Write-up Desk](https://polyfork.dev/asset/write-up-desk-38763a) | [Research Lab](../kits/research-lab-9b9b5d.md) | 554 | [GLB](https://polyfork.dev/cdn/write-up-desk-38763a.glb) · [module](https://polyfork.dev/cdn/write-up-desk-38763a.mjs) |
+| [Writing Wall (Whiteboard)](https://polyfork.dev/asset/writing-wall-whiteboard-a3163e) | [University](../kits/university-959b66.md) | 449 | [GLB](https://polyfork.dev/cdn/writing-wall-whiteboard-a3163e.glb) · [module](https://polyfork.dev/cdn/writing-wall-whiteboard-a3163e.mjs) |
+| [Wrought-Iron Cemetery Fence Run](https://polyfork.dev/asset/wrought-iron-cemetery-fence-f1a113) | [Halloween Night](../kits/halloween-night-46ade4.md) | 808 | [GLB](https://polyfork.dev/cdn/wrought-iron-cemetery-fence-f1a113.glb) · [module](https://polyfork.dev/cdn/wrought-iron-cemetery-fence-f1a113.mjs) |
+| [X-Ray Baggage Conveyor](https://polyfork.dev/asset/x-ray-baggage-conveyor-b3d1cc) | [Airport](../kits/airport-43b137.md) | 678 | [GLB](https://polyfork.dev/cdn/x-ray-baggage-conveyor-b3d1cc.glb) · [module](https://polyfork.dev/cdn/x-ray-baggage-conveyor-b3d1cc.mjs) |
+| [Xylophone](https://polyfork.dev/asset/xylophone-5a7f8e) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 979 | [GLB](https://polyfork.dev/cdn/xylophone-5a7f8e.glb) · [module](https://polyfork.dev/cdn/xylophone-5a7f8e.mjs) |
+| [Yard Basketball Post](https://polyfork.dev/asset/yard-basketball-post-b71ee3) |  | 558 | [GLB](https://polyfork.dev/cdn/yard-basketball-post-b71ee3.glb) · [module](https://polyfork.dev/cdn/yard-basketball-post-b71ee3.mjs) |
+| [Yard Crane](https://polyfork.dev/asset/yard-crane-316e4a) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 850 | [GLB](https://polyfork.dev/cdn/yard-crane-316e4a.glb) · [module](https://polyfork.dev/cdn/yard-crane-316e4a.mjs) |
+| [Yard Fence Gate Bay](https://polyfork.dev/asset/yard-fence-gate-bay-eb6a30) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 574 | [GLB](https://polyfork.dev/cdn/yard-fence-gate-bay-eb6a30.glb) · [module](https://polyfork.dev/cdn/yard-fence-gate-bay-eb6a30.mjs) |
+| [Yard Fog Machine](https://polyfork.dev/asset/yard-fog-machine-1fa049) | [Halloween Night](../kits/halloween-night-46ade4.md) | 800 | [GLB](https://polyfork.dev/cdn/yard-fog-machine-1fa049.glb) · [module](https://polyfork.dev/cdn/yard-fog-machine-1fa049.mjs) |
+| [Yard Hardstanding Tile](https://polyfork.dev/asset/yard-hardstanding-tile-2afb6a) |  | 28 | [GLB](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.glb) · [module](https://polyfork.dev/cdn/yard-hardstanding-tile-2afb6a.mjs) |
 | [Yard Sign](https://polyfork.dev/asset/yard-sign-f1882f) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 330 | [GLB](https://polyfork.dev/cdn/yard-sign-f1882f.glb) · [module](https://polyfork.dev/cdn/yard-sign-f1882f.mjs) |
 | [Yari Spear](https://polyfork.dev/asset/yari-spear-e72c1f) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 486 | [GLB](https://polyfork.dev/cdn/yari-spear-e72c1f.glb) · [module](https://polyfork.dev/cdn/yari-spear-e72c1f.mjs) |
 | [Yellow Brick Path Slab](https://polyfork.dev/asset/yellow-brick-path-slab-9e8acd) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 840 | [GLB](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.glb) · [module](https://polyfork.dev/cdn/yellow-brick-path-slab-9e8acd.mjs) |
