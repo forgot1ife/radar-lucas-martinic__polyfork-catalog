@@ -1,6 +1,6 @@
 # Animals
 
-375 free low-poly models. [All types](../README.md#browse-by-type)
+377 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -261,6 +261,7 @@
 | [Pill woodlouse](https://polyfork.dev/asset/pill-woodlouse-base) |  | 2,826 | [GLB](https://polyfork.dev/cdn/pill-woodlouse-base.glb) · [module](https://polyfork.dev/cdn/pill-woodlouse-base.mjs) |
 | [Pit-Eyed Fungus Host](https://polyfork.dev/asset/fungus-host-base) |  | 4,867 | [GLB](https://polyfork.dev/cdn/fungus-host-base.glb) · [module](https://polyfork.dev/cdn/fungus-host-base.mjs) |
 | [Plesiosaurus](https://polyfork.dev/asset/plesiosaurus-base) |  | 2,944 | [GLB](https://polyfork.dev/cdn/plesiosaurus-base.glb) · [module](https://polyfork.dev/cdn/plesiosaurus-base.mjs) |
+| [Police officer](https://polyfork.dev/asset/police-officer-base) |  | 4,994 | [GLB](https://polyfork.dev/cdn/police-officer-base.glb) · [module](https://polyfork.dev/cdn/police-officer-base.mjs) |
 | [Pond skater](https://polyfork.dev/asset/pond-skater-base) |  | 1,896 | [GLB](https://polyfork.dev/cdn/pond-skater-base.glb) · [module](https://polyfork.dev/cdn/pond-skater-base.mjs) |
 | [Poseidon](https://polyfork.dev/asset/poseidon-base) |  | 4,999 | [GLB](https://polyfork.dev/cdn/poseidon-base.glb) · [module](https://polyfork.dev/cdn/poseidon-base.mjs) |
 | [Praying mantis](https://polyfork.dev/asset/praying-mantis-base) |  | 2,926 | [GLB](https://polyfork.dev/cdn/praying-mantis-base.glb) · [module](https://polyfork.dev/cdn/praying-mantis-base.mjs) |
@@ -287,6 +288,7 @@
 | [Royal Gramma](https://polyfork.dev/asset/royal-gramma-6c21fe) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 560 | [GLB](https://polyfork.dev/cdn/royal-gramma-6c21fe.glb) · [module](https://polyfork.dev/cdn/royal-gramma-6c21fe.mjs) |
 | [Sack-Hooded Arsonist](https://polyfork.dev/asset/sack-arsonist-base) |  | 4,971 | [GLB](https://polyfork.dev/cdn/sack-arsonist-base.glb) · [module](https://polyfork.dev/cdn/sack-arsonist-base.mjs) |
 | [Sacred ibis](https://polyfork.dev/asset/sacred-ibis-base) |  | 3,428 | [GLB](https://polyfork.dev/cdn/sacred-ibis-base.glb) · [module](https://polyfork.dev/cdn/sacred-ibis-base.mjs) |
+| [Saddled dromedary](https://polyfork.dev/asset/saddled-dromedary-base) |  | 3,936 | [GLB](https://polyfork.dev/cdn/saddled-dromedary-base.glb) · [module](https://polyfork.dev/cdn/saddled-dromedary-base.mjs) |
 | [Saddled Horse](https://polyfork.dev/asset/saddled-horse-da86d3) | [Frontier Town](../kits/frontier-town-a0085b.md) | 2,998 | [GLB](https://polyfork.dev/cdn/saddled-horse-da86d3.glb) · [module](https://polyfork.dev/cdn/saddled-horse-da86d3.mjs) |
 | [Santa](https://polyfork.dev/asset/santa-base) |  | 3,766 | [GLB](https://polyfork.dev/cdn/santa-base.glb) · [module](https://polyfork.dev/cdn/santa-base.mjs) |
 | [School crossing patrol](https://polyfork.dev/asset/school-crossing-patrol-base) |  | 4,454 | [GLB](https://polyfork.dev/cdn/school-crossing-patrol-base.glb) · [module](https://polyfork.dev/cdn/school-crossing-patrol-base.mjs) |

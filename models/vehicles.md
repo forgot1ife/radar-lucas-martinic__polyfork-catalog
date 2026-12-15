@@ -1,6 +1,6 @@
 # Vehicles
 
-272 free low-poly models. [All types](../README.md#browse-by-type)
+276 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -24,6 +24,8 @@
 | [Baggage Tug](https://polyfork.dev/asset/baggage-tug-fb69f7) | [Airport](../kits/airport-43b137.md) | 2,946 | [GLB](https://polyfork.dev/cdn/baggage-tug-fb69f7.glb) · [module](https://polyfork.dev/cdn/baggage-tug-fb69f7.mjs) |
 | [Bay Fishing Boat](https://polyfork.dev/asset/bay-fishing-boat-16e9df) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 3,146 | [GLB](https://polyfork.dev/cdn/bay-fishing-boat-16e9df.glb) · [module](https://polyfork.dev/cdn/bay-fishing-boat-16e9df.mjs) |
 | [Belt Loader](https://polyfork.dev/asset/belt-loader-3d84fd) | [Airport](../kits/airport-43b137.md) | 2,690 | [GLB](https://polyfork.dev/cdn/belt-loader-3d84fd.glb) · [module](https://polyfork.dev/cdn/belt-loader-3d84fd.mjs) |
+| [Black Hire Minivan](https://polyfork.dev/asset/black-hire-minivan-7994f2) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 3,360 | [GLB](https://polyfork.dev/cdn/black-hire-minivan-7994f2.glb) · [module](https://polyfork.dev/cdn/black-hire-minivan-7994f2.mjs) |
+| [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 3,612 | [GLB](https://polyfork.dev/cdn/box-delivery-truck-4b4d0a.glb) · [module](https://polyfork.dev/cdn/box-delivery-truck-4b4d0a.mjs) |
 | [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 2,954 | [GLB](https://polyfork.dev/cdn/box-trailer-2743e6.glb) · [module](https://polyfork.dev/cdn/box-trailer-2743e6.mjs) |
 | [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 4,232 | [GLB](https://polyfork.dev/cdn/box-truck-7ac56a.glb) · [module](https://polyfork.dev/cdn/box-truck-7ac56a.mjs) |
 | [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 1,116 | [GLB](https://polyfork.dev/cdn/boxy-delivery-van-a3ceae.glb) · [module](https://polyfork.dev/cdn/boxy-delivery-van-a3ceae.mjs) |
@@ -169,6 +171,7 @@
 | [Parked Bicycle](https://polyfork.dev/asset/parked-bicycle-d07a59) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 3,044 | [GLB](https://polyfork.dev/cdn/parked-bicycle-d07a59.glb) · [module](https://polyfork.dev/cdn/parked-bicycle-d07a59.mjs) |
 | [Passenger Carriage](https://polyfork.dev/asset/passenger-carriage-de9d58) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,252 | [GLB](https://polyfork.dev/cdn/passenger-carriage-de9d58.glb) · [module](https://polyfork.dev/cdn/passenger-carriage-de9d58.mjs) |
 | [Patrol Cruiser](https://polyfork.dev/asset/patrol-cruiser-bed309) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 3,278 | [GLB](https://polyfork.dev/cdn/patrol-cruiser-bed309.glb) · [module](https://polyfork.dev/cdn/patrol-cruiser-bed309.mjs) |
+| [Pet Stroller](https://polyfork.dev/asset/pet-stroller-3bdbfe) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 3,000 | [GLB](https://polyfork.dev/cdn/pet-stroller-3bdbfe.glb) · [module](https://polyfork.dev/cdn/pet-stroller-3bdbfe.mjs) |
 | [Pickup Truck](https://polyfork.dev/asset/pickup-truck-a34bf2) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 3,383 | [GLB](https://polyfork.dev/cdn/pickup-truck-a34bf2.glb) · [module](https://polyfork.dev/cdn/pickup-truck-a34bf2.mjs) |
 | [Pickup-truck-70s](https://polyfork.dev/asset/pickup-truck-70s-8c0080) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 3,750 | [GLB](https://polyfork.dev/cdn/pickup-truck-70s-8c0080.glb) · [module](https://polyfork.dev/cdn/pickup-truck-70s-8c0080.mjs) |
 | [Pirate Brigantine](https://polyfork.dev/asset/pirate-brigantine-c29c57) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 4,044 | [GLB](https://polyfork.dev/cdn/pirate-brigantine-c29c57.glb) · [module](https://polyfork.dev/cdn/pirate-brigantine-c29c57.mjs) |
@@ -177,6 +180,7 @@
 | [Pirate Sloop Hull](https://polyfork.dev/asset/pirate-sloop-hull-89cd04) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 4,347 | [GLB](https://polyfork.dev/cdn/pirate-sloop-hull-89cd04.glb) · [module](https://polyfork.dev/cdn/pirate-sloop-hull-89cd04.mjs) |
 | [Piste Basher Snowcat](https://polyfork.dev/asset/piste-basher-snowcat-92fe8b) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 3,178 | [GLB](https://polyfork.dev/cdn/piste-basher-snowcat-92fe8b.glb) · [module](https://polyfork.dev/cdn/piste-basher-snowcat-92fe8b.mjs) |
 | [Police Cruiser](https://polyfork.dev/asset/police-cruiser-a2d25e) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 2,130 | [GLB](https://polyfork.dev/cdn/police-cruiser-a2d25e.glb) · [module](https://polyfork.dev/cdn/police-cruiser-a2d25e.mjs) |
+| [Police Patrol Car](https://polyfork.dev/asset/police-patrol-car-1ad7b3) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 3,630 | [GLB](https://polyfork.dev/cdn/police-patrol-car-1ad7b3.glb) · [module](https://polyfork.dev/cdn/police-patrol-car-1ad7b3.mjs) |
 | [Pop-Top Camper Van](https://polyfork.dev/asset/pop-top-camper-van-62a322) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 2,626 | [GLB](https://polyfork.dev/cdn/pop-top-camper-van-62a322.glb) · [module](https://polyfork.dev/cdn/pop-top-camper-van-62a322.mjs) |
 | [Pora Reed Float](https://polyfork.dev/asset/pora-reed-float-ed9d7e) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 2,494 | [GLB](https://polyfork.dev/cdn/pora-reed-float-ed9d7e.glb) · [module](https://polyfork.dev/cdn/pora-reed-float-ed9d7e.mjs) |
 | [Premiere Searchlight Trailer](https://polyfork.dev/asset/premiere-searchlight-trailer-87f9f6) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,630 | [GLB](https://polyfork.dev/cdn/premiere-searchlight-trailer-87f9f6.glb) · [module](https://polyfork.dev/cdn/premiere-searchlight-trailer-87f9f6.mjs) |
