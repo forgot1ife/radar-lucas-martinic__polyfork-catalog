@@ -1,11 +1,16 @@
 # Props
 
-2,558 free low-poly models. [All types](../README.md#browse-by-type)
+2,565 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Palo Encebado](https://polyfork.dev/asset/palo-encebado-5b651c) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 714 | [GLB](https://polyfork.dev/cdn/palo-encebado-5b651c.glb) · [module](https://polyfork.dev/cdn/palo-encebado-5b651c.mjs) |
+| [Pan de Muerto Plate](https://polyfork.dev/asset/pan-de-muerto-plate-324b99) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 696 | [GLB](https://polyfork.dev/cdn/pan-de-muerto-plate-324b99.glb) · [module](https://polyfork.dev/cdn/pan-de-muerto-plate-324b99.mjs) |
+| [Pandero](https://polyfork.dev/asset/pandero-19beae) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 622 | [GLB](https://polyfork.dev/cdn/pandero-19beae.glb) · [module](https://polyfork.dev/cdn/pandero-19beae.mjs) |
+| [Panteón Cypress](https://polyfork.dev/asset/pante-n-cypress-a667ad) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 749 | [GLB](https://polyfork.dev/cdn/pante-n-cypress-a667ad.glb) · [module](https://polyfork.dev/cdn/pante-n-cypress-a667ad.mjs) |
+| [Panteón Stair](https://polyfork.dev/asset/pante-n-stair-935b52) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 620 | [GLB](https://polyfork.dev/cdn/pante-n-stair-935b52.glb) · [module](https://polyfork.dev/cdn/pante-n-stair-935b52.mjs) |
 | [Papel Picado String](https://polyfork.dev/asset/papel-picado-string-9420a5) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 572 | [GLB](https://polyfork.dev/cdn/papel-picado-string-9420a5.glb) · [module](https://polyfork.dev/cdn/papel-picado-string-9420a5.mjs) |
 | [Paper Bag Luminaria](https://polyfork.dev/asset/paper-bag-luminaria-0e8a1a) | [Halloween Night](../kits/halloween-night-46ade4.md) | 406 | [GLB](https://polyfork.dev/cdn/paper-bag-luminaria-0e8a1a.glb) · [module](https://polyfork.dev/cdn/paper-bag-luminaria-0e8a1a.mjs) |
 | [Paper Bat String](https://polyfork.dev/asset/paper-bat-string-57fe8e) | [Halloween Night](../kits/halloween-night-46ade4.md) | 724 | [GLB](https://polyfork.dev/cdn/paper-bat-string-57fe8e.glb) · [module](https://polyfork.dev/cdn/paper-bat-string-57fe8e.mjs) |
@@ -235,6 +240,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Red Post Box](https://polyfork.dev/asset/red-post-box-f12045) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 562 | [GLB](https://polyfork.dev/cdn/red-post-box-f12045.glb) · [module](https://polyfork.dev/cdn/red-post-box-f12045.mjs) |
 | [Red Scoria Rock](https://polyfork.dev/asset/red-scoria-rock-35bb9c) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 688 | [GLB](https://polyfork.dev/cdn/red-scoria-rock-35bb9c.glb) · [module](https://polyfork.dev/cdn/red-scoria-rock-35bb9c.mjs) |
 | [Reed Bed](https://polyfork.dev/asset/reed-bed-bbbefb) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 708 | [GLB](https://polyfork.dev/cdn/reed-bed-bbbefb.glb) · [module](https://polyfork.dev/cdn/reed-bed-bbbefb.mjs) |
+| [Reed Clump](https://polyfork.dev/asset/reed-clump-08dea9) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 907 | [GLB](https://polyfork.dev/cdn/reed-clump-08dea9.glb) · [module](https://polyfork.dev/cdn/reed-clump-08dea9.mjs) |
 | [Reed Fire Torch](https://polyfork.dev/asset/reed-fire-torch-f7453e) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 844 | [GLB](https://polyfork.dev/cdn/reed-fire-torch-f7453e.glb) · [module](https://polyfork.dev/cdn/reed-fire-torch-f7453e.mjs) |
 | [Reef Controller Unit](https://polyfork.dev/asset/reef-controller-unit-b98ce9) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 576 | [GLB](https://polyfork.dev/cdn/reef-controller-unit-b98ce9.glb) · [module](https://polyfork.dev/cdn/reef-controller-unit-b98ce9.mjs) |
 | [Reef Rock Pavement Tile](https://polyfork.dev/asset/reef-rock-pavement-tile-879f47) | [Coral Reef](../kits/coral-reef-a7128a.md) | 520 | [GLB](https://polyfork.dev/cdn/reef-rock-pavement-tile-879f47.glb) · [module](https://polyfork.dev/cdn/reef-rock-pavement-tile-879f47.mjs) |
@@ -500,10 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Skull and Bone Scatter](https://polyfork.dev/asset/skull-and-bone-scatter-3dea4c) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 1,782 | [GLB](https://polyfork.dev/cdn/skull-and-bone-scatter-3dea4c.glb) · [module](https://polyfork.dev/cdn/skull-and-bone-scatter-3dea4c.mjs) |
 | [Slab Path Stone](https://polyfork.dev/asset/slab-path-stone-e526f7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 76 | [GLB](https://polyfork.dev/cdn/slab-path-stone-e526f7.glb) · [module](https://polyfork.dev/cdn/slab-path-stone-e526f7.mjs) |
 | [Slalom Gate](https://polyfork.dev/asset/slalom-gate-7f4875) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 616 | [GLB](https://polyfork.dev/cdn/slalom-gate-7f4875.glb) · [module](https://polyfork.dev/cdn/slalom-gate-7f4875.mjs) |
-| [Slate Flake Path Stone](https://polyfork.dev/asset/slate-flake-path-stone-514513) | [Insect World kit](../kits/insect-world-e44b9f.md) | 108 | [GLB](https://polyfork.dev/cdn/slate-flake-path-stone-514513.glb) · [module](https://polyfork.dev/cdn/slate-flake-path-stone-514513.mjs) |
-| [Slatted Park Bench](https://polyfork.dev/asset/slatted-park-bench-24b90b) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 672 | [GLB](https://polyfork.dev/cdn/slatted-park-bench-24b90b.glb) · [module](https://polyfork.dev/cdn/slatted-park-bench-24b90b.mjs) |
-| [Sleeper Stack](https://polyfork.dev/asset/sleeper-stack-67628e) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 760 | [GLB](https://polyfork.dev/cdn/sleeper-stack-67628e.glb) · [module](https://polyfork.dev/cdn/sleeper-stack-67628e.mjs) |
-| [Sleeping Bag](https://polyfork.dev/asset/sleeping-bag-730d7d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 796 | [GLB](https://polyfork.dev/cdn/sleeping-bag-730d7d.glb) · [module](https://polyfork.dev/cdn/sleeping-bag-730d7d.mjs) |
-| [Slider](https://polyfork.dev/asset/slider-19587c) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 814 | [GLB](https://polyfork.dev/cdn/slider-19587c.glb) · [module](https://polyfork.dev/cdn/slider-19587c.mjs) |
-| [Slim LED Light Bar](https://polyfork.dev/asset/slim-led-light-bar-a6bb6f) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 444 | [GLB](https://polyfork.dev/cdn/slim-led-light-bar-a6bb6f.glb) · [module](https://polyfork.dev/cdn/slim-led-light-bar-a6bb6f.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md)

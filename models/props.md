@@ -1,6 +1,6 @@
 # Props
 
-2,558 free low-poly models. [All types](../README.md#browse-by-type)
+2,565 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
@@ -56,6 +56,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Anchor](https://polyfork.dev/asset/anchor-789816) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 766 | [GLB](https://polyfork.dev/cdn/anchor-789816.glb) · [module](https://polyfork.dev/cdn/anchor-789816.mjs) |
 | [Anchor Chain Run](https://polyfork.dev/asset/anchor-chain-run-d58343) | [Coral Reef](../kits/coral-reef-a7128a.md) | 740 | [GLB](https://polyfork.dev/cdn/anchor-chain-run-d58343.glb) · [module](https://polyfork.dev/cdn/anchor-chain-run-d58343.mjs) |
 | [Ancient Dragon Skull](https://polyfork.dev/asset/ancient-dragon-skull-7be378) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 1,366 | [GLB](https://polyfork.dev/cdn/ancient-dragon-skull-7be378.glb) · [module](https://polyfork.dev/cdn/ancient-dragon-skull-7be378.mjs) |
+| [Ancient Round Altar](https://polyfork.dev/asset/ancient-round-altar-580847) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 996 | [GLB](https://polyfork.dev/cdn/ancient-round-altar-580847.glb) · [module](https://polyfork.dev/cdn/ancient-round-altar-580847.mjs) |
 | [Andon Floor Lantern](https://polyfork.dev/asset/andon-floor-lantern-b1b7ea) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 404 | [GLB](https://polyfork.dev/cdn/andon-floor-lantern-b1b7ea.glb) · [module](https://polyfork.dev/cdn/andon-floor-lantern-b1b7ea.mjs) |
 | [Ant Pupa Cocoon](https://polyfork.dev/asset/ant-pupa-cocoon-3e6ebd) | [Insect World kit](../kits/insect-world-e44b9f.md) | 560 | [GLB](https://polyfork.dev/cdn/ant-pupa-cocoon-3e6ebd.glb) · [module](https://polyfork.dev/cdn/ant-pupa-cocoon-3e6ebd.mjs) |
 | [Antenna Mast](https://polyfork.dev/asset/antenna-mast-0954b0) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 652 | [GLB](https://polyfork.dev/cdn/antenna-mast-0954b0.glb) · [module](https://polyfork.dev/cdn/antenna-mast-0954b0.mjs) |
@@ -323,6 +324,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Cannonball](https://polyfork.dev/asset/cannonball-f87cdc) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 338 | [GLB](https://polyfork.dev/cdn/cannonball-f87cdc.glb) · [module](https://polyfork.dev/cdn/cannonball-f87cdc.mjs) |
 | [Canoe Rack](https://polyfork.dev/asset/canoe-rack-c8126e) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 856 | [GLB](https://polyfork.dev/cdn/canoe-rack-c8126e.glb) · [module](https://polyfork.dev/cdn/canoe-rack-c8126e.mjs) |
 | [Canopic Chest](https://polyfork.dev/asset/canopic-chest-f2b3fb) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,000 | [GLB](https://polyfork.dev/cdn/canopic-chest-f2b3fb.glb) · [module](https://polyfork.dev/cdn/canopic-chest-f2b3fb.mjs) |
+| [Canopic Jars](https://polyfork.dev/asset/canopic-jars-fed990) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 965 | [GLB](https://polyfork.dev/cdn/canopic-jars-fed990.glb) · [module](https://polyfork.dev/cdn/canopic-jars-fed990.mjs) |
 | [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 708 | [GLB](https://polyfork.dev/cdn/cantilever-rack-7923a7.glb) · [module](https://polyfork.dev/cdn/cantilever-rack-7923a7.mjs) |
 | [Cantina Table](https://polyfork.dev/asset/cantina-table-ef03e3) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 587 | [GLB](https://polyfork.dev/cdn/cantina-table-ef03e3.glb) · [module](https://polyfork.dev/cdn/cantina-table-ef03e3.mjs) |
 | [Canvas Ridge Tent](https://polyfork.dev/asset/canvas-ridge-tent-f0df0d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 724 | [GLB](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.glb) · [module](https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.mjs) |
@@ -504,6 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Concert Pedal Harp](https://polyfork.dev/asset/concert-pedal-harp-eb1a21) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 844 | [GLB](https://polyfork.dev/cdn/concert-pedal-harp-eb1a21.glb) · [module](https://polyfork.dev/cdn/concert-pedal-harp-eb1a21.mjs) |
 | [Concert Seat Row](https://polyfork.dev/asset/concert-seat-row-b11dd8) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 806 | [GLB](https://polyfork.dev/cdn/concert-seat-row-b11dd8.glb) · [module](https://polyfork.dev/cdn/concert-seat-row-b11dd8.mjs) |
 | [Concert Tambourine](https://polyfork.dev/asset/concert-tambourine-492931) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 898 | [GLB](https://polyfork.dev/cdn/concert-tambourine-492931.glb) · [module](https://polyfork.dev/cdn/concert-tambourine-492931.mjs) |
-| [Concourse Paving Tile](https://polyfork.dev/asset/concourse-paving-tile-93ce9c) | [Stadium](../kits/stadium-5db167.md) | 482 | [GLB](https://polyfork.dev/cdn/concourse-paving-tile-93ce9c.glb) · [module](https://polyfork.dev/cdn/concourse-paving-tile-93ce9c.mjs) |
-| [Concrete Block Wall](https://polyfork.dev/asset/concrete-block-wall-02c715) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 600 | [GLB](https://polyfork.dev/cdn/concrete-block-wall-02c715.glb) · [module](https://polyfork.dev/cdn/concrete-block-wall-02c715.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)

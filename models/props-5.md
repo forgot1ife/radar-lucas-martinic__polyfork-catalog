@@ -1,11 +1,17 @@
 # Props
 
-2,558 free low-poly models. [All types](../README.md#browse-by-type)
+2,565 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Slate Flake Path Stone](https://polyfork.dev/asset/slate-flake-path-stone-514513) | [Insect World kit](../kits/insect-world-e44b9f.md) | 108 | [GLB](https://polyfork.dev/cdn/slate-flake-path-stone-514513.glb) · [module](https://polyfork.dev/cdn/slate-flake-path-stone-514513.mjs) |
+| [Slatted Park Bench](https://polyfork.dev/asset/slatted-park-bench-24b90b) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 672 | [GLB](https://polyfork.dev/cdn/slatted-park-bench-24b90b.glb) · [module](https://polyfork.dev/cdn/slatted-park-bench-24b90b.mjs) |
+| [Sleeper Stack](https://polyfork.dev/asset/sleeper-stack-67628e) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 760 | [GLB](https://polyfork.dev/cdn/sleeper-stack-67628e.glb) · [module](https://polyfork.dev/cdn/sleeper-stack-67628e.mjs) |
+| [Sleeping Bag](https://polyfork.dev/asset/sleeping-bag-730d7d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 796 | [GLB](https://polyfork.dev/cdn/sleeping-bag-730d7d.glb) · [module](https://polyfork.dev/cdn/sleeping-bag-730d7d.mjs) |
+| [Slider](https://polyfork.dev/asset/slider-19587c) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 814 | [GLB](https://polyfork.dev/cdn/slider-19587c.glb) · [module](https://polyfork.dev/cdn/slider-19587c.mjs) |
+| [Slim LED Light Bar](https://polyfork.dev/asset/slim-led-light-bar-a6bb6f) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 444 | [GLB](https://polyfork.dev/cdn/slim-led-light-bar-a6bb6f.glb) · [module](https://polyfork.dev/cdn/slim-led-light-bar-a6bb6f.mjs) |
 | [Slime Trail Decal](https://polyfork.dev/asset/slime-trail-decal-fa8b01) | [Insect World kit](../kits/insect-world-e44b9f.md) | 212 | [GLB](https://polyfork.dev/cdn/slime-trail-decal-fa8b01.glb) · [module](https://polyfork.dev/cdn/slime-trail-decal-fa8b01.mjs) |
 | [Sling](https://polyfork.dev/asset/sling-e5b9b7) |  | 790 | [GLB](https://polyfork.dev/cdn/sling-e5b9b7.glb) · [module](https://polyfork.dev/cdn/sling-e5b9b7.mjs) |
 | [Slot Machine Stool](https://polyfork.dev/asset/slot-machine-stool-c8af24) | [Hotel Casino kit](../kits/casino-3dd029.md) | 864 | [GLB](https://polyfork.dev/cdn/slot-machine-stool-c8af24.glb) · [module](https://polyfork.dev/cdn/slot-machine-stool-c8af24.mjs) |
@@ -344,6 +350,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Triangle](https://polyfork.dev/asset/triangle-58e13c) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 440 | [GLB](https://polyfork.dev/cdn/triangle-58e13c.glb) · [module](https://polyfork.dev/cdn/triangle-58e13c.mjs) |
 | [Triangular Prism](https://polyfork.dev/asset/triangular-prism-400746) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 86 | [GLB](https://polyfork.dev/cdn/triangular-prism-400746.glb) · [module](https://polyfork.dev/cdn/triangular-prism-400746.mjs) |
 | [Trimmed Foundation Shrub](https://polyfork.dev/asset/trimmed-foundation-shrub-616ce0) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 518 | [GLB](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.glb) · [module](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.mjs) |
+| [Triple Feeding Trough](https://polyfork.dev/asset/triple-feeding-trough-17d037) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 832 | [GLB](https://polyfork.dev/cdn/triple-feeding-trough-17d037.glb) · [module](https://polyfork.dev/cdn/triple-feeding-trough-17d037.mjs) |
 | [Tripod Machine Gun](https://polyfork.dev/asset/tripod-machine-gun-80f906) |  | 558 | [GLB](https://polyfork.dev/cdn/tripod-machine-gun-80f906.glb) · [module](https://polyfork.dev/cdn/tripod-machine-gun-80f906.mjs) |
 | [Trombone](https://polyfork.dev/asset/trombone-f9069e) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 772 | [GLB](https://polyfork.dev/cdn/trombone-f9069e.glb) · [module](https://polyfork.dev/cdn/trombone-f9069e.mjs) |
 | [Trompo](https://polyfork.dev/asset/trompo-80e3a5) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 680 | [GLB](https://polyfork.dev/cdn/trompo-80e3a5.glb) · [module](https://polyfork.dev/cdn/trompo-80e3a5.mjs) |
@@ -499,11 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [White Sand Bed Insert](https://polyfork.dev/asset/white-sand-bed-insert-ab9277) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 478 | [GLB](https://polyfork.dev/cdn/white-sand-bed-insert-ab9277.glb) · [module](https://polyfork.dev/cdn/white-sand-bed-insert-ab9277.mjs) |
 | [Whiteboard](https://polyfork.dev/asset/whiteboard-ea98f7) | [Office](../kits/office-794453.md) | 512 | [GLB](https://polyfork.dev/cdn/whiteboard-ea98f7.glb) · [module](https://polyfork.dev/cdn/whiteboard-ea98f7.mjs) |
 | [Wildflower](https://polyfork.dev/asset/wildflower-68d3a1) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 405 | [GLB](https://polyfork.dev/cdn/wildflower-68d3a1.glb) · [module](https://polyfork.dev/cdn/wildflower-68d3a1.mjs) |
-| [Wildflower plant](https://polyfork.dev/asset/wildflower-plant-cf4279) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 516 | [GLB](https://polyfork.dev/cdn/wildflower-plant-cf4279.glb) · [module](https://polyfork.dev/cdn/wildflower-plant-cf4279.mjs) |
-| [Williamsonia](https://polyfork.dev/asset/williamsonia-7b0a4f) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 908 | [GLB](https://polyfork.dev/cdn/williamsonia-7b0a4f.glb) · [module](https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs) |
-| [Williamsoniella Flowering Shrub](https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 831 | [GLB](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.glb) · [module](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.mjs) |
-| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
-| [Windblown Larch](https://polyfork.dev/asset/windblown-larch-abb99c) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 874 | [GLB](https://polyfork.dev/cdn/windblown-larch-abb99c.glb) · [module](https://polyfork.dev/cdn/windblown-larch-abb99c.mjs) |
-| [Windlass Well](https://polyfork.dev/asset/windlass-well-ebc2fb) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 914 | [GLB](https://polyfork.dev/cdn/windlass-well-ebc2fb.glb) · [module](https://polyfork.dev/cdn/windlass-well-ebc2fb.mjs) |
-| [Windmill Pump](https://polyfork.dev/asset/windmill-pump-2993a4) | [Frontier Town](../kits/frontier-town-a0085b.md) | 710 | [GLB](https://polyfork.dev/cdn/windmill-pump-2993a4.glb) · [module](https://polyfork.dev/cdn/windmill-pump-2993a4.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)

@@ -1,11 +1,15 @@
 # Props
 
-2,558 free low-poly models. [All types](../README.md#browse-by-type)
+2,565 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Hanging Shop Sign](https://polyfork.dev/asset/hanging-shop-sign-18d2b0) | [Frontier Town](../kits/frontier-town-a0085b.md) | 590 | [GLB](https://polyfork.dev/cdn/hanging-shop-sign-18d2b0.glb) · [module](https://polyfork.dev/cdn/hanging-shop-sign-18d2b0.mjs) |
+| [Hanging Signboard](https://polyfork.dev/asset/hanging-signboard-c10e01) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 412 | [GLB](https://polyfork.dev/cdn/hanging-signboard-c10e01.glb) · [module](https://polyfork.dev/cdn/hanging-signboard-c10e01.mjs) |
+| [Hanging Vine Run](https://polyfork.dev/asset/hanging-vine-run-4184f3) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 704 | [GLB](https://polyfork.dev/cdn/hanging-vine-run-4184f3.glb) · [module](https://polyfork.dev/cdn/hanging-vine-run-4184f3.mjs) |
+| [Harbour Lamp Post](https://polyfork.dev/asset/harbour-lamp-post-3d8032) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 754 | [GLB](https://polyfork.dev/cdn/harbour-lamp-post-3d8032.glb) · [module](https://polyfork.dev/cdn/harbour-lamp-post-3d8032.mjs) |
 | [Harpsichord](https://polyfork.dev/asset/harpsichord-ac1869) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,644 | [GLB](https://polyfork.dev/cdn/harpsichord-ac1869.glb) · [module](https://polyfork.dev/cdn/harpsichord-ac1869.mjs) |
 | [Harvestable Flint Seam](https://polyfork.dev/asset/harvestable-flint-seam-a43ff4) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 740 | [GLB](https://polyfork.dev/cdn/harvestable-flint-seam-a43ff4.glb) · [module](https://polyfork.dev/cdn/harvestable-flint-seam-a43ff4.mjs) |
 | [Hasa Rice Drying Rack](https://polyfork.dev/asset/hasa-rice-drying-rack-d545bc) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 668 | [GLB](https://polyfork.dev/cdn/hasa-rice-drying-rack-d545bc.glb) · [module](https://polyfork.dev/cdn/hasa-rice-drying-rack-d545bc.mjs) |
@@ -494,6 +498,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Painted Taverna Chair](https://polyfork.dev/asset/painted-taverna-chair-f4e97e) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 788 | [GLB](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.glb) · [module](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.mjs) |
 | [Painted Wall Ad](https://polyfork.dev/asset/painted-wall-ad-d8f971) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 1,370 | [GLB](https://polyfork.dev/cdn/painted-wall-ad-d8f971.glb) · [module](https://polyfork.dev/cdn/painted-wall-ad-d8f971.mjs) |
 | [Pair of Ice Skates](https://polyfork.dev/asset/pair-of-ice-skates-963142) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 704 | [GLB](https://polyfork.dev/cdn/pair-of-ice-skates-963142.glb) · [module](https://polyfork.dev/cdn/pair-of-ice-skates-963142.mjs) |
+| [Paired-Wing Sculpture](https://polyfork.dev/asset/paired-wing-sculpture-a95714) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 854 | [GLB](https://polyfork.dev/cdn/paired-wing-sculpture-a95714.glb) · [module](https://polyfork.dev/cdn/paired-wing-sculpture-a95714.mjs) |
 | [Paladin Miniature](https://polyfork.dev/asset/paladin-miniature-d8fe17) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 951 | [GLB](https://polyfork.dev/cdn/paladin-miniature-d8fe17.glb) · [module](https://polyfork.dev/cdn/paladin-miniature-d8fe17.mjs) |
 | [Palisade Fence Section](https://polyfork.dev/asset/palisade-fence-section-471b1b) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 464 | [GLB](https://polyfork.dev/cdn/palisade-fence-section-471b1b.glb) · [module](https://polyfork.dev/cdn/palisade-fence-section-471b1b.mjs) |
 | [Pallet Floor Scale](https://polyfork.dev/asset/pallet-floor-scale-2bdf24) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 766 | [GLB](https://polyfork.dev/cdn/pallet-floor-scale-2bdf24.glb) · [module](https://polyfork.dev/cdn/pallet-floor-scale-2bdf24.mjs) |
@@ -501,9 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Pallet Stretch Wrapper](https://polyfork.dev/asset/pallet-stretch-wrapper-8723a6) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 844 | [GLB](https://polyfork.dev/cdn/pallet-stretch-wrapper-8723a6.glb) · [module](https://polyfork.dev/cdn/pallet-stretch-wrapper-8723a6.mjs) |
 | [Palm Sapling](https://polyfork.dev/asset/palm-sapling-ef7ae4) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 599 | [GLB](https://polyfork.dev/cdn/palm-sapling-ef7ae4.glb) · [module](https://polyfork.dev/cdn/palm-sapling-ef7ae4.mjs) |
 | [Palm Tree](https://polyfork.dev/asset/palm-tree-a307da) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 645 | [GLB](https://polyfork.dev/cdn/palm-tree-a307da.glb) · [module](https://polyfork.dev/cdn/palm-tree-a307da.mjs) |
-| [Palo Encebado](https://polyfork.dev/asset/palo-encebado-5b651c) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 714 | [GLB](https://polyfork.dev/cdn/palo-encebado-5b651c.glb) · [module](https://polyfork.dev/cdn/palo-encebado-5b651c.mjs) |
-| [Pan de Muerto Plate](https://polyfork.dev/asset/pan-de-muerto-plate-324b99) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 696 | [GLB](https://polyfork.dev/cdn/pan-de-muerto-plate-324b99.glb) · [module](https://polyfork.dev/cdn/pan-de-muerto-plate-324b99.mjs) |
-| [Pandero](https://polyfork.dev/asset/pandero-19beae) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 622 | [GLB](https://polyfork.dev/cdn/pandero-19beae.glb) · [module](https://polyfork.dev/cdn/pandero-19beae.mjs) |
-| [Panteón Cypress](https://polyfork.dev/asset/pante-n-cypress-a667ad) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 749 | [GLB](https://polyfork.dev/cdn/pante-n-cypress-a667ad.glb) · [module](https://polyfork.dev/cdn/pante-n-cypress-a667ad.mjs) |
-| [Panteón Stair](https://polyfork.dev/asset/pante-n-stair-935b52) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 620 | [GLB](https://polyfork.dev/cdn/pante-n-stair-935b52.glb) · [module](https://polyfork.dev/cdn/pante-n-stair-935b52.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)

@@ -1,11 +1,18 @@
 # Props
 
-2,558 free low-poly models. [All types](../README.md#browse-by-type)
+2,565 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Wildflower plant](https://polyfork.dev/asset/wildflower-plant-cf4279) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 516 | [GLB](https://polyfork.dev/cdn/wildflower-plant-cf4279.glb) · [module](https://polyfork.dev/cdn/wildflower-plant-cf4279.mjs) |
+| [Williamsonia](https://polyfork.dev/asset/williamsonia-7b0a4f) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 908 | [GLB](https://polyfork.dev/cdn/williamsonia-7b0a4f.glb) · [module](https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs) |
+| [Williamsoniella Flowering Shrub](https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 831 | [GLB](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.glb) · [module](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.mjs) |
+| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
+| [Windblown Larch](https://polyfork.dev/asset/windblown-larch-abb99c) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 874 | [GLB](https://polyfork.dev/cdn/windblown-larch-abb99c.glb) · [module](https://polyfork.dev/cdn/windblown-larch-abb99c.mjs) |
+| [Windlass Well](https://polyfork.dev/asset/windlass-well-ebc2fb) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 914 | [GLB](https://polyfork.dev/cdn/windlass-well-ebc2fb.glb) · [module](https://polyfork.dev/cdn/windlass-well-ebc2fb.mjs) |
+| [Windmill Pump](https://polyfork.dev/asset/windmill-pump-2993a4) | [Frontier Town](../kits/frontier-town-a0085b.md) | 710 | [GLB](https://polyfork.dev/cdn/windmill-pump-2993a4.glb) · [module](https://polyfork.dev/cdn/windmill-pump-2993a4.mjs) |
 | [Window Candle](https://polyfork.dev/asset/window-candle-0215a6) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 591 | [GLB](https://polyfork.dev/cdn/window-candle-0215a6.glb) · [module](https://polyfork.dev/cdn/window-candle-0215a6.mjs) |
 | [Window Grab Bar](https://polyfork.dev/asset/window-grab-bar-3072a7) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 820 | [GLB](https://polyfork.dev/cdn/window-grab-bar-3072a7.glb) · [module](https://polyfork.dev/cdn/window-grab-bar-3072a7.mjs) |
 | [Window Panel](https://polyfork.dev/asset/window-panel-37ba8e) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 500 | [GLB](https://polyfork.dev/cdn/window-panel-37ba8e.glb) · [module](https://polyfork.dev/cdn/window-panel-37ba8e.mjs) |
