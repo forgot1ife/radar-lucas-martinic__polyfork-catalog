@@ -1,6 +1,6 @@
 # Vehicles
 
-276 free low-poly models. [All types](../README.md#browse-by-type)
+278 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -118,6 +118,7 @@
 | [Gunship](https://polyfork.dev/asset/gunship-d2c5a9) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 3,638 | [GLB](https://polyfork.dev/cdn/gunship-d2c5a9.glb) · [module](https://polyfork.dev/cdn/gunship-d2c5a9.mjs) |
 | [Handcar](https://polyfork.dev/asset/handcar-3e4083) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,310 | [GLB](https://polyfork.dev/cdn/handcar-3e4083.glb) · [module](https://polyfork.dev/cdn/handcar-3e4083.mjs) |
 | [Hanga Roa Fishing Boat](https://polyfork.dev/asset/hanga-roa-fishing-boat-f09534) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 2,130 | [GLB](https://polyfork.dev/cdn/hanga-roa-fishing-boat-f09534.glb) · [module](https://polyfork.dev/cdn/hanga-roa-fishing-boat-f09534.mjs) |
+| [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 5,068 | [GLB](https://polyfork.dev/cdn/harbour-tug-f3931d.glb) · [module](https://polyfork.dev/cdn/harbour-tug-f3931d.mjs) |
 | [Hatchback-80s](https://polyfork.dev/asset/hatchback-80s-e95554) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 3,633 | [GLB](https://polyfork.dev/cdn/hatchback-80s-e95554.glb) · [module](https://polyfork.dev/cdn/hatchback-80s-e95554.mjs) |
 | [Hauler Cargo Trailer](https://polyfork.dev/asset/hauler-cargo-trailer-3a0262) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 1,382 | [GLB](https://polyfork.dev/cdn/hauler-cargo-trailer-3a0262.glb) · [module](https://polyfork.dev/cdn/hauler-cargo-trailer-3a0262.mjs) |
 | [Hayride Wagon](https://polyfork.dev/asset/hayride-wagon-1641de) | [Halloween Night](../kits/halloween-night-46ade4.md) | 2,628 | [GLB](https://polyfork.dev/cdn/hayride-wagon-1641de.glb) · [module](https://polyfork.dev/cdn/hayride-wagon-1641de.mjs) |
@@ -277,6 +278,7 @@
 | [Wooden Hand Cart](https://polyfork.dev/asset/wooden-hand-cart-3ae5b5) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 1,416 | [GLB](https://polyfork.dev/cdn/wooden-hand-cart-3ae5b5.glb) · [module](https://polyfork.dev/cdn/wooden-hand-cart-3ae5b5.mjs) |
 | [Wooden Rowboat](https://polyfork.dev/asset/wooden-rowboat-916981) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 1,262 | [GLB](https://polyfork.dev/cdn/wooden-rowboat-916981.glb) · [module](https://polyfork.dev/cdn/wooden-rowboat-916981.mjs) |
 | [Wooden Runner Sled](https://polyfork.dev/asset/wooden-runner-sled-30bcc1) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 2,067 | [GLB](https://polyfork.dev/cdn/wooden-runner-sled-30bcc1.glb) · [module](https://polyfork.dev/cdn/wooden-runner-sled-30bcc1.mjs) |
+| [Yakatabune Pleasure Boat](https://polyfork.dev/asset/yakatabune-pleasure-boat-b8e207) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 4,448 | [GLB](https://polyfork.dev/cdn/yakatabune-pleasure-boat-b8e207.glb) · [module](https://polyfork.dev/cdn/yakatabune-pleasure-boat-b8e207.mjs) |
 | [Yard Terminal Tractor](https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 2,873 | [GLB](https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.glb) · [module](https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.mjs) |
 | [Yellow Cab](https://polyfork.dev/asset/yellow-cab-8df4a0) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 1,926 | [GLB](https://polyfork.dev/cdn/yellow-cab-8df4a0.glb) · [module](https://polyfork.dev/cdn/yellow-cab-8df4a0.mjs) |
 | [Yellow School Bus](https://polyfork.dev/asset/yellow-school-bus-0fd3b6) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 2,857 | [GLB](https://polyfork.dev/cdn/yellow-school-bus-0fd3b6.glb) · [module](https://polyfork.dev/cdn/yellow-school-bus-0fd3b6.mjs) |
