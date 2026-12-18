@@ -1,11 +1,14 @@
 # Props
 
-2,578 free low-poly models. [All types](../README.md#browse-by-type)
+2,585 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Concert Hall Floor Tile](https://polyfork.dev/asset/concert-hall-floor-tile-c35ae9) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 452 | [GLB](https://polyfork.dev/cdn/concert-hall-floor-tile-c35ae9.glb) · [module](https://polyfork.dev/cdn/concert-hall-floor-tile-c35ae9.mjs) |
+| [Concert Pedal Harp](https://polyfork.dev/asset/concert-pedal-harp-eb1a21) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 844 | [GLB](https://polyfork.dev/cdn/concert-pedal-harp-eb1a21.glb) · [module](https://polyfork.dev/cdn/concert-pedal-harp-eb1a21.mjs) |
+| [Concert Seat Row](https://polyfork.dev/asset/concert-seat-row-b11dd8) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 806 | [GLB](https://polyfork.dev/cdn/concert-seat-row-b11dd8.glb) · [module](https://polyfork.dev/cdn/concert-seat-row-b11dd8.mjs) |
 | [Concert Tambourine](https://polyfork.dev/asset/concert-tambourine-492931) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 898 | [GLB](https://polyfork.dev/cdn/concert-tambourine-492931.glb) · [module](https://polyfork.dev/cdn/concert-tambourine-492931.mjs) |
 | [Concourse Paving Tile](https://polyfork.dev/asset/concourse-paving-tile-93ce9c) | [Stadium](../kits/stadium-5db167.md) | 482 | [GLB](https://polyfork.dev/cdn/concourse-paving-tile-93ce9c.glb) · [module](https://polyfork.dev/cdn/concourse-paving-tile-93ce9c.mjs) |
 | [Concrete Block Wall](https://polyfork.dev/asset/concrete-block-wall-02c715) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 600 | [GLB](https://polyfork.dev/cdn/concrete-block-wall-02c715.glb) · [module](https://polyfork.dev/cdn/concrete-block-wall-02c715.mjs) |
@@ -136,6 +139,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Deep Powder Tile](https://polyfork.dev/asset/deep-powder-tile-1fcec9) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 438 | [GLB](https://polyfork.dev/cdn/deep-powder-tile-1fcec9.glb) · [module](https://polyfork.dev/cdn/deep-powder-tile-1fcec9.mjs) |
 | [Defense Turret](https://polyfork.dev/asset/defense-turret-12ba8d) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 636 | [GLB](https://polyfork.dev/cdn/defense-turret-12ba8d.glb) · [module](https://polyfork.dev/cdn/defense-turret-12ba8d.mjs) |
 | [Delivery Hand Cart](https://polyfork.dev/asset/delivery-hand-cart-4eae15) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 740 | [GLB](https://polyfork.dev/cdn/delivery-hand-cart-4eae15.glb) · [module](https://polyfork.dev/cdn/delivery-hand-cart-4eae15.mjs) |
+| [Delivery Tricycle](https://polyfork.dev/asset/delivery-tricycle-843727) |  | 1,194 | [GLB](https://polyfork.dev/cdn/delivery-tricycle-843727.glb) · [module](https://polyfork.dev/cdn/delivery-tricycle-843727.mjs) |
 | [Departures Board](https://polyfork.dev/asset/departures-board-7b85c8) | [Airport](../kits/airport-43b137.md) | 994 | [GLB](https://polyfork.dev/cdn/departures-board-7b85c8.glb) · [module](https://polyfork.dev/cdn/departures-board-7b85c8.mjs) |
 | [Deployable Turret](https://polyfork.dev/asset/deployable-turret-5b8110) |  | 836 | [GLB](https://polyfork.dev/cdn/deployable-turret-5b8110.glb) · [module](https://polyfork.dev/cdn/deployable-turret-5b8110.mjs) |
 | [Depot Fuel Tank](https://polyfork.dev/asset/depot-fuel-tank-55a00e) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 835 | [GLB](https://polyfork.dev/cdn/depot-fuel-tank-55a00e.glb) · [module](https://polyfork.dev/cdn/depot-fuel-tank-55a00e.mjs) |
@@ -502,8 +506,4 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Hand Cursor](https://polyfork.dev/asset/hand-cursor-62192f) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 980 | [GLB](https://polyfork.dev/cdn/hand-cursor-62192f.glb) · [module](https://polyfork.dev/cdn/hand-cursor-62192f.mjs) |
 | [Hand Sanitiser Dispenser](https://polyfork.dev/asset/hand-sanitiser-dispenser-a48460) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 446 | [GLB](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.glb) · [module](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.mjs) |
 | [Hand Stretch Film Roll](https://polyfork.dev/asset/hand-stretch-film-roll-0e602d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 792 | [GLB](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.glb) · [module](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.mjs) |
-| [Hand Water Pump](https://polyfork.dev/asset/hand-water-pump-448037) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 626 | [GLB](https://polyfork.dev/cdn/hand-water-pump-448037.glb) · [module](https://polyfork.dev/cdn/hand-water-pump-448037.mjs) |
-| [Hand-Painted Arrow Sign](https://polyfork.dev/asset/hand-painted-arrow-sign-883df2) | [Halloween Night](../kits/halloween-night-46ade4.md) | 450 | [GLB](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.glb) · [module](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.mjs) |
-| [Handheld Barcode Scanner](https://polyfork.dev/asset/handheld-barcode-scanner-495f95) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 780 | [GLB](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.glb) · [module](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.mjs) |
-| [Hanging Aisle Sign](https://polyfork.dev/asset/hanging-aisle-sign-0b372d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 762 | [GLB](https://polyfork.dev/cdn/hanging-aisle-sign-0b372d.glb) · [module](https://polyfork.dev/cdn/hanging-aisle-sign-0b372d.mjs) |
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)

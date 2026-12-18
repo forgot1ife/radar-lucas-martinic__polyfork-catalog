@@ -1,11 +1,18 @@
 # Props
 
-2,578 free low-poly models. [All types](../README.md#browse-by-type)
+2,585 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Western Dirt Street Tile](https://polyfork.dev/asset/western-dirt-street-tile-08aef5) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 522 | [GLB](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.glb) · [module](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.mjs) |
+| [Wet Floor Sign](https://polyfork.dev/asset/wet-floor-sign-d39967) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 504 | [GLB](https://polyfork.dev/cdn/wet-floor-sign-d39967.glb) · [module](https://polyfork.dev/cdn/wet-floor-sign-d39967.mjs) |
+| [Wet Packed Sand Tile](https://polyfork.dev/asset/wet-packed-sand-tile-913ddb) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 727 | [GLB](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.glb) · [module](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.mjs) |
+| [Wet-Erase Marker](https://polyfork.dev/asset/wet-erase-marker-779cfc) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/wet-erase-marker-779cfc.glb) · [module](https://polyfork.dev/cdn/wet-erase-marker-779cfc.mjs) |
+| [Wetland Boardwalk Run](https://polyfork.dev/asset/wetland-boardwalk-run-6aa967) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 480 | [GLB](https://polyfork.dev/cdn/wetland-boardwalk-run-6aa967.glb) · [module](https://polyfork.dev/cdn/wetland-boardwalk-run-6aa967.mjs) |
+| [Wheat Crop](https://polyfork.dev/asset/wheat-crop-7e08e6) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 672 | [GLB](https://polyfork.dev/cdn/wheat-crop-7e08e6.glb) · [module](https://polyfork.dev/cdn/wheat-crop-7e08e6.mjs) |
+| [Wheat Plant](https://polyfork.dev/asset/wheat-plant-7f29a1) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 407 | [GLB](https://polyfork.dev/cdn/wheat-plant-7f29a1.glb) · [module](https://polyfork.dev/cdn/wheat-plant-7f29a1.mjs) |
 | [Wheel Chock](https://polyfork.dev/asset/wheel-chock-9b0894) | [Airport](../kits/airport-43b137.md) | 776 | [GLB](https://polyfork.dev/cdn/wheel-chock-9b0894.glb) · [module](https://polyfork.dev/cdn/wheel-chock-9b0894.mjs) |
 | [Wheel Scuff Decal](https://polyfork.dev/asset/wheel-scuff-decal-d783d3) | [Skatepark kit](../kits/skatepark-0922a9.md) | 528 | [GLB](https://polyfork.dev/cdn/wheel-scuff-decal-d783d3.glb) · [module](https://polyfork.dev/cdn/wheel-scuff-decal-d783d3.mjs) |
 | [Wheel Wash](https://polyfork.dev/asset/wheel-wash-d1ca0f) | [Construction Site](../kits/construction-site-9e40b0.md) | 874 | [GLB](https://polyfork.dev/cdn/wheel-wash-d1ca0f.glb) · [module](https://polyfork.dev/cdn/wheel-wash-d1ca0f.mjs) |

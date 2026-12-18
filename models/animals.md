@@ -1,6 +1,6 @@
 # Animals
 
-377 free low-poly models. [All types](../README.md#browse-by-type)
+378 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -303,6 +303,7 @@
 | [Seven spot ladybird](https://polyfork.dev/asset/seven-spot-ladybird-base) |  | 2,748 | [GLB](https://polyfork.dev/cdn/seven-spot-ladybird-base.glb) · [module](https://polyfork.dev/cdn/seven-spot-ladybird-base.mjs) |
 | [Seven-Spot Ladybird](https://polyfork.dev/asset/seven-spot-ladybird-f286a4) | [Insect World kit](../kits/insect-world-e44b9f.md) | 2,748 | [GLB](https://polyfork.dev/cdn/seven-spot-ladybird-f286a4.glb) · [module](https://polyfork.dev/cdn/seven-spot-ladybird-f286a4.mjs) |
 | [Sewn-Eyed Choir Boy](https://polyfork.dev/asset/choir-singer-base) |  | 4,952 | [GLB](https://polyfork.dev/cdn/choir-singer-base.glb) · [module](https://polyfork.dev/cdn/choir-singer-base.mjs) |
+| [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) |  | 4,620 | [GLB](https://polyfork.dev/cdn/shaggy-monster-base.glb) · [module](https://polyfork.dev/cdn/shaggy-monster-base.mjs) |
 | [Sharp-Eared Forest Bandit](https://polyfork.dev/asset/forest-bandit-base) |  | 4,976 | [GLB](https://polyfork.dev/cdn/forest-bandit-base.glb) · [module](https://polyfork.dev/cdn/forest-bandit-base.mjs) |
 | [Sheep](https://polyfork.dev/asset/sheep-base) |  | 2,460 | [GLB](https://polyfork.dev/cdn/sheep-base.glb) · [module](https://polyfork.dev/cdn/sheep-base.mjs) |
 | [Shift supervisor](https://polyfork.dev/asset/shift-supervisor-base) |  | 4,892 | [GLB](https://polyfork.dev/cdn/shift-supervisor-base.glb) · [module](https://polyfork.dev/cdn/shift-supervisor-base.mjs) |

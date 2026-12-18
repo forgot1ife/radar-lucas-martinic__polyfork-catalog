@@ -1,6 +1,6 @@
 # Vehicles
 
-278 free low-poly models. [All types](../README.md#browse-by-type)
+280 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -72,6 +72,7 @@
 | [Concrete Pump](https://polyfork.dev/asset/concrete-pump-c073ef) | [Construction Site](../kits/construction-site-9e40b0.md) | 3,122 | [GLB](https://polyfork.dev/cdn/concrete-pump-c073ef.glb) · [module](https://polyfork.dev/cdn/concrete-pump-c073ef.mjs) |
 | [Container Dolly](https://polyfork.dev/asset/container-dolly-0e4b32) | [Airport](../kits/airport-43b137.md) | 2,510 | [GLB](https://polyfork.dev/cdn/container-dolly-0e4b32.glb) · [module](https://polyfork.dev/cdn/container-dolly-0e4b32.mjs) |
 | [Container Loader](https://polyfork.dev/asset/container-loader-254a74) | [Airport](../kits/airport-43b137.md) | 2,688 | [GLB](https://polyfork.dev/cdn/container-loader-254a74.glb) · [module](https://polyfork.dev/cdn/container-loader-254a74.mjs) |
+| [Container Truck](https://polyfork.dev/asset/container-truck-c88f08) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 5,046 | [GLB](https://polyfork.dev/cdn/container-truck-c88f08.glb) · [module](https://polyfork.dev/cdn/container-truck-c88f08.mjs) |
 | [Convertible-60s](https://polyfork.dev/asset/convertible-60s-b76f89) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 4,880 | [GLB](https://polyfork.dev/cdn/convertible-60s-b76f89.glb) · [module](https://polyfork.dev/cdn/convertible-60s-b76f89.mjs) |
 | [Covered Goods Van](https://polyfork.dev/asset/covered-goods-van-34fce3) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,192 | [GLB](https://polyfork.dev/cdn/covered-goods-van-34fce3.glb) · [module](https://polyfork.dev/cdn/covered-goods-van-34fce3.mjs) |
 | [Crawler Bulldozer](https://polyfork.dev/asset/crawler-bulldozer-b851fb) | [Construction Site](../kits/construction-site-9e40b0.md) | 3,586 | [GLB](https://polyfork.dev/cdn/crawler-bulldozer-b851fb.glb) · [module](https://polyfork.dev/cdn/crawler-bulldozer-b851fb.mjs) |
@@ -154,6 +155,7 @@
 | [Mini Excavator](https://polyfork.dev/asset/mini-excavator-cbe1ae) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,586 | [GLB](https://polyfork.dev/cdn/mini-excavator-cbe1ae.glb) · [module](https://polyfork.dev/cdn/mini-excavator-cbe1ae.mjs) |
 | [Mobile Bench Cart](https://polyfork.dev/asset/mobile-bench-cart-4b3ff5) | [Research Lab](../kits/research-lab-9b9b5d.md) | 2,182 | [GLB](https://polyfork.dev/cdn/mobile-bench-cart-4b3ff5.glb) · [module](https://polyfork.dev/cdn/mobile-bench-cart-4b3ff5.mjs) |
 | [Mobile Crane](https://polyfork.dev/asset/mobile-crane-671d3f) | [Construction Site](../kits/construction-site-9e40b0.md) | 3,091 | [GLB](https://polyfork.dev/cdn/mobile-crane-671d3f.glb) · [module](https://polyfork.dev/cdn/mobile-crane-671d3f.mjs) |
+| [Motor Cruiser](https://polyfork.dev/asset/motor-cruiser-79b1a7) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 2,980 | [GLB](https://polyfork.dev/cdn/motor-cruiser-79b1a7.glb) · [module](https://polyfork.dev/cdn/motor-cruiser-79b1a7.mjs) |
 | [Motorcycle And Sidecar](https://polyfork.dev/asset/motorcycle-and-sidecar-7d39b8) |  | 2,396 | [GLB](https://polyfork.dev/cdn/motorcycle-and-sidecar-7d39b8.glb) · [module](https://polyfork.dev/cdn/motorcycle-and-sidecar-7d39b8.mjs) |
 | [Mounted Bed Crossbow](https://polyfork.dev/asset/mounted-bed-crossbow-edb36f) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 3,350 | [GLB](https://polyfork.dev/cdn/mounted-bed-crossbow-edb36f.glb) · [module](https://polyfork.dev/cdn/mounted-bed-crossbow-edb36f.mjs) |
 | [Multi-legged tiller](https://polyfork.dev/asset/multi-legged-tiller-24ca96) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 2,546 | [GLB](https://polyfork.dev/cdn/multi-legged-tiller-24ca96.glb) · [module](https://polyfork.dev/cdn/multi-legged-tiller-24ca96.mjs) |

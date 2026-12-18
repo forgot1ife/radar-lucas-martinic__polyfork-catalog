@@ -1,11 +1,16 @@
 # Props
 
-2,578 free low-poly models. [All types](../README.md#browse-by-type)
+2,585 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Painted Amphora](https://polyfork.dev/asset/painted-amphora-80883d) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 2,298 | [GLB](https://polyfork.dev/cdn/painted-amphora-80883d.glb) · [module](https://polyfork.dev/cdn/painted-amphora-80883d.mjs) |
+| [Painted Cyclorama Backdrop](https://polyfork.dev/asset/painted-cyclorama-backdrop-a50fc3) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,185 | [GLB](https://polyfork.dev/cdn/painted-cyclorama-backdrop-a50fc3.glb) · [module](https://polyfork.dev/cdn/painted-cyclorama-backdrop-a50fc3.mjs) |
+| [Painted Mixing Bowl on a Stand](https://polyfork.dev/asset/painted-mixing-bowl-on-4eed38) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,012 | [GLB](https://polyfork.dev/cdn/painted-mixing-bowl-on-4eed38.glb) · [module](https://polyfork.dev/cdn/painted-mixing-bowl-on-4eed38.mjs) |
+| [Painted Taverna Chair](https://polyfork.dev/asset/painted-taverna-chair-f4e97e) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 788 | [GLB](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.glb) · [module](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.mjs) |
+| [Painted Wall Ad](https://polyfork.dev/asset/painted-wall-ad-d8f971) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 1,370 | [GLB](https://polyfork.dev/cdn/painted-wall-ad-d8f971.glb) · [module](https://polyfork.dev/cdn/painted-wall-ad-d8f971.mjs) |
 | [Pair of Ice Skates](https://polyfork.dev/asset/pair-of-ice-skates-963142) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 704 | [GLB](https://polyfork.dev/cdn/pair-of-ice-skates-963142.glb) · [module](https://polyfork.dev/cdn/pair-of-ice-skates-963142.mjs) |
 | [Paired-Wing Sculpture](https://polyfork.dev/asset/paired-wing-sculpture-a95714) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 854 | [GLB](https://polyfork.dev/cdn/paired-wing-sculpture-a95714.glb) · [module](https://polyfork.dev/cdn/paired-wing-sculpture-a95714.mjs) |
 | [Paladin Miniature](https://polyfork.dev/asset/paladin-miniature-d8fe17) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 951 | [GLB](https://polyfork.dev/cdn/paladin-miniature-d8fe17.glb) · [module](https://polyfork.dev/cdn/paladin-miniature-d8fe17.mjs) |
@@ -471,6 +476,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Shop Awning](https://polyfork.dev/asset/shop-awning-f47171) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 180 | [GLB](https://polyfork.dev/cdn/shop-awning-f47171.glb) · [module](https://polyfork.dev/cdn/shop-awning-f47171.mjs) |
 | [Shop Coffee Roaster](https://polyfork.dev/asset/shop-coffee-roaster-c6a2b5) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 736 | [GLB](https://polyfork.dev/cdn/shop-coffee-roaster-c6a2b5.glb) · [module](https://polyfork.dev/cdn/shop-coffee-roaster-c6a2b5.mjs) |
 | [Shopping Arcade Roof](https://polyfork.dev/asset/shopping-arcade-roof-c93ff1) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 1,438 | [GLB](https://polyfork.dev/cdn/shopping-arcade-roof-c93ff1.glb) · [module](https://polyfork.dev/cdn/shopping-arcade-roof-c93ff1.mjs) |
+| [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) |  | 1,294 | [GLB](https://polyfork.dev/cdn/shopping-cart-369d44.glb) · [module](https://polyfork.dev/cdn/shopping-cart-369d44.mjs) |
 | [Shot Put Circle](https://polyfork.dev/asset/shot-put-circle-a12cb9) | [Stadium](../kits/stadium-5db167.md) | 354 | [GLB](https://polyfork.dev/cdn/shot-put-circle-a12cb9.glb) · [module](https://polyfork.dev/cdn/shot-put-circle-a12cb9.mjs) |
 | [Shower Enclosure](https://polyfork.dev/asset/shower-enclosure-a50c16) | [Open Plan](../kits/open-plan-b2ebd3.md) | 514 | [GLB](https://polyfork.dev/cdn/shower-enclosure-a50c16.glb) · [module](https://polyfork.dev/cdn/shower-enclosure-a50c16.mjs) |
 | [Shuo Heavy Lance](https://polyfork.dev/asset/shuo-heavy-lance-da43f1) | [Warlord Horsemen kit](../kits/warlord-horsemen-kit-ea3863.md) | 608 | [GLB](https://polyfork.dev/cdn/shuo-heavy-lance-da43f1.glb) · [module](https://polyfork.dev/cdn/shuo-heavy-lance-da43f1.mjs) |
@@ -500,10 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Single Die Vault](https://polyfork.dev/asset/single-die-vault-40dd5a) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 413 | [GLB](https://polyfork.dev/cdn/single-die-vault-40dd5a.glb) · [module](https://polyfork.dev/cdn/single-die-vault-40dd5a.mjs) |
 | [Single-Track Lane](https://polyfork.dev/asset/single-track-lane-tile-d20e4c) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 534 | [GLB](https://polyfork.dev/cdn/single-track-lane-tile-d20e4c.glb) · [module](https://polyfork.dev/cdn/single-track-lane-tile-d20e4c.mjs) |
 | [Sink Unit with Drying Rack](https://polyfork.dev/asset/sink-unit-with-drying-c5d11a) | [Research Lab](../kits/research-lab-9b9b5d.md) | 660 | [GLB](https://polyfork.dev/cdn/sink-unit-with-drying-c5d11a.glb) · [module](https://polyfork.dev/cdn/sink-unit-with-drying-c5d11a.mjs) |
-| [Sit-Stand Desk](https://polyfork.dev/asset/sit-stand-desk-3ff7b8) | [Office](../kits/office-794453.md) | 464 | [GLB](https://polyfork.dev/cdn/sit-stand-desk-3ff7b8.glb) · [module](https://polyfork.dev/cdn/sit-stand-desk-3ff7b8.mjs) |
-| [Sitcom Conversation Pit Set](https://polyfork.dev/asset/sitcom-conversation-pit-set-1251f6) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,502 | [GLB](https://polyfork.dev/cdn/sitcom-conversation-pit-set-1251f6.glb) · [module](https://polyfork.dev/cdn/sitcom-conversation-pit-set-1251f6.mjs) |
-| [Site Generator](https://polyfork.dev/asset/site-generator-298792) | [Construction Site](../kits/construction-site-9e40b0.md) | 772 | [GLB](https://polyfork.dev/cdn/site-generator-298792.glb) · [module](https://polyfork.dev/cdn/site-generator-298792.mjs) |
-| [Site Lighting Tower](https://polyfork.dev/asset/site-lighting-tower-674c45) | [Construction Site](../kits/construction-site-9e40b0.md) | 942 | [GLB](https://polyfork.dev/cdn/site-lighting-tower-674c45.glb) · [module](https://polyfork.dev/cdn/site-lighting-tower-674c45.mjs) |
-| [Site Safety Sign Board](https://polyfork.dev/asset/site-safety-sign-board-5408d5) | [Construction Site](../kits/construction-site-9e40b0.md) | 454 | [GLB](https://polyfork.dev/cdn/site-safety-sign-board-5408d5.glb) · [module](https://polyfork.dev/cdn/site-safety-sign-board-5408d5.mjs) |
-| [Site Tool Vault](https://polyfork.dev/asset/site-tool-vault-200e38) | [Construction Site](../kits/construction-site-9e40b0.md) | 893 | [GLB](https://polyfork.dev/cdn/site-tool-vault-200e38.glb) · [module](https://polyfork.dev/cdn/site-tool-vault-200e38.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md)

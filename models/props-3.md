@@ -1,11 +1,15 @@
 # Props
 
-2,578 free low-poly models. [All types](../README.md#browse-by-type)
+2,585 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Hand Water Pump](https://polyfork.dev/asset/hand-water-pump-448037) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 626 | [GLB](https://polyfork.dev/cdn/hand-water-pump-448037.glb) · [module](https://polyfork.dev/cdn/hand-water-pump-448037.mjs) |
+| [Hand-Painted Arrow Sign](https://polyfork.dev/asset/hand-painted-arrow-sign-883df2) | [Halloween Night](../kits/halloween-night-46ade4.md) | 450 | [GLB](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.glb) · [module](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.mjs) |
+| [Handheld Barcode Scanner](https://polyfork.dev/asset/handheld-barcode-scanner-495f95) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 780 | [GLB](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.glb) · [module](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.mjs) |
+| [Hanging Aisle Sign](https://polyfork.dev/asset/hanging-aisle-sign-0b372d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 762 | [GLB](https://polyfork.dev/cdn/hanging-aisle-sign-0b372d.glb) · [module](https://polyfork.dev/cdn/hanging-aisle-sign-0b372d.mjs) |
 | [Hanging Cheesecloth Ghosts](https://polyfork.dev/asset/hanging-cheesecloth-ghosts-c569cf) | [Halloween Night](../kits/halloween-night-46ade4.md) | 599 | [GLB](https://polyfork.dev/cdn/hanging-cheesecloth-ghosts-c569cf.glb) · [module](https://polyfork.dev/cdn/hanging-cheesecloth-ghosts-c569cf.mjs) |
 | [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 1,174 | [GLB](https://polyfork.dev/cdn/hanging-lantern-string-00e560.glb) · [module](https://polyfork.dev/cdn/hanging-lantern-string-00e560.mjs) |
 | [Hanging Pit Sign](https://polyfork.dev/asset/hanging-pit-sign-64c316) | [Hotel Casino kit](../kits/casino-3dd029.md) | 820 | [GLB](https://polyfork.dev/cdn/hanging-pit-sign-64c316.glb) · [module](https://polyfork.dev/cdn/hanging-pit-sign-64c316.mjs) |
@@ -388,6 +392,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Montura on a Saddle Stand](https://polyfork.dev/asset/montura-on-a-saddle-22b974) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 936 | [GLB](https://polyfork.dev/cdn/montura-on-a-saddle-22b974.glb) · [module](https://polyfork.dev/cdn/montura-on-a-saddle-22b974.mjs) |
 | [Mooring Block](https://polyfork.dev/asset/mooring-block-794549) | [Coral Reef](../kits/coral-reef-a7128a.md) | 568 | [GLB](https://polyfork.dev/cdn/mooring-block-794549.glb) · [module](https://polyfork.dev/cdn/mooring-block-794549.mjs) |
 | [Mooring Bollard](https://polyfork.dev/asset/mooring-bollard-2d4bc9) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 770 | [GLB](https://polyfork.dev/cdn/mooring-bollard-2d4bc9.glb) · [module](https://polyfork.dev/cdn/mooring-bollard-2d4bc9.mjs) |
+| [Mooring Buoy](https://polyfork.dev/asset/mooring-buoy-41c141) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,130 | [GLB](https://polyfork.dev/cdn/mooring-buoy-41c141.glb) · [module](https://polyfork.dev/cdn/mooring-buoy-41c141.mjs) |
 | [Mooring Post](https://polyfork.dev/asset/mooring-post-2b83a4) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 508 | [GLB](https://polyfork.dev/cdn/mooring-post-2b83a4.glb) · [module](https://polyfork.dev/cdn/mooring-post-2b83a4.mjs) |
 | [Mop Bucket Trolley](https://polyfork.dev/asset/mop-bucket-trolley-ed94e7) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 620 | [GLB](https://polyfork.dev/cdn/mop-bucket-trolley-ed94e7.glb) · [module](https://polyfork.dev/cdn/mop-bucket-trolley-ed94e7.mjs) |
 | [Moss Cushion](https://polyfork.dev/asset/moss-cushion-2eabef) | [Insect World kit](../kits/insect-world-e44b9f.md) | 798 | [GLB](https://polyfork.dev/cdn/moss-cushion-2eabef.glb) · [module](https://polyfork.dev/cdn/moss-cushion-2eabef.mjs) |
@@ -501,9 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Padded Pool Chaise](https://polyfork.dev/asset/padded-pool-chaise-5b08a9) | [Hotel Casino kit](../kits/casino-3dd029.md) | 682 | [GLB](https://polyfork.dev/cdn/padded-pool-chaise-5b08a9.glb) · [module](https://polyfork.dev/cdn/padded-pool-chaise-5b08a9.mjs) |
 | [Padlock](https://polyfork.dev/asset/padlock-30934e) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 642 | [GLB](https://polyfork.dev/cdn/padlock-30934e.glb) · [module](https://polyfork.dev/cdn/padlock-30934e.mjs) |
 | [Pagination Dots](https://polyfork.dev/asset/pagination-dots-2be26a) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 780 | [GLB](https://polyfork.dev/cdn/pagination-dots-2be26a.glb) · [module](https://polyfork.dev/cdn/pagination-dots-2be26a.mjs) |
-| [Painted Amphora](https://polyfork.dev/asset/painted-amphora-80883d) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 2,298 | [GLB](https://polyfork.dev/cdn/painted-amphora-80883d.glb) · [module](https://polyfork.dev/cdn/painted-amphora-80883d.mjs) |
-| [Painted Cyclorama Backdrop](https://polyfork.dev/asset/painted-cyclorama-backdrop-a50fc3) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,185 | [GLB](https://polyfork.dev/cdn/painted-cyclorama-backdrop-a50fc3.glb) · [module](https://polyfork.dev/cdn/painted-cyclorama-backdrop-a50fc3.mjs) |
-| [Painted Mixing Bowl on a Stand](https://polyfork.dev/asset/painted-mixing-bowl-on-4eed38) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,012 | [GLB](https://polyfork.dev/cdn/painted-mixing-bowl-on-4eed38.glb) · [module](https://polyfork.dev/cdn/painted-mixing-bowl-on-4eed38.mjs) |
-| [Painted Taverna Chair](https://polyfork.dev/asset/painted-taverna-chair-f4e97e) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 788 | [GLB](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.glb) · [module](https://polyfork.dev/cdn/painted-taverna-chair-f4e97e.mjs) |
-| [Painted Wall Ad](https://polyfork.dev/asset/painted-wall-ad-d8f971) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 1,370 | [GLB](https://polyfork.dev/cdn/painted-wall-ad-d8f971.glb) · [module](https://polyfork.dev/cdn/painted-wall-ad-d8f971.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)
