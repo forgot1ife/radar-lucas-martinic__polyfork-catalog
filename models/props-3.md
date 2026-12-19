@@ -1,11 +1,14 @@
 # Props
 
-2,585 free low-poly models. [All types](../README.md#browse-by-type)
+2,593 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Hand Cursor](https://polyfork.dev/asset/hand-cursor-62192f) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 980 | [GLB](https://polyfork.dev/cdn/hand-cursor-62192f.glb) · [module](https://polyfork.dev/cdn/hand-cursor-62192f.mjs) |
+| [Hand Sanitiser Dispenser](https://polyfork.dev/asset/hand-sanitiser-dispenser-a48460) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 446 | [GLB](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.glb) · [module](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.mjs) |
+| [Hand Stretch Film Roll](https://polyfork.dev/asset/hand-stretch-film-roll-0e602d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 792 | [GLB](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.glb) · [module](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.mjs) |
 | [Hand Water Pump](https://polyfork.dev/asset/hand-water-pump-448037) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 626 | [GLB](https://polyfork.dev/cdn/hand-water-pump-448037.glb) · [module](https://polyfork.dev/cdn/hand-water-pump-448037.mjs) |
 | [Hand-Painted Arrow Sign](https://polyfork.dev/asset/hand-painted-arrow-sign-883df2) | [Halloween Night](../kits/halloween-night-46ade4.md) | 450 | [GLB](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.glb) · [module](https://polyfork.dev/cdn/hand-painted-arrow-sign-883df2.mjs) |
 | [Handheld Barcode Scanner](https://polyfork.dev/asset/handheld-barcode-scanner-495f95) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 780 | [GLB](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.glb) · [module](https://polyfork.dev/cdn/handheld-barcode-scanner-495f95.mjs) |
@@ -422,6 +425,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Neonatal Incubator](https://polyfork.dev/asset/neonatal-incubator-28de34) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 658 | [GLB](https://polyfork.dev/cdn/neonatal-incubator-28de34.glb) · [module](https://polyfork.dev/cdn/neonatal-incubator-28de34.mjs) |
 | [Net Pile](https://polyfork.dev/asset/net-pile-0bd489) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 959 | [GLB](https://polyfork.dev/cdn/net-pile-0bd489.glb) · [module](https://polyfork.dev/cdn/net-pile-0bd489.mjs) |
 | [Netted Tree Bundle](https://polyfork.dev/asset/netted-tree-bundle-1bd759) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 598 | [GLB](https://polyfork.dev/cdn/netted-tree-bundle-1bd759.glb) · [module](https://polyfork.dev/cdn/netted-tree-bundle-1bd759.mjs) |
+| [Neutral Mask](https://polyfork.dev/asset/neutral-mask-3baec9) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 770 | [GLB](https://polyfork.dev/cdn/neutral-mask-3baec9.glb) · [module](https://polyfork.dev/cdn/neutral-mask-3baec9.mjs) |
 | [Newspaper Box](https://polyfork.dev/asset/newspaper-box-3f2c0e) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 474 | [GLB](https://polyfork.dev/cdn/newspaper-box-3f2c0e.glb) · [module](https://polyfork.dev/cdn/newspaper-box-3f2c0e.mjs) |
 | [Nobori Banner](https://polyfork.dev/asset/nobori-banner-ae4d88) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 582 | [GLB](https://polyfork.dev/cdn/nobori-banner-ae4d88.glb) · [module](https://polyfork.dev/cdn/nobori-banner-ae4d88.mjs) |
 | [Nopal](https://polyfork.dev/asset/nopal-797b9a) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 666 | [GLB](https://polyfork.dev/cdn/nopal-797b9a.glb) · [module](https://polyfork.dev/cdn/nopal-797b9a.mjs) |
@@ -440,6 +444,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Oboe](https://polyfork.dev/asset/oboe-8eec6a) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 724 | [GLB](https://polyfork.dev/cdn/oboe-8eec6a.glb) · [module](https://polyfork.dev/cdn/oboe-8eec6a.mjs) |
 | [Obsidian Fang Rock](https://polyfork.dev/asset/obsidian-fang-rock-67e326) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 320 | [GLB](https://polyfork.dev/cdn/obsidian-fang-rock-67e326.glb) · [module](https://polyfork.dev/cdn/obsidian-fang-rock-67e326.mjs) |
 | [Obsidian Shard Cluster](https://polyfork.dev/asset/obsidian-shard-cluster-c8f5d3) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 530 | [GLB](https://polyfork.dev/cdn/obsidian-shard-cluster-c8f5d3.glb) · [module](https://polyfork.dev/cdn/obsidian-shard-cluster-c8f5d3.mjs) |
+| [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 1,152 | [GLB](https://polyfork.dev/cdn/ocotillo-d7fd28.glb) · [module](https://polyfork.dev/cdn/ocotillo-d7fd28.mjs) |
 | [Octahedron](https://polyfork.dev/asset/octahedron-56d902) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 440 | [GLB](https://polyfork.dev/cdn/octahedron-56d902.glb) · [module](https://polyfork.dev/cdn/octahedron-56d902.mjs) |
 | [Octopus Drying Line](https://polyfork.dev/asset/octopus-drying-line-750d63) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 982 | [GLB](https://polyfork.dev/cdn/octopus-drying-line-750d63.glb) · [module](https://polyfork.dev/cdn/octopus-drying-line-750d63.mjs) |
 | [Offering Box](https://polyfork.dev/asset/offering-box-c85bd3) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 817 | [GLB](https://polyfork.dev/cdn/offering-box-c85bd3.glb) · [module](https://polyfork.dev/cdn/offering-box-c85bd3.mjs) |
@@ -501,9 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [PA Horn Post](https://polyfork.dev/asset/pa-horn-post-212ec8) | [Stadium](../kits/stadium-5db167.md) | 698 | [GLB](https://polyfork.dev/cdn/pa-horn-post-212ec8.glb) · [module](https://polyfork.dev/cdn/pa-horn-post-212ec8.mjs) |
 | [Packed-Earth Street Tile](https://polyfork.dev/asset/packed-earth-street-tile-dc6251) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 562 | [GLB](https://polyfork.dev/cdn/packed-earth-street-tile-dc6251.glb) · [module](https://polyfork.dev/cdn/packed-earth-street-tile-dc6251.mjs) |
 | [Packing Bench](https://polyfork.dev/asset/packing-bench-302f02) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 642 | [GLB](https://polyfork.dev/cdn/packing-bench-302f02.glb) · [module](https://polyfork.dev/cdn/packing-bench-302f02.mjs) |
-| [Packing Tape Gun](https://polyfork.dev/asset/packing-tape-gun-d493a8) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 794 | [GLB](https://polyfork.dev/cdn/packing-tape-gun-d493a8.glb) · [module](https://polyfork.dev/cdn/packing-tape-gun-d493a8.mjs) |
-| [Padded Equipment Carrying Frame](https://polyfork.dev/asset/padded-equipment-carrying-frame-d691c8) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 712 | [GLB](https://polyfork.dev/cdn/padded-equipment-carrying-frame-d691c8.glb) · [module](https://polyfork.dev/cdn/padded-equipment-carrying-frame-d691c8.mjs) |
-| [Padded Pool Chaise](https://polyfork.dev/asset/padded-pool-chaise-5b08a9) | [Hotel Casino kit](../kits/casino-3dd029.md) | 682 | [GLB](https://polyfork.dev/cdn/padded-pool-chaise-5b08a9.glb) · [module](https://polyfork.dev/cdn/padded-pool-chaise-5b08a9.mjs) |
-| [Padlock](https://polyfork.dev/asset/padlock-30934e) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 642 | [GLB](https://polyfork.dev/cdn/padlock-30934e.glb) · [module](https://polyfork.dev/cdn/padlock-30934e.mjs) |
-| [Pagination Dots](https://polyfork.dev/asset/pagination-dots-2be26a) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 780 | [GLB](https://polyfork.dev/cdn/pagination-dots-2be26a.glb) · [module](https://polyfork.dev/cdn/pagination-dots-2be26a.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)

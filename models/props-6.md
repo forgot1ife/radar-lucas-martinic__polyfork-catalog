@@ -1,11 +1,19 @@
 # Props
 
-2,585 free low-poly models. [All types](../README.md#browse-by-type)
+2,593 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Weapon Rack](https://polyfork.dev/asset/weapon-rack-eb5fe6) |  | 648 | [GLB](https://polyfork.dev/cdn/weapon-rack-eb5fe6.glb) · [module](https://polyfork.dev/cdn/weapon-rack-eb5fe6.mjs) |
+| [Weapon Scope](https://polyfork.dev/asset/weapon-scope-6b43b2) |  | 906 | [GLB](https://polyfork.dev/cdn/weapon-scope-6b43b2.glb) · [module](https://polyfork.dev/cdn/weapon-scope-6b43b2.mjs) |
+| [Weather Mast](https://polyfork.dev/asset/weather-mast-7d088f) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 502 | [GLB](https://polyfork.dev/cdn/weather-mast-7d088f.glb) · [module](https://polyfork.dev/cdn/weather-mast-7d088f.mjs) |
+| [Weather Station Mast](https://polyfork.dev/asset/weather-station-mast-f84278) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 891 | [GLB](https://polyfork.dev/cdn/weather-station-mast-f84278.glb) · [module](https://polyfork.dev/cdn/weather-station-mast-f84278.mjs) |
+| [Weathervane](https://polyfork.dev/asset/weathervane-4b2013) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 744 | [GLB](https://polyfork.dev/cdn/weathervane-4b2013.glb) · [module](https://polyfork.dev/cdn/weathervane-4b2013.mjs) |
+| [Weeping Stone Angel](https://polyfork.dev/asset/weeping-stone-angel-644ce3) | [Halloween Night](../kits/halloween-night-46ade4.md) | 834 | [GLB](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.glb) · [module](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.mjs) |
+| [Weeping Willow](https://polyfork.dev/asset/weeping-willow-55e38c) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 1,927 | [GLB](https://polyfork.dev/cdn/weeping-willow-55e38c.glb) · [module](https://polyfork.dev/cdn/weeping-willow-55e38c.mjs) |
+| [Welcome Week Tent Stall](https://polyfork.dev/asset/welcome-week-tent-stall-c27020) | [University](../kits/university-959b66.md) | 774 | [GLB](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.glb) · [module](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.mjs) |
 | [Western Dirt Street Tile](https://polyfork.dev/asset/western-dirt-street-tile-08aef5) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 522 | [GLB](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.glb) · [module](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.mjs) |
 | [Wet Floor Sign](https://polyfork.dev/asset/wet-floor-sign-d39967) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 504 | [GLB](https://polyfork.dev/cdn/wet-floor-sign-d39967.glb) · [module](https://polyfork.dev/cdn/wet-floor-sign-d39967.mjs) |
 | [Wet Packed Sand Tile](https://polyfork.dev/asset/wet-packed-sand-tile-913ddb) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 727 | [GLB](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.glb) · [module](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.mjs) |

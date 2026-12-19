@@ -1,6 +1,6 @@
 # Props
 
-2,585 free low-poly models. [All types](../README.md#browse-by-type)
+2,593 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
@@ -275,6 +275,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Fallen Twig](https://polyfork.dev/asset/fallen-twig-4c64de) | [Insect World kit](../kits/insect-world-e44b9f.md) | 612 | [GLB](https://polyfork.dev/cdn/fallen-twig-4c64de.glb) · [module](https://polyfork.dev/cdn/fallen-twig-4c64de.mjs) |
 | [Farm Gate](https://polyfork.dev/asset/farm-gate-8ab320) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 542 | [GLB](https://polyfork.dev/cdn/farm-gate-8ab320.glb) · [module](https://polyfork.dev/cdn/farm-gate-8ab320.mjs) |
 | [Farm Lantern](https://polyfork.dev/asset/farm-lantern-747dc8) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 644 | [GLB](https://polyfork.dev/cdn/farm-lantern-747dc8.glb) · [module](https://polyfork.dev/cdn/farm-lantern-747dc8.mjs) |
+| [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 842 | [GLB](https://polyfork.dev/cdn/fear-light-cluster-192017.glb) · [module](https://polyfork.dev/cdn/fear-light-cluster-192017.mjs) |
 | [Feather Duster Worm](https://polyfork.dev/asset/feather-duster-worm-f510b0) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 732 | [GLB](https://polyfork.dev/cdn/feather-duster-worm-f510b0.glb) · [module](https://polyfork.dev/cdn/feather-duster-worm-f510b0.mjs) |
 | [Feather Headdress](https://polyfork.dev/asset/feather-headdress-87df5a) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 790 | [GLB](https://polyfork.dev/cdn/feather-headdress-87df5a.glb) · [module](https://polyfork.dev/cdn/feather-headdress-87df5a.mjs) |
 | [Feather Wand Toy](https://polyfork.dev/asset/feather-wand-toy-d0041b) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 676 | [GLB](https://polyfork.dev/cdn/feather-wand-toy-d0041b.glb) · [module](https://polyfork.dev/cdn/feather-wand-toy-d0041b.mjs) |
@@ -319,6 +320,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Flail](https://polyfork.dev/asset/flail-be37b2) |  | 656 | [GLB](https://polyfork.dev/cdn/flail-be37b2.glb) · [module](https://polyfork.dev/cdn/flail-be37b2.mjs) |
 | [Flame Brazier](https://polyfork.dev/asset/flame-brazier-bbf74a) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 876 | [GLB](https://polyfork.dev/cdn/flame-brazier-bbf74a.glb) · [module](https://polyfork.dev/cdn/flame-brazier-bbf74a.mjs) |
 | [Flamethrower](https://polyfork.dev/asset/flamethrower-e06c0a) |  | 1,650 | [GLB](https://polyfork.dev/cdn/flamethrower-e06c0a.glb) · [module](https://polyfork.dev/cdn/flamethrower-e06c0a.mjs) |
+| [Flaming Pearl](https://polyfork.dev/asset/flaming-pearl-40f1aa) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 691 | [GLB](https://polyfork.dev/cdn/flaming-pearl-40f1aa.glb) · [module](https://polyfork.dev/cdn/flaming-pearl-40f1aa.mjs) |
 | [Flamingo Pool Float](https://polyfork.dev/asset/flamingo-pool-float-be0902) | [Hotel Casino kit](../kits/casino-3dd029.md) | 854 | [GLB](https://polyfork.dev/cdn/flamingo-pool-float-be0902.glb) · [module](https://polyfork.dev/cdn/flamingo-pool-float-be0902.mjs) |
 | [Flat Basking Rock](https://polyfork.dev/asset/flat-basking-rock-fc313d) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 703 | [GLB](https://polyfork.dev/cdn/flat-basking-rock-fc313d.glb) · [module](https://polyfork.dev/cdn/flat-basking-rock-fc313d.mjs) |
 | [Flat Screen Television](https://polyfork.dev/asset/flat-screen-television-97b1f3) | [Open Plan](../kits/open-plan-b2ebd3.md) | 284 | [GLB](https://polyfork.dev/cdn/flat-screen-television-97b1f3.glb) · [module](https://polyfork.dev/cdn/flat-screen-television-97b1f3.mjs) |
@@ -353,6 +355,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Forklift Battery Charger](https://polyfork.dev/asset/forklift-battery-charger-d71e69) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 801 | [GLB](https://polyfork.dev/cdn/forklift-battery-charger-d71e69.glb) · [module](https://polyfork.dev/cdn/forklift-battery-charger-d71e69.mjs) |
 | [Fossil Ribcage](https://polyfork.dev/asset/fossil-ribcage-b243c5) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 800 | [GLB](https://polyfork.dev/cdn/fossil-ribcage-b243c5.glb) · [module](https://polyfork.dev/cdn/fossil-ribcage-b243c5.mjs) |
 | [Founder's Statue](https://polyfork.dev/asset/founder-s-statue-71c269) | [University](../kits/university-959b66.md) | 725 | [GLB](https://polyfork.dev/cdn/founder-s-statue-71c269.glb) · [module](https://polyfork.dev/cdn/founder-s-statue-71c269.mjs) |
+| [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 692 | [GLB](https://polyfork.dev/cdn/fragmented-face-sculpture-c6e4cf.glb) · [module](https://polyfork.dev/cdn/fragmented-face-sculpture-c6e4cf.mjs) |
 | [Framed Wall Art](https://polyfork.dev/asset/framed-wall-art-d2c8a2) | [Open Plan](../kits/open-plan-b2ebd3.md) | 201 | [GLB](https://polyfork.dev/cdn/framed-wall-art-d2c8a2.glb) · [module](https://polyfork.dev/cdn/framed-wall-art-d2c8a2.mjs) |
 | [Freight Crate and Sack Stack](https://polyfork.dev/asset/freight-crate-and-sack-f49cbb) | [Frontier Town](../kits/frontier-town-a0085b.md) | 522 | [GLB](https://polyfork.dev/cdn/freight-crate-and-sack-f49cbb.glb) · [module](https://polyfork.dev/cdn/freight-crate-and-sack-f49cbb.mjs) |
 | [French Horn](https://polyfork.dev/asset/french-horn-58da56) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 1,432 | [GLB](https://polyfork.dev/cdn/french-horn-58da56.glb) · [module](https://polyfork.dev/cdn/french-horn-58da56.mjs) |
@@ -503,7 +506,4 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Hand Axe](https://polyfork.dev/asset/hand-axe-cee9e7) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 532 | [GLB](https://polyfork.dev/cdn/hand-axe-cee9e7.glb) · [module](https://polyfork.dev/cdn/hand-axe-cee9e7.mjs) |
 | [Hand Bell](https://polyfork.dev/asset/hand-bell-cc0a37) |  | 500 | [GLB](https://polyfork.dev/cdn/hand-bell-cc0a37.glb) · [module](https://polyfork.dev/cdn/hand-bell-cc0a37.mjs) |
 | [Hand Crossbow](https://polyfork.dev/asset/hand-crossbow-77a4c7) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 798 | [GLB](https://polyfork.dev/cdn/hand-crossbow-77a4c7.glb) · [module](https://polyfork.dev/cdn/hand-crossbow-77a4c7.mjs) |
-| [Hand Cursor](https://polyfork.dev/asset/hand-cursor-62192f) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 980 | [GLB](https://polyfork.dev/cdn/hand-cursor-62192f.glb) · [module](https://polyfork.dev/cdn/hand-cursor-62192f.mjs) |
-| [Hand Sanitiser Dispenser](https://polyfork.dev/asset/hand-sanitiser-dispenser-a48460) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 446 | [GLB](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.glb) · [module](https://polyfork.dev/cdn/hand-sanitiser-dispenser-a48460.mjs) |
-| [Hand Stretch Film Roll](https://polyfork.dev/asset/hand-stretch-film-roll-0e602d) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 792 | [GLB](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.glb) · [module](https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.mjs) |
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)

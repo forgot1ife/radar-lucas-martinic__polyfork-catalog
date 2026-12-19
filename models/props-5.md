@@ -1,11 +1,18 @@
 # Props
 
-2,585 free low-poly models. [All types](../README.md#browse-by-type)
+2,593 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Silver Coin](https://polyfork.dev/asset/silver-coin-64ab27) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 344 | [GLB](https://polyfork.dev/cdn/silver-coin-64ab27.glb) · [module](https://polyfork.dev/cdn/silver-coin-64ab27.mjs) |
+| [Silver Ingot](https://polyfork.dev/asset/silver-ingot-4f0336) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 284 | [GLB](https://polyfork.dev/cdn/silver-ingot-4f0336.glb) · [module](https://polyfork.dev/cdn/silver-ingot-4f0336.mjs) |
+| [Silver Ore Chunk](https://polyfork.dev/asset/silver-ore-chunk-1e440c) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 700 | [GLB](https://polyfork.dev/cdn/silver-ore-chunk-1e440c.glb) · [module](https://polyfork.dev/cdn/silver-ore-chunk-1e440c.mjs) |
+| [Silver Ore Deposit](https://polyfork.dev/asset/silver-ore-deposit-57f7c3) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 729 | [GLB](https://polyfork.dev/cdn/silver-ore-deposit-57f7c3.glb) · [module](https://polyfork.dev/cdn/silver-ore-deposit-57f7c3.mjs) |
+| [Single Die Vault](https://polyfork.dev/asset/single-die-vault-40dd5a) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 413 | [GLB](https://polyfork.dev/cdn/single-die-vault-40dd5a.glb) · [module](https://polyfork.dev/cdn/single-die-vault-40dd5a.mjs) |
+| [Single-Track Lane](https://polyfork.dev/asset/single-track-lane-tile-d20e4c) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 534 | [GLB](https://polyfork.dev/cdn/single-track-lane-tile-d20e4c.glb) · [module](https://polyfork.dev/cdn/single-track-lane-tile-d20e4c.mjs) |
+| [Sink Unit with Drying Rack](https://polyfork.dev/asset/sink-unit-with-drying-c5d11a) | [Research Lab](../kits/research-lab-9b9b5d.md) | 660 | [GLB](https://polyfork.dev/cdn/sink-unit-with-drying-c5d11a.glb) · [module](https://polyfork.dev/cdn/sink-unit-with-drying-c5d11a.mjs) |
 | [Sit-Stand Desk](https://polyfork.dev/asset/sit-stand-desk-3ff7b8) | [Office](../kits/office-794453.md) | 464 | [GLB](https://polyfork.dev/cdn/sit-stand-desk-3ff7b8.glb) · [module](https://polyfork.dev/cdn/sit-stand-desk-3ff7b8.mjs) |
 | [Sitcom Conversation Pit Set](https://polyfork.dev/asset/sitcom-conversation-pit-set-1251f6) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 2,502 | [GLB](https://polyfork.dev/cdn/sitcom-conversation-pit-set-1251f6.glb) · [module](https://polyfork.dev/cdn/sitcom-conversation-pit-set-1251f6.mjs) |
 | [Site Generator](https://polyfork.dev/asset/site-generator-298792) | [Construction Site](../kits/construction-site-9e40b0.md) | 772 | [GLB](https://polyfork.dev/cdn/site-generator-298792.glb) · [module](https://polyfork.dev/cdn/site-generator-298792.mjs) |
@@ -478,6 +485,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Water Bowser](https://polyfork.dev/asset/water-bowser-f6768c) | [Construction Site](../kits/construction-site-9e40b0.md) | 941 | [GLB](https://polyfork.dev/cdn/water-bowser-f6768c.glb) · [module](https://polyfork.dev/cdn/water-bowser-f6768c.mjs) |
 | [Water Carafe](https://polyfork.dev/asset/water-carafe-6f1774) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 264 | [GLB](https://polyfork.dev/cdn/water-carafe-6f1774.glb) · [module](https://polyfork.dev/cdn/water-carafe-6f1774.mjs) |
 | [Water Crane](https://polyfork.dev/asset/water-crane-6ab467) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 973 | [GLB](https://polyfork.dev/cdn/water-crane-6ab467.glb) · [module](https://polyfork.dev/cdn/water-crane-6ab467.mjs) |
+| [Water Droplet](https://polyfork.dev/asset/water-droplet-ed9c9e) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 808 | [GLB](https://polyfork.dev/cdn/water-droplet-ed9c9e.glb) · [module](https://polyfork.dev/cdn/water-droplet-ed9c9e.mjs) |
 | [Water Fountain (Bottle Filler)](https://polyfork.dev/asset/water-fountain-bottle-filler-919fbb) | [University](../kits/university-959b66.md) | 560 | [GLB](https://polyfork.dev/cdn/water-fountain-bottle-filler-919fbb.glb) · [module](https://polyfork.dev/cdn/water-fountain-bottle-filler-919fbb.mjs) |
 | [Water Hydria](https://polyfork.dev/asset/water-hydria-501c19) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,090 | [GLB](https://polyfork.dev/cdn/water-hydria-501c19.glb) · [module](https://polyfork.dev/cdn/water-hydria-501c19.mjs) |
 | [Water Iris Clump](https://polyfork.dev/asset/water-iris-clump-4bde88) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 910 | [GLB](https://polyfork.dev/cdn/water-iris-clump-4bde88.glb) · [module](https://polyfork.dev/cdn/water-iris-clump-4bde88.mjs) |
@@ -498,12 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Waypoint Beacon](https://polyfork.dev/asset/waypoint-beacon-23ba00) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 848 | [GLB](https://polyfork.dev/cdn/waypoint-beacon-23ba00.glb) · [module](https://polyfork.dev/cdn/waypoint-beacon-23ba00.mjs) |
 | [Weapon Rack](https://polyfork.dev/asset/weapon-rack-082d7f) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 630 | [GLB](https://polyfork.dev/cdn/weapon-rack-082d7f.glb) · [module](https://polyfork.dev/cdn/weapon-rack-082d7f.mjs) |
 | [Weapon Rack](https://polyfork.dev/asset/weapon-rack-962f74) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 731 | [GLB](https://polyfork.dev/cdn/weapon-rack-962f74.glb) · [module](https://polyfork.dev/cdn/weapon-rack-962f74.mjs) |
-| [Weapon Rack](https://polyfork.dev/asset/weapon-rack-eb5fe6) |  | 648 | [GLB](https://polyfork.dev/cdn/weapon-rack-eb5fe6.glb) · [module](https://polyfork.dev/cdn/weapon-rack-eb5fe6.mjs) |
-| [Weapon Scope](https://polyfork.dev/asset/weapon-scope-6b43b2) |  | 906 | [GLB](https://polyfork.dev/cdn/weapon-scope-6b43b2.glb) · [module](https://polyfork.dev/cdn/weapon-scope-6b43b2.mjs) |
-| [Weather Mast](https://polyfork.dev/asset/weather-mast-7d088f) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 502 | [GLB](https://polyfork.dev/cdn/weather-mast-7d088f.glb) · [module](https://polyfork.dev/cdn/weather-mast-7d088f.mjs) |
-| [Weather Station Mast](https://polyfork.dev/asset/weather-station-mast-f84278) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 891 | [GLB](https://polyfork.dev/cdn/weather-station-mast-f84278.glb) · [module](https://polyfork.dev/cdn/weather-station-mast-f84278.mjs) |
-| [Weathervane](https://polyfork.dev/asset/weathervane-4b2013) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 744 | [GLB](https://polyfork.dev/cdn/weathervane-4b2013.glb) · [module](https://polyfork.dev/cdn/weathervane-4b2013.mjs) |
-| [Weeping Stone Angel](https://polyfork.dev/asset/weeping-stone-angel-644ce3) | [Halloween Night](../kits/halloween-night-46ade4.md) | 834 | [GLB](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.glb) · [module](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.mjs) |
-| [Weeping Willow](https://polyfork.dev/asset/weeping-willow-55e38c) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 1,927 | [GLB](https://polyfork.dev/cdn/weeping-willow-55e38c.glb) · [module](https://polyfork.dev/cdn/weeping-willow-55e38c.mjs) |
-| [Welcome Week Tent Stall](https://polyfork.dev/asset/welcome-week-tent-stall-c27020) | [University](../kits/university-959b66.md) | 774 | [GLB](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.glb) · [module](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)

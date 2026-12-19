@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**4,297 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**4,308 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -147,8 +147,8 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 59 parts so far
 - [Insect World kit](kits/insect-world-e44b9f.md), 58 parts so far
 - [Medieval Japan](kits/medieval-japan-cb01ad.md), 60 parts so far
-- [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 55 parts so far
-- [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 54 parts so far
+- [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 60 parts so far
+- [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 60 parts so far
 - [Myths of Olympus](kits/myths-of-olympus-d03622.md), 71 parts so far
 - [Open Plan](kits/open-plan-b2ebd3.md), 63 parts so far
 - [Prehistoric Valley](kits/prehistoric-valley-8638dc.md), 59 parts so far
@@ -163,10 +163,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 378 |
+| [Animals](models/animals.md) | 381 |
 | [Buildings](models/buildings.md) | 688 |
 | [Vehicles](models/vehicles.md) | 280 |
-| [Props](models/props.md) | 2,585 |
+| [Props](models/props.md) | 2,593 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |

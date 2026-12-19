@@ -1,6 +1,6 @@
 # Animals
 
-378 free low-poly models. [All types](../README.md#browse-by-type)
+381 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -28,6 +28,7 @@
 | [Beelzebufo Giant Frog](https://polyfork.dev/asset/beelzebufo-giant-frog-29beae) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 3,904 | [GLB](https://polyfork.dev/cdn/beelzebufo-giant-frog-29beae.glb) · [module](https://polyfork.dev/cdn/beelzebufo-giant-frog-29beae.mjs) |
 | [Bell warden](https://polyfork.dev/asset/bell-warden-base) |  | 4,924 | [GLB](https://polyfork.dev/cdn/bell-warden-base.glb) · [module](https://polyfork.dev/cdn/bell-warden-base.mjs) |
 | [Bell-Helmed Warden](https://polyfork.dev/asset/bell-warden-838915) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,924 | [GLB](https://polyfork.dev/cdn/bell-warden-838915.glb) · [module](https://polyfork.dev/cdn/bell-warden-838915.mjs) |
+| [Bichon frise](https://polyfork.dev/asset/bichon-frise-base) |  | 2,844 | [GLB](https://polyfork.dev/cdn/bichon-frise-base.glb) · [module](https://polyfork.dev/cdn/bichon-frise-base.mjs) |
 | [Black Bear](https://polyfork.dev/asset/black-bear-adbdc7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 2,542 | [GLB](https://polyfork.dev/cdn/black-bear-adbdc7.glb) · [module](https://polyfork.dev/cdn/black-bear-adbdc7.mjs) |
 | [Black Cat](https://polyfork.dev/asset/arched-black-cat-407cf6) | [Halloween Night](../kits/halloween-night-46ade4.md) | 3,040 | [GLB](https://polyfork.dev/cdn/arched-black-cat-407cf6.glb) · [module](https://polyfork.dev/cdn/arched-black-cat-407cf6.mjs) |
 | [Black smith](https://polyfork.dev/asset/black-smith-base) |  | 4,953 | [GLB](https://polyfork.dev/cdn/black-smith-base.glb) · [module](https://polyfork.dev/cdn/black-smith-base.mjs) |
@@ -271,6 +272,7 @@
 | [Rabbit](https://polyfork.dev/asset/rabbit-base) |  | 2,074 | [GLB](https://polyfork.dev/cdn/rabbit-base.glb) · [module](https://polyfork.dev/cdn/rabbit-base.mjs) |
 | [Rabbitfish](https://polyfork.dev/asset/rabbitfish-base) |  | 2,474 | [GLB](https://polyfork.dev/cdn/rabbitfish-base.glb) · [module](https://polyfork.dev/cdn/rabbitfish-base.mjs) |
 | [Raccoon](https://polyfork.dev/asset/raccoon-base) |  | 2,716 | [GLB](https://polyfork.dev/cdn/raccoon-base.glb) · [module](https://polyfork.dev/cdn/raccoon-base.mjs) |
+| [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 3,910 | [GLB](https://polyfork.dev/cdn/ragdoll-cat-e88828.glb) · [module](https://polyfork.dev/cdn/ragdoll-cat-e88828.mjs) |
 | [Rat](https://polyfork.dev/asset/rat-base) |  | 2,304 | [GLB](https://polyfork.dev/cdn/rat-base.glb) · [module](https://polyfork.dev/cdn/rat-base.mjs) |
 | [Rat-Snouted Kobold](https://polyfork.dev/asset/rat-kobold-base) |  | 4,994 | [GLB](https://polyfork.dev/cdn/rat-kobold-base.glb) · [module](https://polyfork.dev/cdn/rat-kobold-base.mjs) |
 | [Red fire dragon](https://polyfork.dev/asset/red-fire-dragon-base) |  | 3,572 | [GLB](https://polyfork.dev/cdn/red-fire-dragon-base.glb) · [module](https://polyfork.dev/cdn/red-fire-dragon-base.mjs) |
@@ -309,6 +311,7 @@
 | [Shift supervisor](https://polyfork.dev/asset/shift-supervisor-base) |  | 4,892 | [GLB](https://polyfork.dev/cdn/shift-supervisor-base.glb) · [module](https://polyfork.dev/cdn/shift-supervisor-base.mjs) |
 | [Shopper](https://polyfork.dev/asset/shopper-base) |  | 3,516 | [GLB](https://polyfork.dev/cdn/shopper-base.glb) · [module](https://polyfork.dev/cdn/shopper-base.mjs) |
 | [Shore crab](https://polyfork.dev/asset/shore-crab-base) |  | 2,998 | [GLB](https://polyfork.dev/cdn/shore-crab-base.glb) · [module](https://polyfork.dev/cdn/shore-crab-base.mjs) |
+| [Siamese Cat](https://polyfork.dev/asset/siamese-cat-4e8612) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 3,912 | [GLB](https://polyfork.dev/cdn/siamese-cat-4e8612.glb) · [module](https://polyfork.dev/cdn/siamese-cat-4e8612.mjs) |
 | [Silver-Crested Order Knight](https://polyfork.dev/asset/slim-knight-base) |  | 4,944 | [GLB](https://polyfork.dev/cdn/slim-knight-base.glb) · [module](https://polyfork.dev/cdn/slim-knight-base.mjs) |
 | [Singe-Bearded Foundry Smith](https://polyfork.dev/asset/black-smith-57c9b2) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,953 | [GLB](https://polyfork.dev/cdn/black-smith-57c9b2.glb) · [module](https://polyfork.dev/cdn/black-smith-57c9b2.mjs) |
 | [Skull-Helmed Bone Warrior](https://polyfork.dev/asset/bone-warrior-3a0f95) | [Grimlight Denizens kit](../kits/grimlight-denizens-kit-a6dc02.md) | 4,996 | [GLB](https://polyfork.dev/cdn/bone-warrior-3a0f95.glb) · [module](https://polyfork.dev/cdn/bone-warrior-3a0f95.mjs) |
