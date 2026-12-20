@@ -1,6 +1,6 @@
 # Vehicles
 
-280 free low-poly models. [All types](../README.md#browse-by-type)
+282 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -43,6 +43,7 @@
 | [Camper-van](https://polyfork.dev/asset/camper-van-8d10e2) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 3,971 | [GLB](https://polyfork.dev/cdn/camper-van-8d10e2.glb) · [module](https://polyfork.dev/cdn/camper-van-8d10e2.mjs) |
 | [Campus Shuttle Bus](https://polyfork.dev/asset/campus-shuttle-bus-27dcaa) | [University](../kits/university-959b66.md) | 2,616 | [GLB](https://polyfork.dev/cdn/campus-shuttle-bus-27dcaa.glb) · [module](https://polyfork.dev/cdn/campus-shuttle-bus-27dcaa.mjs) |
 | [Capital Cruiser](https://polyfork.dev/asset/capital-cruiser-482162) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 4,320 | [GLB](https://polyfork.dev/cdn/capital-cruiser-482162.glb) · [module](https://polyfork.dev/cdn/capital-cruiser-482162.mjs) |
+| [Car Ferry](https://polyfork.dev/asset/car-ferry-dbee34) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 3,636 | [GLB](https://polyfork.dev/cdn/car-ferry-dbee34.glb) · [module](https://polyfork.dev/cdn/car-ferry-dbee34.mjs) |
 | [Cargo Forklift](https://polyfork.dev/asset/cargo-forklift-91f591) | [Airport](../kits/airport-43b137.md) | 2,546 | [GLB](https://polyfork.dev/cdn/cargo-forklift-91f591.glb) · [module](https://polyfork.dev/cdn/cargo-forklift-91f591.mjs) |
 | [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-b4377e) | [Airport](../kits/airport-43b137.md) | 5,151 | [GLB](https://polyfork.dev/cdn/cargo-freighter-b4377e.glb) · [module](https://polyfork.dev/cdn/cargo-freighter-b4377e.mjs) |
 | [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-d89fdc) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 4,310 | [GLB](https://polyfork.dev/cdn/cargo-freighter-d89fdc.glb) · [module](https://polyfork.dev/cdn/cargo-freighter-d89fdc.mjs) |
@@ -135,6 +136,7 @@
 | [Infantry Landing Craft](https://polyfork.dev/asset/infantry-landing-craft-3a45c5) |  | 1,814 | [GLB](https://polyfork.dev/cdn/infantry-landing-craft-3a45c5.glb) · [module](https://polyfork.dev/cdn/infantry-landing-craft-3a45c5.mjs) |
 | [Interceptor](https://polyfork.dev/asset/interceptor-9d2289) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 3,570 | [GLB](https://polyfork.dev/cdn/interceptor-9d2289.glb) · [module](https://polyfork.dev/cdn/interceptor-9d2289.mjs) |
 | [Jackpot Prize Convertible](https://polyfork.dev/asset/jackpot-prize-convertible-81bca8) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,448 | [GLB](https://polyfork.dev/cdn/jackpot-prize-convertible-81bca8.glb) · [module](https://polyfork.dev/cdn/jackpot-prize-convertible-81bca8.mjs) |
+| [Japanese Taxi](https://polyfork.dev/asset/japanese-taxi-2c83c4) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 3,410 | [GLB](https://polyfork.dev/cdn/japanese-taxi-2c83c4.glb) · [module](https://polyfork.dev/cdn/japanese-taxi-2c83c4.mjs) |
 | [Kago Palanquin](https://polyfork.dev/asset/kago-palanquin-f1b341) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 2,026 | [GLB](https://polyfork.dev/cdn/kago-palanquin-f1b341.glb) · [module](https://polyfork.dev/cdn/kago-palanquin-f1b341.mjs) |
 | [Kei Van](https://polyfork.dev/asset/kei-van-211ed5) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 2,070 | [GLB](https://polyfork.dev/cdn/kei-van-211ed5.glb) · [module](https://polyfork.dev/cdn/kei-van-211ed5.mjs) |
 | [Kid's BMX Bike](https://polyfork.dev/asset/kid-s-bmx-bike-cec43e) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 2,152 | [GLB](https://polyfork.dev/cdn/kid-s-bmx-bike-cec43e.glb) · [module](https://polyfork.dev/cdn/kid-s-bmx-bike-cec43e.mjs) |

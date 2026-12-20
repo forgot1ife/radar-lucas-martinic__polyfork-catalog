@@ -1,6 +1,6 @@
 # Animals
 
-381 free low-poly models. [All types](../README.md#browse-by-type)
+382 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -159,6 +159,7 @@
 | [Goblin assassin](https://polyfork.dev/asset/goblin-assassin-base) |  | 5,522 | [GLB](https://polyfork.dev/cdn/goblin-assassin-base.glb) · [module](https://polyfork.dev/cdn/goblin-assassin-base.mjs) |
 | [Goblin berserker](https://polyfork.dev/asset/goblin-berserker-base) |  | 6,334 | [GLB](https://polyfork.dev/cdn/goblin-berserker-base.glb) · [module](https://polyfork.dev/cdn/goblin-berserker-base.mjs) |
 | [Goblin mage](https://polyfork.dev/asset/goblin-mage-base) |  | 6,282 | [GLB](https://polyfork.dev/cdn/goblin-mage-base.glb) · [module](https://polyfork.dev/cdn/goblin-mage-base.mjs) |
+| [Grazing Cow](https://polyfork.dev/asset/grazing-cow-41e33e) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 3,179 | [GLB](https://polyfork.dev/cdn/grazing-cow-41e33e.glb) · [module](https://polyfork.dev/cdn/grazing-cow-41e33e.mjs) |
 | [Great Barracuda](https://polyfork.dev/asset/great-barracuda-8dd12b) | [Coral Reef](../kits/coral-reef-a7128a.md) | 2,918 | [GLB](https://polyfork.dev/cdn/great-barracuda-8dd12b.glb) · [module](https://polyfork.dev/cdn/great-barracuda-8dd12b.mjs) |
 | [Green aphid](https://polyfork.dev/asset/green-aphid-base) |  | 1,786 | [GLB](https://polyfork.dev/cdn/green-aphid-base.glb) · [module](https://polyfork.dev/cdn/green-aphid-base.mjs) |
 | [Green Chromis](https://polyfork.dev/asset/green-chromis-a38447) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 2,352 | [GLB](https://polyfork.dev/cdn/green-chromis-a38447.glb) · [module](https://polyfork.dev/cdn/green-chromis-a38447.mjs) |
