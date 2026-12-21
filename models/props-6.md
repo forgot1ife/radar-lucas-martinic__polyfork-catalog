@@ -1,11 +1,15 @@
 # Props
 
-2,593 free low-poly models. [All types](../README.md#browse-by-type)
+2,597 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Wayfinding Totem Sign](https://polyfork.dev/asset/wayfinding-totem-sign-dbb4be) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 452 | [GLB](https://polyfork.dev/cdn/wayfinding-totem-sign-dbb4be.glb) · [module](https://polyfork.dev/cdn/wayfinding-totem-sign-dbb4be.mjs) |
+| [Waypoint Beacon](https://polyfork.dev/asset/waypoint-beacon-23ba00) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 848 | [GLB](https://polyfork.dev/cdn/waypoint-beacon-23ba00.glb) · [module](https://polyfork.dev/cdn/waypoint-beacon-23ba00.mjs) |
+| [Weapon Rack](https://polyfork.dev/asset/weapon-rack-082d7f) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 630 | [GLB](https://polyfork.dev/cdn/weapon-rack-082d7f.glb) · [module](https://polyfork.dev/cdn/weapon-rack-082d7f.mjs) |
+| [Weapon Rack](https://polyfork.dev/asset/weapon-rack-962f74) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 731 | [GLB](https://polyfork.dev/cdn/weapon-rack-962f74.glb) · [module](https://polyfork.dev/cdn/weapon-rack-962f74.mjs) |
 | [Weapon Rack](https://polyfork.dev/asset/weapon-rack-eb5fe6) |  | 648 | [GLB](https://polyfork.dev/cdn/weapon-rack-eb5fe6.glb) · [module](https://polyfork.dev/cdn/weapon-rack-eb5fe6.mjs) |
 | [Weapon Scope](https://polyfork.dev/asset/weapon-scope-6b43b2) |  | 906 | [GLB](https://polyfork.dev/cdn/weapon-scope-6b43b2.glb) · [module](https://polyfork.dev/cdn/weapon-scope-6b43b2.mjs) |
 | [Weather Mast](https://polyfork.dev/asset/weather-mast-7d088f) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 502 | [GLB](https://polyfork.dev/cdn/weather-mast-7d088f.glb) · [module](https://polyfork.dev/cdn/weather-mast-7d088f.mjs) |
@@ -37,7 +41,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [Wildflower plant](https://polyfork.dev/asset/wildflower-plant-cf4279) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 516 | [GLB](https://polyfork.dev/cdn/wildflower-plant-cf4279.glb) · [module](https://polyfork.dev/cdn/wildflower-plant-cf4279.mjs) |
 | [Williamsonia](https://polyfork.dev/asset/williamsonia-7b0a4f) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 908 | [GLB](https://polyfork.dev/cdn/williamsonia-7b0a4f.glb) · [module](https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs) |
 | [Williamsoniella Flowering Shrub](https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 831 | [GLB](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.glb) · [module](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.mjs) |
-| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
+| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) |  | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
 | [Windblown Larch](https://polyfork.dev/asset/windblown-larch-abb99c) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 874 | [GLB](https://polyfork.dev/cdn/windblown-larch-abb99c.glb) · [module](https://polyfork.dev/cdn/windblown-larch-abb99c.mjs) |
 | [Windlass Well](https://polyfork.dev/asset/windlass-well-ebc2fb) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 914 | [GLB](https://polyfork.dev/cdn/windlass-well-ebc2fb.glb) · [module](https://polyfork.dev/cdn/windlass-well-ebc2fb.mjs) |
 | [Windmill Pump](https://polyfork.dev/asset/windmill-pump-2993a4) | [Frontier Town](../kits/frontier-town-a0085b.md) | 710 | [GLB](https://polyfork.dev/cdn/windmill-pump-2993a4.glb) · [module](https://polyfork.dev/cdn/windmill-pump-2993a4.mjs) |

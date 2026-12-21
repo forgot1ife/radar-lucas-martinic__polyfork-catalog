@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**4,318 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**4,332 free low-poly 3D models and 41 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -75,7 +75,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <td align="center" valign="top" width="33%"><a href="kits/christmas-village-fbc27a.md"><img src="covers/christmas-village-fbc27a.jpg" alt="Christmas Village low-poly 3D kit"><br><strong>Christmas Village</strong></a><br><sub>61 parts</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="kits/chrome-arcology-transit-kit-87a0e1.md"><img src="covers/chrome-arcology-transit-kit-87a0e1.jpg" alt="Chrome Arcology Transit kit low-poly 3D kit"><br><strong>Chrome Arcology Transit kit</strong></a><br><sub>58 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/chrome-arcology-transit-kit-87a0e1.md"><img src="covers/chrome-arcology-transit-kit-87a0e1.jpg" alt="Chrome Arcology Transit kit low-poly 3D kit"><br><strong>Chrome Arcology Transit kit</strong></a><br><sub>60 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/chronos-hearth-kit-4827fd.md"><img src="covers/chronos-hearth-kit-4827fd.jpg" alt="Chronos Hearth kit low-poly 3D kit"><br><strong>Chronos Hearth kit</strong></a><br><sub>61 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/clockwork-hand-adornments-kit-3aeccc.md"><img src="covers/clockwork-hand-adornments-kit-3aeccc.jpg" alt="Clockwork Hand Adornments kit low-poly 3D kit"><br><strong>Clockwork Hand Adornments kit</strong></a><br><sub>50 parts</sub></td>
 </tr>
@@ -122,7 +122,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/racing-cars-kit-660d53.md"><img src="covers/racing-cars-kit-660d53.jpg" alt="Retro Cars Kit low-poly 3D kit"><br><strong>Retro Cars Kit</strong></a><br><sub>29 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/skatepark-0922a9.md"><img src="covers/skatepark-0922a9.jpg" alt="Skatepark kit low-poly 3D kit"><br><strong>Skatepark kit</strong></a><br><sub>60 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/salvage-commons-d0be9f.md"><img src="covers/salvage-commons-d0be9f.jpg" alt="Sky Town low-poly 3D kit"><br><strong>Sky Town</strong></a><br><sub>61 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/salvage-commons-d0be9f.md"><img src="covers/salvage-commons-d0be9f.jpg" alt="Sky Town low-poly 3D kit"><br><strong>Sky Town</strong></a><br><sub>62 parts</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/space-base-kit-cf65de.md"><img src="covers/space-base-kit-cf65de.jpg" alt="Space Base Kit low-poly 3D kit"><br><strong>Space Base Kit</strong></a><br><sub>61 parts</sub></td>
@@ -138,10 +138,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 ### In production
 
 - [Ancient Egypt](kits/ancient-egypt-3a3a52.md), 70 parts so far
-- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 93 parts so far
+- [Contemporary Santiago de Chile](kits/contemporary-santiago-de-chile-b5eb99.md), 8 parts so far
+- [Contemporary Tokyo Downtown](kits/contemporary-tokyo-downtown-da1b75.md), 94 parts so far
 - [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 67 parts so far
 - [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 59 parts so far
-- [Generic World City and Countryside](kits/generic-world-city-and-8242ad.md), 77 parts so far
 - [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 73 parts so far
 - [Hotel Casino kit](kits/casino-3dd029.md), 122 parts so far
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 59 parts so far
@@ -163,10 +163,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 208 |
-| [Animals](models/animals.md) | 382 |
-| [Buildings](models/buildings.md) | 695 |
+| [Animals](models/animals.md) | 386 |
+| [Buildings](models/buildings.md) | 701 |
 | [Vehicles](models/vehicles.md) | 282 |
-| [Props](models/props.md) | 2,593 |
+| [Props](models/props.md) | 2,597 |
 | [Terrain](models/terrain.md) | 22 |
 | [Attachments](models/attachments.md) | 48 |
 | [Nano](models/nano.md) | 86 |
