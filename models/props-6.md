@@ -1,11 +1,23 @@
 # Props
 
-2,597 free low-poly models. [All types](../README.md#browse-by-type)
+2,609 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Water Trough](https://polyfork.dev/asset/water-trough-318ee1) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 670 | [GLB](https://polyfork.dev/cdn/water-trough-318ee1.glb) · [module](https://polyfork.dev/cdn/water-trough-318ee1.mjs) |
+| [Water Trough](https://polyfork.dev/asset/water-trough-df3ced) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 376 | [GLB](https://polyfork.dev/cdn/water-trough-df3ced.glb) · [module](https://polyfork.dev/cdn/water-trough-df3ced.mjs) |
+| [Watering Can](https://polyfork.dev/asset/watering-can-b22758) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 492 | [GLB](https://polyfork.dev/cdn/watering-can-b22758.glb) · [module](https://polyfork.dev/cdn/watering-can-b22758.mjs) |
+| [Waterskin](https://polyfork.dev/asset/waterskin-e2a8a2) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 710 | [GLB](https://polyfork.dev/cdn/waterskin-e2a8a2.glb) · [module](https://polyfork.dev/cdn/waterskin-e2a8a2.mjs) |
+| [Wattle Fence Run](https://polyfork.dev/asset/wattle-fence-run-703830) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 802 | [GLB](https://polyfork.dev/cdn/wattle-fence-run-703830.glb) · [module](https://polyfork.dev/cdn/wattle-fence-run-703830.mjs) |
+| [Wattle Panel Weaving Jig](https://polyfork.dev/asset/wattle-panel-weaving-jig-d1aa1c) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 754 | [GLB](https://polyfork.dev/cdn/wattle-panel-weaving-jig-d1aa1c.glb) · [module](https://polyfork.dev/cdn/wattle-panel-weaving-jig-d1aa1c.mjs) |
+| [Wave Cardboard Scratcher](https://polyfork.dev/asset/wave-cardboard-scratcher-cde820) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 810 | [GLB](https://polyfork.dev/cdn/wave-cardboard-scratcher-cde820.glb) · [module](https://polyfork.dev/cdn/wave-cardboard-scratcher-cde820.mjs) |
+| [Wavemaker Powerhead](https://polyfork.dev/asset/wavemaker-powerhead-fe0da2) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 674 | [GLB](https://polyfork.dev/cdn/wavemaker-powerhead-fe0da2.glb) · [module](https://polyfork.dev/cdn/wavemaker-powerhead-fe0da2.mjs) |
+| [Waybill Clipboard](https://polyfork.dev/asset/waybill-clipboard-05bd4a) | [Industrial Freight Yard](../kits/warehouse-and-logistics-activity-f7e79d.md) | 737 | [GLB](https://polyfork.dev/cdn/waybill-clipboard-05bd4a.glb) · [module](https://polyfork.dev/cdn/waybill-clipboard-05bd4a.mjs) |
+| [Wayfinder Post](https://polyfork.dev/asset/wayfinder-post-961fcd) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 668 | [GLB](https://polyfork.dev/cdn/wayfinder-post-961fcd.glb) · [module](https://polyfork.dev/cdn/wayfinder-post-961fcd.mjs) |
+| [Wayfinding Stripe Decal](https://polyfork.dev/asset/wayfinding-stripe-decal-017b76) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 108 | [GLB](https://polyfork.dev/cdn/wayfinding-stripe-decal-017b76.glb) · [module](https://polyfork.dev/cdn/wayfinding-stripe-decal-017b76.mjs) |
+| [Wayfinding Totem (Decal)](https://polyfork.dev/asset/wayfinding-totem-decal-d2f704) | [University](../kits/university-959b66.md) | 534 | [GLB](https://polyfork.dev/cdn/wayfinding-totem-decal-d2f704.glb) · [module](https://polyfork.dev/cdn/wayfinding-totem-decal-d2f704.mjs) |
 | [Wayfinding Totem Sign](https://polyfork.dev/asset/wayfinding-totem-sign-dbb4be) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 452 | [GLB](https://polyfork.dev/cdn/wayfinding-totem-sign-dbb4be.glb) · [module](https://polyfork.dev/cdn/wayfinding-totem-sign-dbb4be.mjs) |
 | [Waypoint Beacon](https://polyfork.dev/asset/waypoint-beacon-23ba00) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 848 | [GLB](https://polyfork.dev/cdn/waypoint-beacon-23ba00.glb) · [module](https://polyfork.dev/cdn/waypoint-beacon-23ba00.mjs) |
 | [Weapon Rack](https://polyfork.dev/asset/weapon-rack-082d7f) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 630 | [GLB](https://polyfork.dev/cdn/weapon-rack-082d7f.glb) · [module](https://polyfork.dev/cdn/weapon-rack-082d7f.mjs) |
@@ -41,7 +53,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [Wildflower plant](https://polyfork.dev/asset/wildflower-plant-cf4279) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 516 | [GLB](https://polyfork.dev/cdn/wildflower-plant-cf4279.glb) · [module](https://polyfork.dev/cdn/wildflower-plant-cf4279.mjs) |
 | [Williamsonia](https://polyfork.dev/asset/williamsonia-7b0a4f) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 908 | [GLB](https://polyfork.dev/cdn/williamsonia-7b0a4f.glb) · [module](https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs) |
 | [Williamsoniella Flowering Shrub](https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 831 | [GLB](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.glb) · [module](https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.mjs) |
-| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) |  | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
+| [Wind Turbine](https://polyfork.dev/asset/wind-turbine-0f2526) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 832 | [GLB](https://polyfork.dev/cdn/wind-turbine-0f2526.glb) · [module](https://polyfork.dev/cdn/wind-turbine-0f2526.mjs) |
 | [Windblown Larch](https://polyfork.dev/asset/windblown-larch-abb99c) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 874 | [GLB](https://polyfork.dev/cdn/windblown-larch-abb99c.glb) · [module](https://polyfork.dev/cdn/windblown-larch-abb99c.mjs) |
 | [Windlass Well](https://polyfork.dev/asset/windlass-well-ebc2fb) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 914 | [GLB](https://polyfork.dev/cdn/windlass-well-ebc2fb.glb) · [module](https://polyfork.dev/cdn/windlass-well-ebc2fb.mjs) |
 | [Windmill Pump](https://polyfork.dev/asset/windmill-pump-2993a4) | [Frontier Town](../kits/frontier-town-a0085b.md) | 710 | [GLB](https://polyfork.dev/cdn/windmill-pump-2993a4.glb) · [module](https://polyfork.dev/cdn/windmill-pump-2993a4.mjs) |
