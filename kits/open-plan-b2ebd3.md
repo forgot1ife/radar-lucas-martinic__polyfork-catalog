@@ -2,7 +2,7 @@
 
 <img src="../covers/open-plan-b2ebd3.jpg" width="480" alt="Open Plan low-poly 3D kit">
 
-In production, 63 parts so far. Every part below is already free to use.
+63 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/open-plan-b2ebd3) · [All kits](../README.md#kits)
 
@@ -95,7 +95,7 @@ In production, 63 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/towel-rail-81254f"><img src="https://polyfork.dev/files/towel-rail-81254f/renders/hero.png?v=1792458161" width="150" alt="Towel Rail"></a><br><a href="https://polyfork.dev/asset/towel-rail-81254f">Towel Rail</a><br><sub><a href="https://polyfork.dev/cdn/towel-rail-81254f.glb">GLB</a> · <a href="https://polyfork.dev/cdn/towel-rail-81254f.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/vanity-basin-unit-3becd9"><img src="https://polyfork.dev/files/vanity-basin-unit-3becd9/renders/hero.png?v=1792458224" width="150" alt="Vanity Basin Unit"></a><br><a href="https://polyfork.dev/asset/vanity-basin-unit-3becd9">Vanity Basin Unit</a><br><sub><a href="https://polyfork.dev/cdn/vanity-basin-unit-3becd9.glb">GLB</a> · <a href="https://polyfork.dev/cdn/vanity-basin-unit-3becd9.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/wall-cabinet-run-cc0425"><img src="https://polyfork.dev/files/wall-cabinet-run-cc0425/renders/hero.png?v=1792458237" width="150" alt="Wall Cabinet Run"></a><br><a href="https://polyfork.dev/asset/wall-cabinet-run-cc0425">Wall Cabinet Run</a><br><sub><a href="https://polyfork.dev/cdn/wall-cabinet-run-cc0425.glb">GLB</a> · <a href="https://polyfork.dev/cdn/wall-cabinet-run-cc0425.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/wardrobe-f3b2f2"><img src="https://polyfork.dev/files/wardrobe-f3b2f2/renders/hero.png?v=1792643485" width="150" alt="Wardrobe"></a><br><a href="https://polyfork.dev/asset/wardrobe-f3b2f2">Wardrobe</a><br><sub><a href="https://polyfork.dev/cdn/wardrobe-f3b2f2.glb">GLB</a> · <a href="https://polyfork.dev/cdn/wardrobe-f3b2f2.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/wardrobe-f3b2f2"><img src="https://polyfork.dev/files/wardrobe-f3b2f2/renders/hero.png?v=1797964859" width="150" alt="Wardrobe"></a><br><a href="https://polyfork.dev/asset/wardrobe-f3b2f2">Wardrobe</a><br><sub><a href="https://polyfork.dev/cdn/wardrobe-f3b2f2.glb">GLB</a> · <a href="https://polyfork.dev/cdn/wardrobe-f3b2f2.mjs">module</a></sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/wool-rug-ab2bd1"><img src="https://polyfork.dev/files/wool-rug-ab2bd1/renders/hero.png?v=1792458454" width="150" alt="Wool Rug"></a><br><a href="https://polyfork.dev/asset/wool-rug-ab2bd1">Wool Rug</a><br><sub><a href="https://polyfork.dev/cdn/wool-rug-ab2bd1.glb">GLB</a> · <a href="https://polyfork.dev/cdn/wool-rug-ab2bd1.mjs">module</a></sub></td>

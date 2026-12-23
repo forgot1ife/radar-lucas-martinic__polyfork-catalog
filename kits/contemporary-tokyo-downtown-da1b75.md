@@ -2,14 +2,14 @@
 
 <img src="../covers/contemporary-tokyo-downtown-da1b75.jpg" width="480" alt="Contemporary Tokyo Downtown low-poly 3D kit">
 
-In production, 94 parts so far. Every part below is already free to use.
+94 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-tokyo-downtown-da1b75) · [All kits](../README.md#kits)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/automatic-ticket-gate-run-972823"><img src="https://polyfork.dev/files/automatic-ticket-gate-run-972823/renders/hero.png?v=1796872839" width="150" alt="Automatic Ticket Gate Run"></a><br><a href="https://polyfork.dev/asset/automatic-ticket-gate-run-972823">Automatic Ticket Gate Run</a><br><sub><a href="https://polyfork.dev/cdn/automatic-ticket-gate-run-972823.glb">GLB</a> · <a href="https://polyfork.dev/cdn/automatic-ticket-gate-run-972823.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/avenue-road-tile-3cce24"><img src="https://polyfork.dev/files/avenue-road-tile-3cce24/renders/hero.png?v=1797831816" width="150" alt="Avenue Road Tile"></a><br><a href="https://polyfork.dev/asset/avenue-road-tile-3cce24">Avenue Road Tile</a><br><sub><a href="https://polyfork.dev/cdn/avenue-road-tile-3cce24.glb">GLB</a> · <a href="https://polyfork.dev/cdn/avenue-road-tile-3cce24.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/avenue-road-tile-3cce24"><img src="https://polyfork.dev/files/avenue-road-tile-3cce24/renders/hero.png?v=1797958855" width="150" alt="Avenue Road Tile"></a><br><a href="https://polyfork.dev/asset/avenue-road-tile-3cce24">Avenue Road Tile</a><br><sub><a href="https://polyfork.dev/cdn/avenue-road-tile-3cce24.glb">GLB</a> · <a href="https://polyfork.dev/cdn/avenue-road-tile-3cce24.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/avenue-street-light-b7000e"><img src="https://polyfork.dev/files/avenue-street-light-b7000e/renders/hero.png?v=1796872660" width="150" alt="Avenue Street Light"></a><br><a href="https://polyfork.dev/asset/avenue-street-light-b7000e">Avenue Street Light</a><br><sub><a href="https://polyfork.dev/cdn/avenue-street-light-b7000e.glb">GLB</a> · <a href="https://polyfork.dev/cdn/avenue-street-light-b7000e.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/azalea-hedge-planter-run-cb5c3c"><img src="https://polyfork.dev/files/azalea-hedge-planter-run-cb5c3c/renders/hero.png?v=1796873180" width="150" alt="Azalea Hedge Planter Run"></a><br><a href="https://polyfork.dev/asset/azalea-hedge-planter-run-cb5c3c">Azalea Hedge Planter Run</a><br><sub><a href="https://polyfork.dev/cdn/azalea-hedge-planter-run-cb5c3c.glb">GLB</a> · <a href="https://polyfork.dev/cdn/azalea-hedge-planter-run-cb5c3c.mjs">module</a></sub></td>
 </tr>

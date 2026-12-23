@@ -1,11 +1,13 @@
 # Buildings
 
-704 free low-poly models. [All types](../README.md#browse-by-type)
+706 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](buildings.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Rolled plate silo](https://polyfork.dev/asset/rolled-plate-silo-42304a) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 1,479 | [GLB](https://polyfork.dev/cdn/rolled-plate-silo-42304a.glb) · [module](https://polyfork.dev/cdn/rolled-plate-silo-42304a.mjs) |
+| [Rooftop Helipad Deck](https://polyfork.dev/asset/rooftop-helipad-deck-24e53c) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 2,226 | [GLB](https://polyfork.dev/cdn/rooftop-helipad-deck-24e53c.glb) · [module](https://polyfork.dev/cdn/rooftop-helipad-deck-24e53c.mjs) |
 | [Rooftop Terrace Parapet Run](https://polyfork.dev/asset/rooftop-terrace-parapet-run-0f173f) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 1,214 | [GLB](https://polyfork.dev/cdn/rooftop-terrace-parapet-run-0f173f.glb) · [module](https://polyfork.dev/cdn/rooftop-terrace-parapet-run-0f173f.mjs) |
 | [Rope Bridge Span](https://polyfork.dev/asset/rope-bridge-span-159f8c) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 1,540 | [GLB](https://polyfork.dev/cdn/rope-bridge-span-159f8c.glb) · [module](https://polyfork.dev/cdn/rope-bridge-span-159f8c.mjs) |
 | [Round Tholos](https://polyfork.dev/asset/round-tholos-c5c20e) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 3,374 | [GLB](https://polyfork.dev/cdn/round-tholos-c5c20e.glb) · [module](https://polyfork.dev/cdn/round-tholos-c5c20e.mjs) |
@@ -33,7 +35,7 @@ Page [1](buildings.md) **2**
 | [Shelled Townhouse](https://polyfork.dev/asset/shelled-townhouse-2483d1) |  | 1,398 | [GLB](https://polyfork.dev/cdn/shelled-townhouse-2483d1.glb) · [module](https://polyfork.dev/cdn/shelled-townhouse-2483d1.mjs) |
 | [Sheriff's Office and Jail](https://polyfork.dev/asset/sheriff-s-office-and-294314) | [Frontier Town](../kits/frontier-town-a0085b.md) | 1,715 | [GLB](https://polyfork.dev/cdn/sheriff-s-office-and-294314.glb) · [module](https://polyfork.dev/cdn/sheriff-s-office-and-294314.mjs) |
 | [Shibuya 109, Tokyo](https://polyfork.dev/asset/cylindrical-corner-fashion-tower-31d112) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 3,708 | [GLB](https://polyfork.dev/cdn/cylindrical-corner-fashion-tower-31d112.glb) · [module](https://polyfork.dev/cdn/cylindrical-corner-fashion-tower-31d112.mjs) |
-| [Shipwright Boat Shed](https://polyfork.dev/asset/shipwright-boat-shed-9cbbc1) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 1,274 | [GLB](https://polyfork.dev/cdn/shipwright-boat-shed-9cbbc1.glb) · [module](https://polyfork.dev/cdn/shipwright-boat-shed-9cbbc1.mjs) |
+| [Shipwright Boat Shed](https://polyfork.dev/asset/shipwright-boat-shed-9cbbc1) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 1,691 | [GLB](https://polyfork.dev/cdn/shipwright-boat-shed-9cbbc1.glb) · [module](https://polyfork.dev/cdn/shipwright-boat-shed-9cbbc1.mjs) |
 | [Shopfront House](https://polyfork.dev/asset/shopfront-house-43d94d) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 1,912 | [GLB](https://polyfork.dev/cdn/shopfront-house-43d94d.glb) · [module](https://polyfork.dev/cdn/shopfront-house-43d94d.mjs) |
 | [Showroom Stage Deck](https://polyfork.dev/asset/showroom-stage-deck-c250e2) | [Hotel Casino kit](../kits/casino-3dd029.md) | 1,146 | [GLB](https://polyfork.dev/cdn/showroom-stage-deck-c250e2.glb) · [module](https://polyfork.dev/cdn/showroom-stage-deck-c250e2.mjs) |
 | [Shuttle Hangar](https://polyfork.dev/asset/shuttle-hangar-8ff9a3) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 1,484 | [GLB](https://polyfork.dev/cdn/shuttle-hangar-8ff9a3.glb) · [module](https://polyfork.dev/cdn/shuttle-hangar-8ff9a3.mjs) |
