@@ -1,11 +1,25 @@
 # Props
 
-2,717 free low-poly models. [All types](../README.md#browse-by-type)
+2,733 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Trench Plate](https://polyfork.dev/asset/trench-plate-30c3a3) | [Construction Site](../kits/construction-site-9e40b0.md) | 476 | [GLB](https://polyfork.dev/cdn/trench-plate-30c3a3.glb) · [module](https://polyfork.dev/cdn/trench-plate-30c3a3.mjs) |
+| [Tri-Axle Double Decker Bus](https://polyfork.dev/asset/tri-axle-double-decker-f295b5) |  | 2,864 | [GLB](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.glb) · [module](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.mjs) |
+| [Triangle](https://polyfork.dev/asset/triangle-58e13c) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 440 | [GLB](https://polyfork.dev/cdn/triangle-58e13c.glb) · [module](https://polyfork.dev/cdn/triangle-58e13c.mjs) |
+| [Triangular Prism](https://polyfork.dev/asset/triangular-prism-400746) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 86 | [GLB](https://polyfork.dev/cdn/triangular-prism-400746.glb) · [module](https://polyfork.dev/cdn/triangular-prism-400746.mjs) |
+| [Trimmed Foundation Shrub](https://polyfork.dev/asset/trimmed-foundation-shrub-616ce0) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 518 | [GLB](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.glb) · [module](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.mjs) |
+| [Triple Feeding Trough](https://polyfork.dev/asset/triple-feeding-trough-17d037) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 832 | [GLB](https://polyfork.dev/cdn/triple-feeding-trough-17d037.glb) · [module](https://polyfork.dev/cdn/triple-feeding-trough-17d037.mjs) |
+| [Tripod Machine Gun](https://polyfork.dev/asset/tripod-machine-gun-80f906) |  | 558 | [GLB](https://polyfork.dev/cdn/tripod-machine-gun-80f906.glb) · [module](https://polyfork.dev/cdn/tripod-machine-gun-80f906.mjs) |
+| [Trombone](https://polyfork.dev/asset/trombone-f9069e) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 772 | [GLB](https://polyfork.dev/cdn/trombone-f9069e.glb) · [module](https://polyfork.dev/cdn/trombone-f9069e.mjs) |
+| [Trompo](https://polyfork.dev/asset/trompo-80e3a5) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 680 | [GLB](https://polyfork.dev/cdn/trompo-80e3a5.glb) · [module](https://polyfork.dev/cdn/trompo-80e3a5.mjs) |
+| [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 844 | [GLB](https://polyfork.dev/cdn/trophy-8b9bd5.glb) · [module](https://polyfork.dev/cdn/trophy-8b9bd5.mjs) |
+| [Trophy Cabinet](https://polyfork.dev/asset/trophy-cabinet-e963ac) |  | 671 | [GLB](https://polyfork.dev/cdn/trophy-cabinet-e963ac.glb) · [module](https://polyfork.dev/cdn/trophy-cabinet-e963ac.mjs) |
+| [Tropical Fern Bush](https://polyfork.dev/asset/tropical-fern-bush-c70147) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 655 | [GLB](https://polyfork.dev/cdn/tropical-fern-bush-c70147.glb) · [module](https://polyfork.dev/cdn/tropical-fern-bush-c70147.mjs) |
+| [Trumpet](https://polyfork.dev/asset/trumpet-349b2e) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 980 | [GLB](https://polyfork.dev/cdn/trumpet-349b2e.glb) · [module](https://polyfork.dev/cdn/trumpet-349b2e.mjs) |
+| [Tsukubai Stone Basin](https://polyfork.dev/asset/tsukubai-stone-basin-677586) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 644 | [GLB](https://polyfork.dev/cdn/tsukubai-stone-basin-677586.glb) · [module](https://polyfork.dev/cdn/tsukubai-stone-basin-677586.mjs) |
 | [Tuba](https://polyfork.dev/asset/tuba-a7b667) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 912 | [GLB](https://polyfork.dev/cdn/tuba-a7b667.glb) · [module](https://polyfork.dev/cdn/tuba-a7b667.mjs) |
 | [Tube Sponge](https://polyfork.dev/asset/tube-sponge-df576b) | [Coral Reef](../kits/coral-reef-a7128a.md) | 605 | [GLB](https://polyfork.dev/cdn/tube-sponge-df576b.glb) · [module](https://polyfork.dev/cdn/tube-sponge-df576b.mjs) |
 | [Tubular Bells](https://polyfork.dev/asset/tubular-bells-15a893) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 774 | [GLB](https://polyfork.dev/cdn/tubular-bells-15a893.glb) · [module](https://polyfork.dev/cdn/tubular-bells-15a893.mjs) |
@@ -95,6 +109,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [War Pick](https://polyfork.dev/asset/war-pick-4cd4eb) |  | 548 | [GLB](https://polyfork.dev/cdn/war-pick-4cd4eb.glb) · [module](https://polyfork.dev/cdn/war-pick-4cd4eb.mjs) |
 | [War Trophy](https://polyfork.dev/asset/war-trophy-ec1dba) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 1,340 | [GLB](https://polyfork.dev/cdn/war-trophy-ec1dba.glb) · [module](https://polyfork.dev/cdn/war-trophy-ec1dba.mjs) |
 | [Wardrobe](https://polyfork.dev/asset/wardrobe-f3b2f2) | [Open Plan](../kits/open-plan-b2ebd3.md) | 604 | [GLB](https://polyfork.dev/cdn/wardrobe-f3b2f2.glb) · [module](https://polyfork.dev/cdn/wardrobe-f3b2f2.mjs) |
+| [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 394 | [GLB](https://polyfork.dev/cdn/warehouse-ridge-lantern-042c4f.glb) · [module](https://polyfork.dev/cdn/warehouse-ridge-lantern-042c4f.mjs) |
 | [Wash Bottle Set](https://polyfork.dev/asset/wash-bottle-set-88f3aa) | [Research Lab](../kits/research-lab-9b9b5d.md) | 669 | [GLB](https://polyfork.dev/cdn/wash-bottle-set-88f3aa.glb) · [module](https://polyfork.dev/cdn/wash-bottle-set-88f3aa.mjs) |
 | [Washing line](https://polyfork.dev/asset/washing-line-06b44e) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 776 | [GLB](https://polyfork.dev/cdn/washing-line-06b44e.glb) · [module](https://polyfork.dev/cdn/washing-line-06b44e.mjs) |
 | [Waste Bin](https://polyfork.dev/asset/waste-bin-sharps-bca988) | [Research Lab](../kits/research-lab-9b9b5d.md) | 556 | [GLB](https://polyfork.dev/cdn/waste-bin-sharps-bca988.glb) · [module](https://polyfork.dev/cdn/waste-bin-sharps-bca988.mjs) |
@@ -135,6 +150,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [Weathervane](https://polyfork.dev/asset/weathervane-4b2013) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 744 | [GLB](https://polyfork.dev/cdn/weathervane-4b2013.glb) · [module](https://polyfork.dev/cdn/weathervane-4b2013.mjs) |
 | [Weeping Stone Angel](https://polyfork.dev/asset/weeping-stone-angel-644ce3) | [Halloween Night](../kits/halloween-night-46ade4.md) | 834 | [GLB](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.glb) · [module](https://polyfork.dev/cdn/weeping-stone-angel-644ce3.mjs) |
 | [Weeping Willow](https://polyfork.dev/asset/weeping-willow-55e38c) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 1,927 | [GLB](https://polyfork.dev/cdn/weeping-willow-55e38c.glb) · [module](https://polyfork.dev/cdn/weeping-willow-55e38c.mjs) |
+| [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,440 | [GLB](https://polyfork.dev/cdn/weeping-willow-tree-86ff7e.glb) · [module](https://polyfork.dev/cdn/weeping-willow-tree-86ff7e.mjs) |
 | [Welcome Week Tent Stall](https://polyfork.dev/asset/welcome-week-tent-stall-c27020) | [University](../kits/university-959b66.md) | 774 | [GLB](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.glb) · [module](https://polyfork.dev/cdn/welcome-week-tent-stall-c27020.mjs) |
 | [Western Dirt Street Tile](https://polyfork.dev/asset/western-dirt-street-tile-08aef5) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 522 | [GLB](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.glb) · [module](https://polyfork.dev/cdn/western-dirt-street-tile-08aef5.mjs) |
 | [Wet Floor Sign](https://polyfork.dev/asset/wet-floor-sign-d39967) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 504 | [GLB](https://polyfork.dev/cdn/wet-floor-sign-d39967.glb) · [module](https://polyfork.dev/cdn/wet-floor-sign-d39967.mjs) |

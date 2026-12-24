@@ -1,11 +1,15 @@
 # Props
 
-2,717 free low-poly models. [All types](../README.md#browse-by-type)
+2,733 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Gorgonian Sea Fan](https://polyfork.dev/asset/gorgonian-sea-fan-aa3c45) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 745 | [GLB](https://polyfork.dev/cdn/gorgonian-sea-fan-aa3c45.glb) · [module](https://polyfork.dev/cdn/gorgonian-sea-fan-aa3c45.mjs) |
+| [Graffiti Wall Decal](https://polyfork.dev/asset/graffiti-wall-decal-97ff22) | [Skatepark kit](../kits/skatepark-0922a9.md) | 920 | [GLB](https://polyfork.dev/cdn/graffiti-wall-decal-97ff22.glb) · [module](https://polyfork.dev/cdn/graffiti-wall-decal-97ff22.mjs) |
+| [Grain Sack](https://polyfork.dev/asset/grain-sack-401d96) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 448 | [GLB](https://polyfork.dev/cdn/grain-sack-401d96.glb) · [module](https://polyfork.dev/cdn/grain-sack-401d96.mjs) |
+| [Grain Sheaf Stook](https://polyfork.dev/asset/grain-sheaf-stack-808486) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 1,014 | [GLB](https://polyfork.dev/cdn/grain-sheaf-stack-808486.glb) · [module](https://polyfork.dev/cdn/grain-sheaf-stack-808486.mjs) |
 | [Grand Curved Staircase](https://polyfork.dev/asset/grand-curved-staircase-b52b2b) | [Hollywood Backlot 1960s-70s](../kits/hollywood-golden-age-backlot-5cd700.md) | 1,156 | [GLB](https://polyfork.dev/cdn/grand-curved-staircase-b52b2b.glb) · [module](https://polyfork.dev/cdn/grand-curved-staircase-b52b2b.mjs) |
 | [Granite Kerb Run](https://polyfork.dev/asset/granite-kerb-run-562e95) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 426 | [GLB](https://polyfork.dev/cdn/granite-kerb-run-562e95.glb) · [module](https://polyfork.dev/cdn/granite-kerb-run-562e95.mjs) |
 | [Granite Plaza Bench](https://polyfork.dev/asset/granite-plaza-bench-bd4b97) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 406 | [GLB](https://polyfork.dev/cdn/granite-plaza-bench-bd4b97.glb) · [module](https://polyfork.dev/cdn/granite-plaza-bench-bd4b97.mjs) |
@@ -410,7 +414,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Medicine Cabinet](https://polyfork.dev/asset/medicine-cabinet-a9f13d) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 478 | [GLB](https://polyfork.dev/cdn/medicine-cabinet-a9f13d.glb) · [module](https://polyfork.dev/cdn/medicine-cabinet-a9f13d.mjs) |
 | [Medium Asteroid](https://polyfork.dev/asset/medium-asteroid-ba674f) | [Spaceship Wars Kit](../kits/spaceship-wars-kit-234642.md) | 536 | [GLB](https://polyfork.dev/cdn/medium-asteroid-ba674f.glb) · [module](https://polyfork.dev/cdn/medium-asteroid-ba674f.mjs) |
 | [Medium Rock](https://polyfork.dev/asset/medium-rock-e08405) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 374 | [GLB](https://polyfork.dev/cdn/medium-rock-e08405.glb) · [module](https://polyfork.dev/cdn/medium-rock-e08405.mjs) |
-| [Meeting Chair](https://polyfork.dev/asset/meeting-chair-731ce0) | [Office](../kits/office-794453.md) | 464 | [GLB](https://polyfork.dev/cdn/meeting-chair-731ce0.glb) · [module](https://polyfork.dev/cdn/meeting-chair-731ce0.mjs) |
+| [Meeting Chair](https://polyfork.dev/asset/meeting-chair-731ce0) | [Office](../kits/office-794453.md) | 674 | [GLB](https://polyfork.dev/cdn/meeting-chair-731ce0.glb) · [module](https://polyfork.dev/cdn/meeting-chair-731ce0.mjs) |
 | [Meeting Room Display](https://polyfork.dev/asset/meeting-room-display-fddfc3) | [Office](../kits/office-794453.md) | 656 | [GLB](https://polyfork.dev/cdn/meeting-room-display-fddfc3.glb) · [module](https://polyfork.dev/cdn/meeting-room-display-fddfc3.mjs) |
 | [Melon Cart](https://polyfork.dev/asset/melon-cart-75f0cc) | [Mediterranean Island Village](../kits/mediterranean-island-village-4ac936.md) | 942 | [GLB](https://polyfork.dev/cdn/melon-cart-75f0cc.glb) · [module](https://polyfork.dev/cdn/melon-cart-75f0cc.mjs) |
 | [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 740 | [GLB](https://polyfork.dev/cdn/mended-heart-0eeacc.glb) · [module](https://polyfork.dev/cdn/mended-heart-0eeacc.mjs) |
@@ -498,12 +502,8 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Netted Tree Bundle](https://polyfork.dev/asset/netted-tree-bundle-1bd759) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 598 | [GLB](https://polyfork.dev/cdn/netted-tree-bundle-1bd759.glb) · [module](https://polyfork.dev/cdn/netted-tree-bundle-1bd759.mjs) |
 | [Neutral Mask](https://polyfork.dev/asset/neutral-mask-3baec9) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 770 | [GLB](https://polyfork.dev/cdn/neutral-mask-3baec9.glb) · [module](https://polyfork.dev/cdn/neutral-mask-3baec9.mjs) |
 | [Newspaper Box](https://polyfork.dev/asset/newspaper-box-3f2c0e) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 474 | [GLB](https://polyfork.dev/cdn/newspaper-box-3f2c0e.glb) · [module](https://polyfork.dev/cdn/newspaper-box-3f2c0e.mjs) |
+| [Nile Field Tile](https://polyfork.dev/asset/nile-field-tile-f9bea7) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,290 | [GLB](https://polyfork.dev/cdn/nile-field-tile-f9bea7.glb) · [module](https://polyfork.dev/cdn/nile-field-tile-f9bea7.mjs) |
 | [Nobori Banner](https://polyfork.dev/asset/nobori-banner-ae4d88) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 582 | [GLB](https://polyfork.dev/cdn/nobori-banner-ae4d88.glb) · [module](https://polyfork.dev/cdn/nobori-banner-ae4d88.mjs) |
 | [Nopal](https://polyfork.dev/asset/nopal-797b9a) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 666 | [GLB](https://polyfork.dev/cdn/nopal-797b9a.glb) · [module](https://polyfork.dev/cdn/nopal-797b9a.mjs) |
 | [Noren Curtain](https://polyfork.dev/asset/noren-curtain-7b9e53) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 448 | [GLB](https://polyfork.dev/cdn/noren-curtain-7b9e53.glb) · [module](https://polyfork.dev/cdn/noren-curtain-7b9e53.mjs) |
-| [North Pole Lane Tile](https://polyfork.dev/asset/north-pole-lane-tile-f60767) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 636 | [GLB](https://polyfork.dev/cdn/north-pole-lane-tile-f60767.glb) · [module](https://polyfork.dev/cdn/north-pole-lane-tile-f60767.mjs) |
-| [North Pole Sign Post](https://polyfork.dev/asset/north-pole-sign-post-a91f4d) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 808 | [GLB](https://polyfork.dev/cdn/north-pole-sign-post-a91f4d.glb) · [module](https://polyfork.dev/cdn/north-pole-sign-post-a91f4d.mjs) |
-| [North Pole Treat Table](https://polyfork.dev/asset/north-pole-treat-table-91a6e4) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 730 | [GLB](https://polyfork.dev/cdn/north-pole-treat-table-91a6e4.glb) · [module](https://polyfork.dev/cdn/north-pole-treat-table-91a6e4.mjs) |
-| [Noticeboard Wall Run](https://polyfork.dev/asset/noticeboard-wall-run-1f7ea8) | [University](../kits/university-959b66.md) | 468 | [GLB](https://polyfork.dev/cdn/noticeboard-wall-run-1f7ea8.glb) · [module](https://polyfork.dev/cdn/noticeboard-wall-run-1f7ea8.mjs) |
-| [Notification Badge](https://polyfork.dev/asset/notification-badge-001f0e) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 804 | [GLB](https://polyfork.dev/cdn/notification-badge-001f0e.glb) · [module](https://polyfork.dev/cdn/notification-badge-001f0e.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md)

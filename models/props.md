@@ -1,6 +1,6 @@
 # Props
 
-2,717 free low-poly models. [All types](../README.md#browse-by-type)
+2,733 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
@@ -105,6 +105,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Athletics Hurdle](https://polyfork.dev/asset/athletics-hurdle-164f6f) | [Stadium](../kits/stadium-5db167.md) | 468 | [GLB](https://polyfork.dev/cdn/athletics-hurdle-164f6f.glb) · [module](https://polyfork.dev/cdn/athletics-hurdle-164f6f.mjs) |
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 988 | [GLB](https://polyfork.dev/cdn/atlantean-market-stall-402081.glb) · [module](https://polyfork.dev/cdn/atlantean-market-stall-402081.mjs) |
 | [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 954 | [GLB](https://polyfork.dev/cdn/atlantean-plaza-paving-tile-5bb2c5.glb) · [module](https://polyfork.dev/cdn/atlantean-plaza-paving-tile-5bb2c5.mjs) |
+| [Atlantean Stone Anchor](https://polyfork.dev/asset/atlantean-stone-anchor-03aeb6) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 961 | [GLB](https://polyfork.dev/cdn/atlantean-stone-anchor-03aeb6.glb) · [module](https://polyfork.dev/cdn/atlantean-stone-anchor-03aeb6.mjs) |
 | [ATM Terminal](https://polyfork.dev/asset/atm-terminal-3b84f5) |  | 726 | [GLB](https://polyfork.dev/cdn/atm-terminal-3b84f5.glb) · [module](https://polyfork.dev/cdn/atm-terminal-3b84f5.mjs) |
 | [Autoclave](https://polyfork.dev/asset/autoclave-d34434) | [Research Lab](../kits/research-lab-9b9b5d.md) | 658 | [GLB](https://polyfork.dev/cdn/autoclave-d34434.glb) · [module](https://polyfork.dev/cdn/autoclave-d34434.mjs) |
 | [Automatic Card Shuffler](https://polyfork.dev/asset/automatic-card-shuffler-441610) | [Hotel Casino kit](../kits/casino-3dd029.md) | 471 | [GLB](https://polyfork.dev/cdn/automatic-card-shuffler-441610.glb) · [module](https://polyfork.dev/cdn/automatic-card-shuffler-441610.mjs) |
@@ -205,6 +206,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Benchtop pH Meter](https://polyfork.dev/asset/benchtop-ph-meter-cf8b26) | [Research Lab](../kits/research-lab-9b9b5d.md) | 602 | [GLB](https://polyfork.dev/cdn/benchtop-ph-meter-cf8b26.glb) · [module](https://polyfork.dev/cdn/benchtop-ph-meter-cf8b26.mjs) |
 | [Berry Bush](https://polyfork.dev/asset/berry-bush-ee4812) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 720 | [GLB](https://polyfork.dev/cdn/berry-bush-ee4812.glb) · [module](https://polyfork.dev/cdn/berry-bush-ee4812.mjs) |
 | [Beverage Crate](https://polyfork.dev/asset/beverage-crate-c195c9) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 580 | [GLB](https://polyfork.dev/cdn/beverage-crate-c195c9.glb) · [module](https://polyfork.dev/cdn/beverage-crate-c195c9.mjs) |
+| [Bicentennial Ceremonial Flag Mast](https://polyfork.dev/asset/bicentennial-ceremonial-flag-mast-2482a9) | [Contemporary Santiago de Chile](../kits/contemporary-santiago-de-chile-b5eb99.md) | 1,020 | [GLB](https://polyfork.dev/cdn/bicentennial-ceremonial-flag-mast-2482a9.glb) · [module](https://polyfork.dev/cdn/bicentennial-ceremonial-flag-mast-2482a9.mjs) |
 | [Bicycle Parking Rack](https://polyfork.dev/asset/bicycle-parking-rack-282058) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 460 | [GLB](https://polyfork.dev/cdn/bicycle-parking-rack-282058.glb) · [module](https://polyfork.dev/cdn/bicycle-parking-rack-282058.mjs) |
 | [Big Six Money Wheel](https://polyfork.dev/asset/big-six-money-wheel-0f7174) | [Hotel Casino kit](../kits/casino-3dd029.md) | 877 | [GLB](https://polyfork.dev/cdn/big-six-money-wheel-0f7174.glb) · [module](https://polyfork.dev/cdn/big-six-money-wheel-0f7174.mjs) |
 | [Big Wrapped Present](https://polyfork.dev/asset/big-wrapped-present-57b639) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 848 | [GLB](https://polyfork.dev/cdn/big-wrapped-present-57b639.glb) · [module](https://polyfork.dev/cdn/big-wrapped-present-57b639.mjs) |
@@ -504,6 +506,4 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Cobra-Head Street Light](https://polyfork.dev/asset/cobra-head-street-light-3e25b8) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 464 | [GLB](https://polyfork.dev/cdn/cobra-head-street-light-3e25b8.glb) · [module](https://polyfork.dev/cdn/cobra-head-street-light-3e25b8.mjs) |
 | [Cobweb Drape](https://polyfork.dev/asset/cobweb-drape-f65d43) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 606 | [GLB](https://polyfork.dev/cdn/cobweb-drape-f65d43.glb) · [module](https://polyfork.dev/cdn/cobweb-drape-f65d43.mjs) |
 | [Coffee Cup](https://polyfork.dev/asset/coffee-cup-90be67) |  | 300 | [GLB](https://polyfork.dev/cdn/coffee-cup-90be67.glb) · [module](https://polyfork.dev/cdn/coffee-cup-90be67.mjs) |
-| [Coffee Grinder](https://polyfork.dev/asset/coffee-grinder-6f962a) | [Modern Restaurant Cafe kit](../kits/modern-restaurant-cafe-01ea4c.md) | 492 | [GLB](https://polyfork.dev/cdn/coffee-grinder-6f962a.glb) · [module](https://polyfork.dev/cdn/coffee-grinder-6f962a.mjs) |
-| [Coffee Lab](https://polyfork.dev/asset/coffee-lab-97e9a4) |  | 8,675 | [GLB](https://polyfork.dev/cdn/coffee-lab-97e9a4.glb) · [module](https://polyfork.dev/cdn/coffee-lab-97e9a4.mjs) |
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
