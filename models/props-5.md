@@ -1,11 +1,20 @@
 # Props
 
-2,733 free low-poly models. [All types](../README.md#browse-by-type)
+2,744 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Saguaro Cactus](https://polyfork.dev/asset/saguaro-cactus-6b27eb) | [Frontier Town](../kits/frontier-town-a0085b.md) | 525 | [GLB](https://polyfork.dev/cdn/saguaro-cactus-6b27eb.glb) · [module](https://polyfork.dev/cdn/saguaro-cactus-6b27eb.mjs) |
+| [Saguaro Cactus](https://polyfork.dev/asset/saguaro-cactus-8b588d) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 720 | [GLB](https://polyfork.dev/cdn/saguaro-cactus-8b588d.glb) · [module](https://polyfork.dev/cdn/saguaro-cactus-8b588d.mjs) |
+| [Sailboat](https://polyfork.dev/asset/sailboat-3ee283) |  | 918 | [GLB](https://polyfork.dev/cdn/sailboat-3ee283.glb) · [module](https://polyfork.dev/cdn/sailboat-3ee283.mjs) |
+| [Saloon Upright Piano](https://polyfork.dev/asset/saloon-upright-piano-4b9c64) | [Frontier Town](../kits/frontier-town-a0085b.md) | 662 | [GLB](https://polyfork.dev/cdn/saloon-upright-piano-4b9c64.glb) · [module](https://polyfork.dev/cdn/saloon-upright-piano-4b9c64.mjs) |
+| [Salvage crate](https://polyfork.dev/asset/salvage-crate-3a7e1d) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 694 | [GLB](https://polyfork.dev/cdn/salvage-crate-3a7e1d.glb) · [module](https://polyfork.dev/cdn/salvage-crate-3a7e1d.mjs) |
+| [Salvage fence gate](https://polyfork.dev/asset/salvage-fence-gate-42350a) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 720 | [GLB](https://polyfork.dev/cdn/salvage-fence-gate-42350a.glb) · [module](https://polyfork.dev/cdn/salvage-fence-gate-42350a.mjs) |
+| [Salvage fence run](https://polyfork.dev/asset/salvage-fence-run-e9538a) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 690 | [GLB](https://polyfork.dev/cdn/salvage-fence-run-e9538a.glb) · [module](https://polyfork.dev/cdn/salvage-fence-run-e9538a.mjs) |
+| [Salvage scarecrow](https://polyfork.dev/asset/salvage-scarecrow-eec74d) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 706 | [GLB](https://polyfork.dev/cdn/salvage-scarecrow-eec74d.glb) · [module](https://polyfork.dev/cdn/salvage-scarecrow-eec74d.mjs) |
+| [Salvaged Machine Hull Section](https://polyfork.dev/asset/salvaged-machine-hull-section-e18dc6) | [Chronos Hearth kit](../kits/chronos-hearth-kit-4827fd.md) | 784 | [GLB](https://polyfork.dev/cdn/salvaged-machine-hull-section-e18dc6.glb) · [module](https://polyfork.dev/cdn/salvaged-machine-hull-section-e18dc6.mjs) |
 | [Sample Container](https://polyfork.dev/asset/sample-container-c5dc43) |  | 272 | [GLB](https://polyfork.dev/cdn/sample-container-c5dc43.glb) · [module](https://polyfork.dev/cdn/sample-container-c5dc43.mjs) |
 | [Sample Tube Rack](https://polyfork.dev/asset/sample-tube-rack-3a32bd) | [Research Lab](../kits/research-lab-9b9b5d.md) | 638 | [GLB](https://polyfork.dev/cdn/sample-tube-rack-3a32bd.glb) · [module](https://polyfork.dev/cdn/sample-tube-rack-3a32bd.mjs) |
 | [Samurai Naginata](https://polyfork.dev/asset/samurai-naginata-279a42) |  | 642 | [GLB](https://polyfork.dev/cdn/samurai-naginata-279a42.glb) · [module](https://polyfork.dev/cdn/samurai-naginata-279a42.mjs) |
@@ -149,6 +158,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Slab Path Stone](https://polyfork.dev/asset/slab-path-stone-e526f7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 76 | [GLB](https://polyfork.dev/cdn/slab-path-stone-e526f7.glb) · [module](https://polyfork.dev/cdn/slab-path-stone-e526f7.mjs) |
 | [Slalom Gate](https://polyfork.dev/asset/slalom-gate-7f4875) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 616 | [GLB](https://polyfork.dev/cdn/slalom-gate-7f4875.glb) · [module](https://polyfork.dev/cdn/slalom-gate-7f4875.mjs) |
 | [Slate Flake Path Stone](https://polyfork.dev/asset/slate-flake-path-stone-514513) | [Insect World kit](../kits/insect-world-e44b9f.md) | 108 | [GLB](https://polyfork.dev/cdn/slate-flake-path-stone-514513.glb) · [module](https://polyfork.dev/cdn/slate-flake-path-stone-514513.mjs) |
+| [Slate Stepping Slab](https://polyfork.dev/asset/slate-stepping-slab-3b86d7) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 320 | [GLB](https://polyfork.dev/cdn/slate-stepping-slab-3b86d7.glb) · [module](https://polyfork.dev/cdn/slate-stepping-slab-3b86d7.mjs) |
 | [Slatted Park Bench](https://polyfork.dev/asset/slatted-park-bench-24b90b) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 672 | [GLB](https://polyfork.dev/cdn/slatted-park-bench-24b90b.glb) · [module](https://polyfork.dev/cdn/slatted-park-bench-24b90b.mjs) |
 | [Sleeper Stack](https://polyfork.dev/asset/sleeper-stack-67628e) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 760 | [GLB](https://polyfork.dev/cdn/sleeper-stack-67628e.glb) · [module](https://polyfork.dev/cdn/sleeper-stack-67628e.mjs) |
 | [Sleeping Bag](https://polyfork.dev/asset/sleeping-bag-730d7d) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 796 | [GLB](https://polyfork.dev/cdn/sleeping-bag-730d7d.glb) · [module](https://polyfork.dev/cdn/sleeping-bag-730d7d.mjs) |
@@ -168,7 +178,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Small Rock](https://polyfork.dev/asset/small-rock-d43710) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 80 | [GLB](https://polyfork.dev/cdn/small-rock-d43710.glb) · [module](https://polyfork.dev/cdn/small-rock-d43710.mjs) |
 | [Small Rock](https://polyfork.dev/asset/small-rock-db33a7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 202 | [GLB](https://polyfork.dev/cdn/small-rock-db33a7.glb) · [module](https://polyfork.dev/cdn/small-rock-db33a7.mjs) |
 | [Small Server Rack](https://polyfork.dev/asset/small-server-rack-8ae0a4) | [Office](../kits/office-794453.md) | 708 | [GLB](https://polyfork.dev/cdn/small-server-rack-8ae0a4.glb) · [module](https://polyfork.dev/cdn/small-server-rack-8ae0a4.mjs) |
-| [Smartphone](https://polyfork.dev/asset/smartphone-5f05e5) |  | 102 | [GLB](https://polyfork.dev/cdn/smartphone-5f05e5.glb) · [module](https://polyfork.dev/cdn/smartphone-5f05e5.mjs) |
+| [Smartphone](https://polyfork.dev/asset/smartphone-5f05e5) |  | 790 | [GLB](https://polyfork.dev/cdn/smartphone-5f05e5.glb) · [module](https://polyfork.dev/cdn/smartphone-5f05e5.mjs) |
 | [Smelting Crucible](https://polyfork.dev/asset/smelting-crucible-94d1dc) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 636 | [GLB](https://polyfork.dev/cdn/smelting-crucible-94d1dc.glb) · [module](https://polyfork.dev/cdn/smelting-crucible-94d1dc.mjs) |
 | [Smiling Mask](https://polyfork.dev/asset/smiling-mask-b91e39) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 678 | [GLB](https://polyfork.dev/cdn/smiling-mask-b91e39.glb) · [module](https://polyfork.dev/cdn/smiling-mask-b91e39.mjs) |
 | [Smoke Bomb](https://polyfork.dev/asset/smoke-bomb-d0322b) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 676 | [GLB](https://polyfork.dev/cdn/smoke-bomb-d0322b.glb) · [module](https://polyfork.dev/cdn/smoke-bomb-d0322b.mjs) |
@@ -496,14 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Treasure Chest](https://polyfork.dev/asset/legendary-chest-4abed4) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 964 | [GLB](https://polyfork.dev/cdn/legendary-chest-4abed4.glb) · [module](https://polyfork.dev/cdn/legendary-chest-4abed4.mjs) |
 | [Treasure chest](https://polyfork.dev/asset/treasure-chest-373a2e) |  | 732 | [GLB](https://polyfork.dev/cdn/treasure-chest-373a2e.glb) · [module](https://polyfork.dev/cdn/treasure-chest-373a2e.mjs) |
 | [Treasure Chest](https://polyfork.dev/asset/treasure-chest-58da92) |  | 120 | [GLB](https://polyfork.dev/cdn/treasure-chest-58da92.glb) · [module](https://polyfork.dev/cdn/treasure-chest-58da92.mjs) |
-| [Treasure Chest](https://polyfork.dev/asset/treasure-chest-c2ac4f) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 562 | [GLB](https://polyfork.dev/cdn/treasure-chest-c2ac4f.glb) · [module](https://polyfork.dev/cdn/treasure-chest-c2ac4f.mjs) |
-| [Treat Jar](https://polyfork.dev/asset/treat-jar-49b8c4) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 974 | [GLB](https://polyfork.dev/cdn/treat-jar-49b8c4.glb) · [module](https://polyfork.dev/cdn/treat-jar-49b8c4.mjs) |
-| [Tree Fern](https://polyfork.dev/asset/tree-fern-78320e) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 794 | [GLB](https://polyfork.dev/cdn/tree-fern-78320e.glb) · [module](https://polyfork.dev/cdn/tree-fern-78320e.mjs) |
-| [Tree in Pit Grate](https://polyfork.dev/asset/tree-in-pit-grate-ea8010) | [University](../kits/university-959b66.md) | 736 | [GLB](https://polyfork.dev/cdn/tree-in-pit-grate-ea8010.glb) · [module](https://polyfork.dev/cdn/tree-in-pit-grate-ea8010.mjs) |
-| [Tree Lot Stand](https://polyfork.dev/asset/tree-lot-stand-89557d) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 887 | [GLB](https://polyfork.dev/cdn/tree-lot-stand-89557d.glb) · [module](https://polyfork.dev/cdn/tree-lot-stand-89557d.mjs) |
-| [Tree Netting Baler](https://polyfork.dev/asset/tree-netting-baler-353d66) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 778 | [GLB](https://polyfork.dev/cdn/tree-netting-baler-353d66.glb) · [module](https://polyfork.dev/cdn/tree-netting-baler-353d66.mjs) |
-| [Tree Stump](https://polyfork.dev/asset/tree-stump-00f3bf) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 460 | [GLB](https://polyfork.dev/cdn/tree-stump-00f3bf.glb) · [module](https://polyfork.dev/cdn/tree-stump-00f3bf.mjs) |
-| [Tree Stump](https://polyfork.dev/asset/tree-stump-8c0513) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 524 | [GLB](https://polyfork.dev/cdn/tree-stump-8c0513.glb) · [module](https://polyfork.dev/cdn/tree-stump-8c0513.mjs) |
-| [Tree Stump](https://polyfork.dev/asset/tree-stump-ec3f48) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 505 | [GLB](https://polyfork.dev/cdn/tree-stump-ec3f48.glb) · [module](https://polyfork.dev/cdn/tree-stump-ec3f48.mjs) |
-| [Trekking Pole](https://polyfork.dev/asset/trekking-pole-253853) |  | 250 | [GLB](https://polyfork.dev/cdn/trekking-pole-253853.glb) · [module](https://polyfork.dev/cdn/trekking-pole-253853.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md)

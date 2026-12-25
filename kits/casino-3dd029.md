@@ -1,12 +1,12 @@
 # Hotel Casino kit
 
-In production, 122 parts so far. Every part below is already free to use.
+122 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/casino-3dd029) · [All kits](../README.md#kits)
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/arriving-hotel-guest-b03353"><img src="https://polyfork.dev/files/arriving-hotel-guest-b03353/renders/hero.png?v=1792416380" width="150" alt="Arriving Hotel Guest"></a><br><a href="https://polyfork.dev/asset/arriving-hotel-guest-b03353">Arriving Hotel Guest</a><br><sub><a href="https://polyfork.dev/cdn/arriving-hotel-guest-b03353.glb">GLB</a> · <a href="https://polyfork.dev/cdn/arriving-hotel-guest-b03353.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/arriving-hotel-guest-b03353"><img src="https://polyfork.dev/files/arriving-hotel-guest-b03353/renders/hero.png?v=1798170645" width="150" alt="Arriving Hotel Guest"></a><br><a href="https://polyfork.dev/asset/arriving-hotel-guest-b03353">Arriving Hotel Guest</a><br><sub><a href="https://polyfork.dev/cdn/arriving-hotel-guest-b03353.glb">GLB</a> · <a href="https://polyfork.dev/cdn/arriving-hotel-guest-b03353.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/automatic-card-shuffler-441610"><img src="https://polyfork.dev/files/automatic-card-shuffler-441610/renders/hero.png?v=1792478095" width="150" alt="Automatic Card Shuffler"></a><br><a href="https://polyfork.dev/asset/automatic-card-shuffler-441610">Automatic Card Shuffler</a><br><sub><a href="https://polyfork.dev/cdn/automatic-card-shuffler-441610.glb">GLB</a> · <a href="https://polyfork.dev/cdn/automatic-card-shuffler-441610.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/baccarat-table-8b4183"><img src="https://polyfork.dev/files/baccarat-table-8b4183/renders/hero.png?v=1792578432" width="150" alt="Baccarat Table"></a><br><a href="https://polyfork.dev/asset/baccarat-table-8b4183">Baccarat Table</a><br><sub><a href="https://polyfork.dev/cdn/baccarat-table-8b4183.glb">GLB</a> · <a href="https://polyfork.dev/cdn/baccarat-table-8b4183.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/backlit-onyx-back-bar-0cb6e3"><img src="https://polyfork.dev/files/backlit-onyx-back-bar-0cb6e3/renders/hero.png?v=1792476148" width="150" alt="Backlit Onyx Back-Bar Run"></a><br><a href="https://polyfork.dev/asset/backlit-onyx-back-bar-0cb6e3">Backlit Onyx Back-Bar Run</a><br><sub><a href="https://polyfork.dev/cdn/backlit-onyx-back-bar-0cb6e3.glb">GLB</a> · <a href="https://polyfork.dev/cdn/backlit-onyx-back-bar-0cb6e3.mjs">module</a></sub></td>

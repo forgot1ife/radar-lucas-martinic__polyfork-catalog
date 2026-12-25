@@ -1,15 +1,26 @@
 # Props
 
-2,733 free low-poly models. [All types](../README.md#browse-by-type)
+2,744 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) **6**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Treasure Chest](https://polyfork.dev/asset/treasure-chest-c2ac4f) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 562 | [GLB](https://polyfork.dev/cdn/treasure-chest-c2ac4f.glb) · [module](https://polyfork.dev/cdn/treasure-chest-c2ac4f.mjs) |
+| [Treat Jar](https://polyfork.dev/asset/treat-jar-49b8c4) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 974 | [GLB](https://polyfork.dev/cdn/treat-jar-49b8c4.glb) · [module](https://polyfork.dev/cdn/treat-jar-49b8c4.mjs) |
+| [Tree Fern](https://polyfork.dev/asset/tree-fern-78320e) | [Prehistoric Valley](../kits/prehistoric-valley-8638dc.md) | 794 | [GLB](https://polyfork.dev/cdn/tree-fern-78320e.glb) · [module](https://polyfork.dev/cdn/tree-fern-78320e.mjs) |
+| [Tree in Pit Grate](https://polyfork.dev/asset/tree-in-pit-grate-ea8010) | [University](../kits/university-959b66.md) | 736 | [GLB](https://polyfork.dev/cdn/tree-in-pit-grate-ea8010.glb) · [module](https://polyfork.dev/cdn/tree-in-pit-grate-ea8010.mjs) |
+| [Tree Lot Stand](https://polyfork.dev/asset/tree-lot-stand-89557d) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 887 | [GLB](https://polyfork.dev/cdn/tree-lot-stand-89557d.glb) · [module](https://polyfork.dev/cdn/tree-lot-stand-89557d.mjs) |
+| [Tree Netting Baler](https://polyfork.dev/asset/tree-netting-baler-353d66) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 778 | [GLB](https://polyfork.dev/cdn/tree-netting-baler-353d66.glb) · [module](https://polyfork.dev/cdn/tree-netting-baler-353d66.mjs) |
+| [Tree Stump](https://polyfork.dev/asset/tree-stump-00f3bf) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 460 | [GLB](https://polyfork.dev/cdn/tree-stump-00f3bf.glb) · [module](https://polyfork.dev/cdn/tree-stump-00f3bf.mjs) |
+| [Tree Stump](https://polyfork.dev/asset/tree-stump-8c0513) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 524 | [GLB](https://polyfork.dev/cdn/tree-stump-8c0513.glb) · [module](https://polyfork.dev/cdn/tree-stump-8c0513.mjs) |
+| [Tree Stump](https://polyfork.dev/asset/tree-stump-ec3f48) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 505 | [GLB](https://polyfork.dev/cdn/tree-stump-ec3f48.glb) · [module](https://polyfork.dev/cdn/tree-stump-ec3f48.mjs) |
+| [Trekking Pole](https://polyfork.dev/asset/trekking-pole-253853) |  | 250 | [GLB](https://polyfork.dev/cdn/trekking-pole-253853.glb) · [module](https://polyfork.dev/cdn/trekking-pole-253853.mjs) |
 | [Trench Plate](https://polyfork.dev/asset/trench-plate-30c3a3) | [Construction Site](../kits/construction-site-9e40b0.md) | 476 | [GLB](https://polyfork.dev/cdn/trench-plate-30c3a3.glb) · [module](https://polyfork.dev/cdn/trench-plate-30c3a3.mjs) |
 | [Tri-Axle Double Decker Bus](https://polyfork.dev/asset/tri-axle-double-decker-f295b5) |  | 2,864 | [GLB](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.glb) · [module](https://polyfork.dev/cdn/tri-axle-double-decker-f295b5.mjs) |
 | [Triangle](https://polyfork.dev/asset/triangle-58e13c) | [Symphony Stagecraft kit](../kits/symphony-stagecraft-kit-bf2de0.md) | 440 | [GLB](https://polyfork.dev/cdn/triangle-58e13c.glb) · [module](https://polyfork.dev/cdn/triangle-58e13c.mjs) |
 | [Triangular Prism](https://polyfork.dev/asset/triangular-prism-400746) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 86 | [GLB](https://polyfork.dev/cdn/triangular-prism-400746.glb) · [module](https://polyfork.dev/cdn/triangular-prism-400746.mjs) |
+| [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 1,154 | [GLB](https://polyfork.dev/cdn/trident-rack-0f14fd.glb) · [module](https://polyfork.dev/cdn/trident-rack-0f14fd.mjs) |
 | [Trimmed Foundation Shrub](https://polyfork.dev/asset/trimmed-foundation-shrub-616ce0) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 518 | [GLB](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.glb) · [module](https://polyfork.dev/cdn/trimmed-foundation-shrub-616ce0.mjs) |
 | [Triple Feeding Trough](https://polyfork.dev/asset/triple-feeding-trough-17d037) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 832 | [GLB](https://polyfork.dev/cdn/triple-feeding-trough-17d037.glb) · [module](https://polyfork.dev/cdn/triple-feeding-trough-17d037.mjs) |
 | [Tripod Machine Gun](https://polyfork.dev/asset/tripod-machine-gun-80f906) |  | 558 | [GLB](https://polyfork.dev/cdn/tripod-machine-gun-80f906.glb) · [module](https://polyfork.dev/cdn/tripod-machine-gun-80f906.mjs) |

@@ -1,6 +1,6 @@
 # Props
 
-2,733 free low-poly models. [All types](../README.md#browse-by-type)
+2,744 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md)
 
@@ -16,7 +16,7 @@ Page **1** [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](p
 | [Access Control Speedgate](https://polyfork.dev/asset/access-control-speedgate-19705e) | [Office](../kits/office-794453.md) | 434 | [GLB](https://polyfork.dev/cdn/access-control-speedgate-19705e.glb) · [module](https://polyfork.dev/cdn/access-control-speedgate-19705e.mjs) |
 | [Access Ladder](https://polyfork.dev/asset/access-ladder-dcc590) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 424 | [GLB](https://polyfork.dev/cdn/access-ladder-dcc590.glb) · [module](https://polyfork.dev/cdn/access-ladder-dcc590.mjs) |
 | [Access Stair](https://polyfork.dev/asset/access-stair-fde618) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 496 | [GLB](https://polyfork.dev/cdn/access-stair-fde618.glb) · [module](https://polyfork.dev/cdn/access-stair-fde618.mjs) |
-| [Acorn](https://polyfork.dev/asset/acorn-6b2dd9) |  | 252 | [GLB](https://polyfork.dev/cdn/acorn-6b2dd9.glb) · [module](https://polyfork.dev/cdn/acorn-6b2dd9.mjs) |
+| [Acorn](https://polyfork.dev/asset/acorn-6b2dd9) |  | 610 | [GLB](https://polyfork.dev/cdn/acorn-6b2dd9.glb) · [module](https://polyfork.dev/cdn/acorn-6b2dd9.mjs) |
 | [Acorn Cup](https://polyfork.dev/asset/acorn-cup-0ed13c) | [Insect World kit](../kits/insect-world-e44b9f.md) | 932 | [GLB](https://polyfork.dev/cdn/acorn-cup-0ed13c.glb) · [module](https://polyfork.dev/cdn/acorn-cup-0ed13c.mjs) |
 | [Acoustic Ceiling Baffle](https://polyfork.dev/asset/acoustic-ceiling-baffle-fa3c11) | [Office](../kits/office-794453.md) | 384 | [GLB](https://polyfork.dev/cdn/acoustic-ceiling-baffle-fa3c11.glb) · [module](https://polyfork.dev/cdn/acoustic-ceiling-baffle-fa3c11.mjs) |
 | [Acoustic Planter Divider](https://polyfork.dev/asset/acoustic-planter-divider-3e9130) | [Office](../kits/office-794453.md) | 506 | [GLB](https://polyfork.dev/cdn/acoustic-planter-divider-3e9130.glb) · [module](https://polyfork.dev/cdn/acoustic-planter-divider-3e9130.mjs) |

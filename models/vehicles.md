@@ -1,6 +1,6 @@
 # Vehicles
 
-283 free low-poly models. [All types](../README.md#browse-by-type)
+285 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -245,6 +245,7 @@
 | [Stunt Scooter](https://polyfork.dev/asset/stunt-scooter-d98af3) | [Skatepark kit](../kits/skatepark-0922a9.md) | 1,850 | [GLB](https://polyfork.dev/cdn/stunt-scooter-d98af3.glb) · [module](https://polyfork.dev/cdn/stunt-scooter-d98af3.mjs) |
 | [Suburban Pickup Truck](https://polyfork.dev/asset/suburban-pickup-truck-d15ea2) | [Neighborhood Pathways kit](../kits/neighborhood-pathways-kit-a992cf.md) | 2,339 | [GLB](https://polyfork.dev/cdn/suburban-pickup-truck-d15ea2.glb) · [module](https://polyfork.dev/cdn/suburban-pickup-truck-d15ea2.mjs) |
 | [Sunken Fishing Boat](https://polyfork.dev/asset/sunken-fishing-boat-061c70) | [Coral Reef](../kits/coral-reef-a7128a.md) | 1,192 | [GLB](https://polyfork.dev/cdn/sunken-fishing-boat-061c70.glb) · [module](https://polyfork.dev/cdn/sunken-fishing-boat-061c70.mjs) |
+| [Sunken Sailing Skiff](https://polyfork.dev/asset/sunken-sailing-skiff-f90365) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 4,207 | [GLB](https://polyfork.dev/cdn/sunken-sailing-skiff-f90365.glb) · [module](https://polyfork.dev/cdn/sunken-sailing-skiff-f90365.mjs) |
 | [Survey Drone](https://polyfork.dev/asset/survey-drone-7c71f9) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 1,242 | [GLB](https://polyfork.dev/cdn/survey-drone-7c71f9.glb) · [module](https://polyfork.dev/cdn/survey-drone-7c71f9.mjs) |
 | [Swan Pedal Boat](https://polyfork.dev/asset/swan-pedal-boat-8dc50b) | [Storybook Sandbox](../kits/this-is-a-whimsical-dd1bde.md) | 2,382 | [GLB](https://polyfork.dev/cdn/swan-pedal-boat-8dc50b.glb) · [module](https://polyfork.dev/cdn/swan-pedal-boat-8dc50b.mjs) |
 | [Tandem Road Roller](https://polyfork.dev/asset/tandem-road-roller-f7d8f3) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,426 | [GLB](https://polyfork.dev/cdn/tandem-road-roller-f7d8f3.glb) · [module](https://polyfork.dev/cdn/tandem-road-roller-f7d8f3.mjs) |
@@ -266,6 +267,7 @@
 | [Tracked Crawler](https://polyfork.dev/asset/tracked-crawler-a7c5ff) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 2,656 | [GLB](https://polyfork.dev/cdn/tracked-crawler-a7c5ff.glb) · [module](https://polyfork.dev/cdn/tracked-crawler-a7c5ff.mjs) |
 | [Tracked Excavator](https://polyfork.dev/asset/tracked-excavator-8ebd3c) | [Construction Site](../kits/construction-site-9e40b0.md) | 2,800 | [GLB](https://polyfork.dev/cdn/tracked-excavator-8ebd3c.glb) · [module](https://polyfork.dev/cdn/tracked-excavator-8ebd3c.mjs) |
 | [Traction Trebuchet](https://polyfork.dev/asset/traction-trebuchet-1e5d18) | [Three Kingdoms Settlements](../kits/three-kingdoms-settlements-a-1e817b.md) | 2,412 | [GLB](https://polyfork.dev/cdn/traction-trebuchet-1e5d18.glb) · [module](https://polyfork.dev/cdn/traction-trebuchet-1e5d18.mjs) |
+| [Transatlantic Ocean Liner](https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd) |  | 4,306 | [GLB](https://polyfork.dev/cdn/transatlantic-ocean-liner-bb34cd.glb) · [module](https://polyfork.dev/cdn/transatlantic-ocean-liner-bb34cd.mjs) |
 | [Trireme Warship](https://polyfork.dev/asset/trireme-warship-f15a0e) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 4,384 | [GLB](https://polyfork.dev/cdn/trireme-warship-f15a0e.glb) · [module](https://polyfork.dev/cdn/trireme-warship-f15a0e.mjs) |
 | [Twin-Engine Piston Light Aircraft](https://polyfork.dev/asset/twin-engine-piston-light-f417c7) | [Airport](../kits/airport-43b137.md) | 3,639 | [GLB](https://polyfork.dev/cdn/twin-engine-piston-light-f417c7.glb) · [module](https://polyfork.dev/cdn/twin-engine-piston-light-f417c7.mjs) |
 | [Two-Horse Chariot](https://polyfork.dev/asset/two-horse-chariot-ef39c3) | [Myths of Olympus](../kits/myths-of-olympus-d03622.md) | 2,588 | [GLB](https://polyfork.dev/cdn/two-horse-chariot-ef39c3.glb) · [module](https://polyfork.dev/cdn/two-horse-chariot-ef39c3.mjs) |
