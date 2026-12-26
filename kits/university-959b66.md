@@ -2,7 +2,7 @@
 
 <img src="../covers/university-959b66.jpg" width="480" alt="University low-poly 3D kit">
 
-In production, 61 parts so far. Every part below is already free to use.
+61 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/university-959b66) · [All kits](../README.md#kits)
 
@@ -56,7 +56,7 @@ In production, 61 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/founder-s-statue-71c269"><img src="https://polyfork.dev/files/founder-s-statue-71c269/renders/hero.png?v=1792431242" width="150" alt="Founder&#039;s Statue"></a><br><a href="https://polyfork.dev/asset/founder-s-statue-71c269">Founder&#039;s Statue</a><br><sub><a href="https://polyfork.dev/cdn/founder-s-statue-71c269.glb">GLB</a> · <a href="https://polyfork.dev/cdn/founder-s-statue-71c269.mjs">module</a></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/graduate-in-gown-c72050"><img src="https://polyfork.dev/files/graduate-in-gown-c72050/renders/hero.png?v=1792431255" width="150" alt="Graduate in Gown"></a><br><a href="https://polyfork.dev/asset/graduate-in-gown-c72050">Graduate in Gown</a><br><sub><a href="https://polyfork.dev/cdn/graduate-in-gown-c72050.glb">GLB</a> · <a href="https://polyfork.dev/cdn/graduate-in-gown-c72050.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/graduate-in-gown-c72050"><img src="https://polyfork.dev/files/graduate-in-gown-c72050/renders/hero.png?v=1798186422" width="150" alt="Graduate in Gown"></a><br><a href="https://polyfork.dev/asset/graduate-in-gown-c72050">Graduate in Gown</a><br><sub><a href="https://polyfork.dev/cdn/graduate-in-gown-c72050.glb">GLB</a> · <a href="https://polyfork.dev/cdn/graduate-in-gown-c72050.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/grand-stair-flight-between-343516"><img src="https://polyfork.dev/files/grand-stair-flight-between-343516/renders/hero.png?v=1792431398" width="150" alt="Grand Stair Flight (Between Levels)"></a><br><a href="https://polyfork.dev/asset/grand-stair-flight-between-343516">Grand Stair Flight (Between Levels)</a><br><sub><a href="https://polyfork.dev/cdn/grand-stair-flight-between-343516.glb">GLB</a> · <a href="https://polyfork.dev/cdn/grand-stair-flight-between-343516.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/groundskeeper-3e5578"><img src="https://polyfork.dev/files/groundskeeper-3e5578/renders/hero.png?v=1792431313" width="150" alt="Groundskeeper"></a><br><a href="https://polyfork.dev/asset/groundskeeper-3e5578">Groundskeeper</a><br><sub><a href="https://polyfork.dev/cdn/groundskeeper-3e5578.glb">GLB</a> · <a href="https://polyfork.dev/cdn/groundskeeper-3e5578.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/internal-partition-wall-1m-39f3de"><img src="https://polyfork.dev/files/internal-partition-wall-1m-39f3de/renders/hero.png?v=1793327585" width="150" alt="Internal Partition Wall"></a><br><a href="https://polyfork.dev/asset/internal-partition-wall-1m-39f3de">Internal Partition Wall</a><br><sub><a href="https://polyfork.dev/cdn/internal-partition-wall-1m-39f3de.glb">GLB</a> · <a href="https://polyfork.dev/cdn/internal-partition-wall-1m-39f3de.mjs">module</a></sub></td>

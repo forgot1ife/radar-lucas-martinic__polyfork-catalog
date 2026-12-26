@@ -1,6 +1,6 @@
 # Hotel Casino kit
 
-122 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
+In production, 122 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/casino-3dd029) · [All kits](../README.md#kits)
 
@@ -14,7 +14,7 @@
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/banded-cash-bundle-7da278"><img src="https://polyfork.dev/files/banded-cash-bundle-7da278/renders/hero.png?v=1792478361" width="150" alt="Banded Cash Bundle"></a><br><a href="https://polyfork.dev/asset/banded-cash-bundle-7da278">Banded Cash Bundle</a><br><sub><a href="https://polyfork.dev/cdn/banded-cash-bundle-7da278.glb">GLB</a> · <a href="https://polyfork.dev/cdn/banded-cash-bundle-7da278.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/bar-top-video-poker-d53867"><img src="https://polyfork.dev/files/bar-top-video-poker-d53867/renders/hero.png?v=1792626789" width="150" alt="Bar-Top Video Poker Unit"></a><br><a href="https://polyfork.dev/asset/bar-top-video-poker-d53867">Bar-Top Video Poker Unit</a><br><sub><a href="https://polyfork.dev/cdn/bar-top-video-poker-d53867.glb">GLB</a> · <a href="https://polyfork.dev/cdn/bar-top-video-poker-d53867.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/bellhop-053c4d"><img src="https://polyfork.dev/files/bellhop-053c4d/renders/hero.png?v=1792477022" width="150" alt="Bellhop"></a><br><a href="https://polyfork.dev/asset/bellhop-053c4d">Bellhop</a><br><sub><a href="https://polyfork.dev/cdn/bellhop-053c4d.glb">GLB</a> · <a href="https://polyfork.dev/cdn/bellhop-053c4d.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/bellhop-053c4d"><img src="https://polyfork.dev/files/bellhop-053c4d/renders/hero.png?v=1798214031" width="150" alt="Bellhop"></a><br><a href="https://polyfork.dev/asset/bellhop-053c4d">Bellhop</a><br><sub><a href="https://polyfork.dev/cdn/bellhop-053c4d.glb">GLB</a> · <a href="https://polyfork.dev/cdn/bellhop-053c4d.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/big-six-money-wheel-0f7174"><img src="https://polyfork.dev/files/big-six-money-wheel-0f7174/renders/hero.png?v=1792477775" width="150" alt="Big Six Money Wheel"></a><br><a href="https://polyfork.dev/asset/big-six-money-wheel-0f7174">Big Six Money Wheel</a><br><sub><a href="https://polyfork.dev/cdn/big-six-money-wheel-0f7174.glb">GLB</a> · <a href="https://polyfork.dev/cdn/big-six-money-wheel-0f7174.mjs">module</a></sub></td>
 </tr>
 <tr>

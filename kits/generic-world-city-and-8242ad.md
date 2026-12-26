@@ -2,7 +2,7 @@
 
 <img src="../covers/generic-world-city-and-8242ad.jpg" width="480" alt="Generic World City and Countryside low-poly 3D kit">
 
-In production, 92 parts so far. Every part below is already free to use.
+92 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/generic-world-city-and-8242ad) · [All kits](../README.md#kits)
 
