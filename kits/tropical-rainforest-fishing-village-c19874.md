@@ -1,6 +1,6 @@
 # Emerald Jungle Haven
 
-In production, 5 parts so far. Every part below is already free to use.
+In production, 6 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/tropical-rainforest-fishing-village-c19874) · [All kits](../README.md#kits)
 
@@ -13,5 +13,6 @@ In production, 5 parts so far. Every part below is already free to use.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/teen-spearfisher-b886cf"><img src="https://polyfork.dev/files/teen-spearfisher-b886cf/renders/hero.png?v=1798346981" width="150" alt="Teen Spearfisher"></a><br><a href="https://polyfork.dev/asset/teen-spearfisher-b886cf">Teen Spearfisher</a><br><sub><a href="https://polyfork.dev/cdn/teen-spearfisher-b886cf.glb">GLB</a> · <a href="https://polyfork.dev/cdn/teen-spearfisher-b886cf.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/village-elder-fb025e"><img src="https://polyfork.dev/files/village-elder-fb025e/renders/hero.png?v=1798350754" width="150" alt="Village Elder"></a><br><a href="https://polyfork.dev/asset/village-elder-fb025e">Village Elder</a><br><sub><a href="https://polyfork.dev/cdn/village-elder-fb025e.glb">GLB</a> · <a href="https://polyfork.dev/cdn/village-elder-fb025e.mjs">module</a></sub></td>
 </tr>
 </table>

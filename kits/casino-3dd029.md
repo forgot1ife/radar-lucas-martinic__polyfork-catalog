@@ -1,5 +1,7 @@
 # Hotel Casino kit
 
+<img src="../covers/casino-3dd029.jpg" width="480" alt="Hotel Casino kit low-poly 3D kit">
+
 122 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/casino-3dd029) · [All kits](../README.md#kits)
