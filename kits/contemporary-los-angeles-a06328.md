@@ -1,6 +1,6 @@
 # Contemporary Los Angeles
 
-In production, 28 parts so far. Every part below is already free to use.
+In production, 29 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-los-angeles-a06328) · [All kits](../README.md#kits)
 
@@ -42,9 +42,12 @@ In production, 28 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/los-angeles-street-name-46e0f0"><img src="https://polyfork.dev/files/los-angeles-street-name-46e0f0/renders/hero.png?v=1798310860" width="150" alt="Los Angeles Street Name Sign"></a><br><a href="https://polyfork.dev/asset/los-angeles-street-name-46e0f0">Los Angeles Street Name Sign</a><br><sub><a href="https://polyfork.dev/cdn/los-angeles-street-name-46e0f0.glb">GLB</a> · <a href="https://polyfork.dev/cdn/los-angeles-street-name-46e0f0.mjs">module</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/los-angeles-stroller-with-9e3fad"><img src="https://polyfork.dev/files/los-angeles-stroller-with-9e3fad/renders/hero.png?v=1798460139" width="150" alt="Los Angeles Stroller with Iced Coffee"></a><br><a href="https://polyfork.dev/asset/los-angeles-stroller-with-9e3fad">Los Angeles Stroller with Iced Coffee</a><br><sub><a href="https://polyfork.dev/cdn/los-angeles-stroller-with-9e3fad.glb">GLB</a> · <a href="https://polyfork.dev/cdn/los-angeles-stroller-with-9e3fad.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/los-angeles-taco-truck-202cc0"><img src="https://polyfork.dev/files/los-angeles-taco-truck-202cc0/renders/hero.png?v=1798313607" width="150" alt="Los Angeles Taco Truck"></a><br><a href="https://polyfork.dev/asset/los-angeles-taco-truck-202cc0">Los Angeles Taco Truck</a><br><sub><a href="https://polyfork.dev/cdn/los-angeles-taco-truck-202cc0.glb">GLB</a> · <a href="https://polyfork.dev/cdn/los-angeles-taco-truck-202cc0.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/los-angeles-yellow-hybrid-fa6f83"><img src="https://polyfork.dev/files/los-angeles-yellow-hybrid-fa6f83/renders/hero.png?v=1798360902" width="150" alt="Los Angeles Yellow Hybrid Taxi"></a><br><a href="https://polyfork.dev/asset/los-angeles-yellow-hybrid-fa6f83">Los Angeles Yellow Hybrid Taxi</a><br><sub><a href="https://polyfork.dev/cdn/los-angeles-yellow-hybrid-fa6f83.glb">GLB</a> · <a href="https://polyfork.dev/cdn/los-angeles-yellow-hybrid-fa6f83.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/sculptural-multi-arch-white-641710"><img src="https://polyfork.dev/files/sculptural-multi-arch-white-641710/renders/hero.png?v=1797346515" width="150" alt="Sixth Street Viaduct, Los Angeles"></a><br><a href="https://polyfork.dev/asset/sculptural-multi-arch-white-641710">Sixth Street Viaduct, Los Angeles</a><br><sub><a href="https://polyfork.dev/cdn/sculptural-multi-arch-white-641710.glb">GLB</a> · <a href="https://polyfork.dev/cdn/sculptural-multi-arch-white-641710.mjs">module</a></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/billowing-brushed-steel-sail-e5c8b5"><img src="https://polyfork.dev/files/billowing-brushed-steel-sail-e5c8b5/renders/hero.png?v=1797343430" width="150" alt="Walt Disney Concert Hall, Los Angeles"></a><br><a href="https://polyfork.dev/asset/billowing-brushed-steel-sail-e5c8b5">Walt Disney Concert Hall, Los Angeles</a><br><sub><a href="https://polyfork.dev/cdn/billowing-brushed-steel-sail-e5c8b5.glb">GLB</a> · <a href="https://polyfork.dev/cdn/billowing-brushed-steel-sail-e5c8b5.mjs">module</a></sub></td>
 </tr>
 </table>

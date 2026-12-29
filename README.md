@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**4,877 free low-poly 3D models and 53 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**5,044 free low-poly 3D models and 56 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -86,8 +86,13 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/contemporary-beijing-1ae8e5.md"><strong>Contemporary Beijing</strong></a><br><sub>25 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-kyoto-64a86d.md"><strong>Contemporary Kyoto</strong></a><br><sub>28 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-shanghai-7f0da9.md"><strong>Contemporary Shanghai</strong></a><br><sub>39 parts</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="kits/contemporary-s-o-paulo-bbf81b.md"><strong>Contemporary São Paulo</strong></a><br><sub>33 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/contemporary-tokyo-downtown-da1b75.md"><img src="covers/contemporary-tokyo-downtown-da1b75.jpg" alt="Contemporary Tokyo Downtown low-poly 3D kit"><br><strong>Contemporary Tokyo Downtown</strong></a><br><sub>113 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-tokyo-downtown-da1b75.md"><img src="covers/contemporary-tokyo-downtown-da1b75.jpg" alt="Contemporary Tokyo Downtown low-poly 3D kit"><br><strong>Contemporary Tokyo Downtown</strong></a><br><sub>114 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-saka-61a120.md"><strong>Contemporary Ōsaka</strong></a><br><sub>27 parts</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/coral-reef-a7128a.md"><img src="covers/coral-reef-a7128a.jpg" alt="Coral Reef low-poly 3D kit"><br><strong>Coral Reef</strong></a><br><sub>54 parts</sub></td>
@@ -122,7 +127,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/nature-forest-kit-f29d6a.md"><img src="covers/nature-forest-kit-f29d6a.jpg" alt="Nature &amp; Forest Kit low-poly 3D kit"><br><strong>Nature &amp; Forest Kit</strong></a><br><sub>59 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/neighborhood-pathways-kit-a992cf.md"><img src="covers/neighborhood-pathways-kit-a992cf.jpg" alt="Neighborhood Pathways kit low-poly 3D kit"><br><strong>Neighborhood Pathways kit</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>108 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/nyc-city-kit-fbca88.md"><img src="covers/nyc-city-kit-fbca88.jpg" alt="New York City Kit low-poly 3D kit"><br><strong>New York City Kit</strong></a><br><sub>109 parts</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/office-794453.md"><img src="covers/office-794453.jpg" alt="Office low-poly 3D kit"><br><strong>Office</strong></a><br><sub>60 parts</sub></td>
@@ -151,51 +156,48 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/university-959b66.md"><img src="covers/university-959b66.jpg" alt="University low-poly 3D kit"><br><strong>University</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/world-war-ii-ba2289.md"><img src="covers/world-war-ii-ba2289.jpg" alt="World War II kit low-poly 3D kit"><br><strong>World War II kit</strong></a><br><sub>60 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/warlord-horsemen-kit-ea3863.md"><img src="covers/warlord-horsemen-kit-ea3863.jpg" alt="Warlord Horsemen kit low-poly 3D kit"><br><strong>Warlord Horsemen kit</strong></a><br><sub>56 parts</sub></td>
 </tr>
 </table>
 
 ### In production
 
-- [Contemporary Buenos Aires](kits/contemporary-buenos-aires-a3fd94.md), 30 parts so far
-- [Contemporary Cairo](kits/contemporary-cairo-b5a9ca.md), 32 parts so far
-- [Contemporary Kyoto](kits/contemporary-kyoto-64a86d.md), 19 parts so far
-- [Contemporary Los Angeles](kits/contemporary-los-angeles-a06328.md), 28 parts so far
+- [Contemporary Berlin](kits/contemporary-berlin-7c2ad1.md), 57 parts so far
+- [Contemporary Buenos Aires](kits/contemporary-buenos-aires-a3fd94.md), 31 parts so far
+- [Contemporary Cairo](kits/contemporary-cairo-b5a9ca.md), 34 parts so far
+- [Contemporary Los Angeles](kits/contemporary-los-angeles-a06328.md), 29 parts so far
 - [Contemporary Manila](kits/contemporary-manila-7e7aeb.md), 24 parts so far
-- [Contemporary Mexico City](kits/contemporary-mexico-city-e2036c.md), 32 parts so far
-- [Contemporary Moscow](kits/contemporary-moscow-e6c35d.md), 13 parts so far
+- [Contemporary Mexico City](kits/contemporary-mexico-city-e2036c.md), 33 parts so far
+- [Contemporary Moscow](kits/contemporary-moscow-e6c35d.md), 19 parts so far
 - [Contemporary Mumbai](kits/contemporary-mumbai-429542.md), 28 parts so far
-- [Contemporary Paris](kits/contemporary-paris-02fd39.md), 13 parts so far
-- [Contemporary Rio de Janeiro](kits/contemporary-rio-de-janeiro-c0a07f.md), 19 parts so far
-- [Contemporary Santiago de Chile](kits/contemporary-santiago-de-chile-b5eb99.md), 116 parts so far
-- [Contemporary Shanghai](kits/contemporary-shanghai-7f0da9.md), 36 parts so far
-- [Contemporary Ōsaka](kits/contemporary-saka-61a120.md), 24 parts so far
-- [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 67 parts so far
-- [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 59 parts so far
-- [Emerald Jungle Haven](kits/tropical-rainforest-fishing-village-c19874.md), 6 parts so far
-- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 76 parts so far
+- [Contemporary Paris](kits/contemporary-paris-02fd39.md), 42 parts so far
+- [Contemporary Rio de Janeiro](kits/contemporary-rio-de-janeiro-c0a07f.md), 22 parts so far
+- [Contemporary Santiago de Chile](kits/contemporary-santiago-de-chile-b5eb99.md), 118 parts so far
+- [Dungeon & Crypt](kits/dungeon-crypt-c27d93.md), 68 parts so far
+- [Easter Island (Rapa Nui)](kits/easter-island-rapa-nui-368e86.md), 61 parts so far
+- [Emerald Jungle Haven](kits/tropical-rainforest-fishing-village-c19874.md), 14 parts so far
+- [Hollywood Backlot 1960s-70s](kits/hollywood-golden-age-backlot-5cd700.md), 78 parts so far
 - [Industrial Freight Yard](kits/warehouse-and-logistics-activity-f7e79d.md), 59 parts so far
-- [Insect World kit](kits/insect-world-e44b9f.md), 59 parts so far
+- [Insect World kit](kits/insect-world-e44b9f.md), 60 parts so far
 - [Medieval Japan](kits/medieval-japan-cb01ad.md), 60 parts so far
 - [Mind's Canvas](kits/create-a-60-asset-7641fe.md), 74 parts so far
 - [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 75 parts so far
 - [Myths of Olympus](kits/myths-of-olympus-d03622.md), 73 parts so far
-- [Prehistoric Valley](kits/prehistoric-valley-8638dc.md), 60 parts so far
+- [Prehistoric Valley](kits/prehistoric-valley-8638dc.md), 61 parts so far
 - [School](kits/school-456eda.md), 60 parts so far
-- [Sunken Lumina City](kits/ruined-underwater-city-of-cf61d6.md), 46 parts so far
-- [Three Kingdoms Settlements](kits/three-kingdoms-settlements-a-1e817b.md), 66 parts so far
-- [Warlord Horsemen kit](kits/warlord-horsemen-kit-ea3863.md), 54 parts so far
+- [Sunken Lumina City](kits/ruined-underwater-city-of-cf61d6.md), 55 parts so far
+- [World War II kit](kits/world-war-ii-ba2289.md), 60 parts so far
 
 ## Browse by type
 
 | Type | Models |
 |---|--:|
-| [Characters](models/characters.md) | 107 |
-| [Animals](models/animals.md) | 533 |
-| [Buildings](models/buildings.md) | 941 |
-| [Vehicles](models/vehicles.md) | 343 |
-| [Props](models/props.md) | 2,865 |
-| [Terrain](models/terrain.md) | 38 |
+| [Characters](models/characters.md) | 62 |
+| [Animals](models/animals.md) | 594 |
+| [Buildings](models/buildings.md) | 1,047 |
+| [Vehicles](models/vehicles.md) | 355 |
+| [Props](models/props.md) | 2,896 |
+| [Terrain](models/terrain.md) | 40 |
 | [Attachments](models/attachments.md) | 48 |
 | [Hands](models/hands.md) | 2 |
 
