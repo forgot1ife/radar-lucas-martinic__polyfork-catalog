@@ -2,7 +2,7 @@
 
 <img src="../covers/prehistoric-valley-8638dc.jpg" width="480" alt="Prehistoric Valley low-poly 3D kit">
 
-In production, 61 parts so far. Every part below is already free to use.
+In production, 62 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/prehistoric-valley-8638dc) · [All kits](../README.md#kits)
 
@@ -95,9 +95,10 @@ In production, 61 parts so far. Every part below is already free to use.
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/tyrannosaurus-rex-adf79f"><img src="https://polyfork.dev/files/tyrannosaurus-rex-adf79f/renders/hero.png?v=1794335877" width="150" alt="Tyrannosaurus Rex"></a><br><a href="https://polyfork.dev/asset/tyrannosaurus-rex-adf79f">Tyrannosaurus Rex</a><br><sub><a href="https://polyfork.dev/cdn/tyrannosaurus-rex-adf79f.glb">GLB</a> · <a href="https://polyfork.dev/cdn/tyrannosaurus-rex-adf79f.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/velociraptor-094793"><img src="https://polyfork.dev/files/velociraptor-094793/renders/hero.png?v=1794335991" width="150" alt="Velociraptor"></a><br><a href="https://polyfork.dev/asset/velociraptor-094793">Velociraptor</a><br><sub><a href="https://polyfork.dev/cdn/velociraptor-094793.glb">GLB</a> · <a href="https://polyfork.dev/cdn/velociraptor-094793.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/volcanic-boulder-cluster-7e29ea"><img src="https://polyfork.dev/files/volcanic-boulder-cluster-7e29ea/renders/hero.png?v=1792473768" width="150" alt="Volcanic Boulder Cluster"></a><br><a href="https://polyfork.dev/asset/volcanic-boulder-cluster-7e29ea">Volcanic Boulder Cluster</a><br><sub><a href="https://polyfork.dev/cdn/volcanic-boulder-cluster-7e29ea.glb">GLB</a> · <a href="https://polyfork.dev/cdn/volcanic-boulder-cluster-7e29ea.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/williamsonia-7b0a4f"><img src="https://polyfork.dev/files/williamsonia-7b0a4f/renders/hero.png?v=1792473601" width="150" alt="Williamsonia"></a><br><a href="https://polyfork.dev/asset/williamsonia-7b0a4f">Williamsonia</a><br><sub><a href="https://polyfork.dev/cdn/williamsonia-7b0a4f.glb">GLB</a> · <a href="https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/volcano-smoke-plume-44a5d3"><img src="https://polyfork.dev/files/volcano-smoke-plume-44a5d3/renders/hero.png?v=1798532811" width="150" alt="Volcano Smoke Plume"></a><br><a href="https://polyfork.dev/asset/volcano-smoke-plume-44a5d3">Volcano Smoke Plume</a><br><sub><a href="https://polyfork.dev/cdn/volcano-smoke-plume-44a5d3.glb">GLB</a> · <a href="https://polyfork.dev/cdn/volcano-smoke-plume-44a5d3.mjs">module</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/williamsonia-7b0a4f"><img src="https://polyfork.dev/files/williamsonia-7b0a4f/renders/hero.png?v=1792473601" width="150" alt="Williamsonia"></a><br><a href="https://polyfork.dev/asset/williamsonia-7b0a4f">Williamsonia</a><br><sub><a href="https://polyfork.dev/cdn/williamsonia-7b0a4f.glb">GLB</a> · <a href="https://polyfork.dev/cdn/williamsonia-7b0a4f.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae"><img src="https://polyfork.dev/files/williamsoniella-flowering-shrub-dc53ae/renders/hero.png?v=1792473640" width="150" alt="Williamsoniella Flowering Shrub"></a><br><a href="https://polyfork.dev/asset/williamsoniella-flowering-shrub-dc53ae">Williamsoniella Flowering Shrub</a><br><sub><a href="https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.glb">GLB</a> · <a href="https://polyfork.dev/cdn/williamsoniella-flowering-shrub-dc53ae.mjs">module</a></sub></td>
 </tr>
 </table>

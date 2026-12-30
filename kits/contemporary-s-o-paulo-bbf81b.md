@@ -1,5 +1,7 @@
 # Contemporary São Paulo
 
+<img src="../covers/contemporary-s-o-paulo-bbf81b.jpg" width="480" alt="Contemporary São Paulo low-poly 3D kit">
+
 33 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-s-o-paulo-bbf81b) · [All kits](../README.md#kits)

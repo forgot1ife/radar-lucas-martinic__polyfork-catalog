@@ -1,6 +1,6 @@
 # Contemporary Shanghai
 
-39 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
+In production, 39 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-shanghai-7f0da9) · [All kits](../README.md#kits)
 
@@ -13,7 +13,7 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/china-art-museum-shanghai-4bdc95"><img src="https://polyfork.dev/files/china-art-museum-shanghai-4bdc95/renders/hero.png?v=1798182499" width="150" alt="China Art Museum, Shanghai"></a><br><a href="https://polyfork.dev/asset/china-art-museum-shanghai-4bdc95">China Art Museum, Shanghai</a><br><sub><a href="https://polyfork.dev/cdn/china-art-museum-shanghai-4bdc95.glb">GLB</a> · <a href="https://polyfork.dev/cdn/china-art-museum-shanghai-4bdc95.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72"><img src="https://polyfork.dev/files/contemporary-shanghai-terrain-3d6a72/renders/hero.png?v=1798481133" width="150" alt="Contemporary Shanghai Terrain"></a><br><a href="https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72">Contemporary Shanghai Terrain</a><br><sub><a href="https://polyfork.dev/cdn/contemporary-shanghai-terrain-3d6a72.glb">GLB</a> · <a href="https://polyfork.dev/cdn/contemporary-shanghai-terrain-3d6a72.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72"><img src="https://polyfork.dev/files/contemporary-shanghai-terrain-3d6a72/renders/hero.png?v=1798594181" width="150" alt="Contemporary Shanghai Terrain"></a><br><a href="https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72">Contemporary Shanghai Terrain</a><br><sub><a href="https://polyfork.dev/cdn/contemporary-shanghai-terrain-3d6a72.glb">GLB</a> · <a href="https://polyfork.dev/cdn/contemporary-shanghai-terrain-3d6a72.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713"><img src="https://polyfork.dev/files/beaux-arts-granite-clock-8bd713/renders/hero.png?v=1797386675" width="150" alt="Custom House, The Bund, Shanghai"></a><br><a href="https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713">Custom House, The Bund, Shanghai</a><br><sub><a href="https://polyfork.dev/cdn/beaux-arts-granite-clock-8bd713.glb">GLB</a> · <a href="https://polyfork.dev/cdn/beaux-arts-granite-clock-8bd713.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/four-bin-waste-sorting-08dcab"><img src="https://polyfork.dev/files/four-bin-waste-sorting-08dcab/renders/hero.png?v=1798351816" width="150" alt="Four-Bin Waste-Sorting Point"></a><br><a href="https://polyfork.dev/asset/four-bin-waste-sorting-08dcab">Four-Bin Waste-Sorting Point</a><br><sub><a href="https://polyfork.dev/cdn/four-bin-waste-sorting-08dcab.glb">GLB</a> · <a href="https://polyfork.dev/cdn/four-bin-waste-sorting-08dcab.mjs">module</a></sub></td>
 </tr>

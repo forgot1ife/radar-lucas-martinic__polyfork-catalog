@@ -1,5 +1,7 @@
 # Contemporary Beijing
 
+<img src="../covers/contemporary-beijing-1ae8e5.jpg" width="480" alt="Contemporary Beijing low-poly 3D kit">
+
 25 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-beijing-1ae8e5) · [All kits](../README.md#kits)

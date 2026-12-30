@@ -1,6 +1,6 @@
 # Contemporary Kyoto
 
-28 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
+In production, 28 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-kyoto-64a86d) · [All kits](../README.md#kits)
 
