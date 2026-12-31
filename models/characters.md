@@ -1,6 +1,6 @@
 # Characters
 
-30 free low-poly models. [All types](../README.md#browse-by-type)
+19 free low-poly models. [All types](../README.md#browse-by-type)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
@@ -17,20 +17,9 @@
 | [Holidaymaker in a Sun Hat](https://polyfork.dev/asset/holidaymaker-in-a-sun-2ba5e5) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 4,431 | [GLB](https://polyfork.dev/cdn/holidaymaker-in-a-sun-2ba5e5.glb) · [module](https://polyfork.dev/cdn/holidaymaker-in-a-sun-2ba5e5.mjs) |
 | [Kite Kid](https://polyfork.dev/asset/kite-kid-0a7d70) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 3,273 | [GLB](https://polyfork.dev/cdn/kite-kid-0a7d70.glb) · [module](https://polyfork.dev/cdn/kite-kid-0a7d70.mjs) |
 | [Pit Boss](https://polyfork.dev/asset/pit-boss-234a94) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,721 | [GLB](https://polyfork.dev/cdn/pit-boss-234a94.glb) · [module](https://polyfork.dev/cdn/pit-boss-234a94.mjs) |
-| [Poker Pro](https://polyfork.dev/asset/poker-pro-da0258) | [Hotel Casino kit](../kits/casino-3dd029.md) | 4,369 | [GLB](https://polyfork.dev/cdn/poker-pro-da0258.glb) · [module](https://polyfork.dev/cdn/poker-pro-da0258.mjs) |
-| [Pool Guest](https://polyfork.dev/asset/pool-guest-78b655) | [Hotel Casino kit](../kits/casino-3dd029.md) | 4,859 | [GLB](https://polyfork.dev/cdn/pool-guest-78b655.glb) · [module](https://polyfork.dev/cdn/pool-guest-78b655.mjs) |
-| [Room Attendant](https://polyfork.dev/asset/room-attendant-a5a309) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,777 | [GLB](https://polyfork.dev/cdn/room-attendant-a5a309.glb) · [module](https://polyfork.dev/cdn/room-attendant-a5a309.mjs) |
 | [Salaryman Commuter](https://polyfork.dev/asset/salaryman-commuter-4170c1) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 3,577 | [GLB](https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb) · [module](https://polyfork.dev/cdn/salaryman-commuter-4170c1.mjs) |
-| [Showgirl](https://polyfork.dev/asset/showgirl-5bfa7a) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,973 | [GLB](https://polyfork.dev/cdn/showgirl-5bfa7a.glb) · [module](https://polyfork.dev/cdn/showgirl-5bfa7a.mjs) |
-| [Slot Tourist](https://polyfork.dev/asset/slot-tourist-08b37d) | [Hotel Casino kit](../kits/casino-3dd029.md) | 4,643 | [GLB](https://polyfork.dev/cdn/slot-tourist-08b37d.glb) · [module](https://polyfork.dev/cdn/slot-tourist-08b37d.mjs) |
-| [Stage Magician](https://polyfork.dev/asset/stage-magician-2ecd48) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,395 | [GLB](https://polyfork.dev/cdn/stage-magician-2ecd48.glb) · [module](https://polyfork.dev/cdn/stage-magician-2ecd48.mjs) |
 | [Standing Worker On A Call](https://polyfork.dev/asset/standing-worker-on-a-8a0f9a) | [Office](../kits/office-794453.md) | 2,969 | [GLB](https://polyfork.dev/cdn/standing-worker-on-a-8a0f9a.glb) · [module](https://polyfork.dev/cdn/standing-worker-on-a-8a0f9a.mjs) |
-| [Station Master](https://polyfork.dev/asset/station-master-1d6a0a) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 3,931 | [GLB](https://polyfork.dev/cdn/station-master-1d6a0a.glb) · [module](https://polyfork.dev/cdn/station-master-1d6a0a.mjs) |
 | [Team Mascot](https://polyfork.dev/asset/team-mascot-abf426) | [Stadium](../kits/stadium-5db167.md) | 4,171 | [GLB](https://polyfork.dev/cdn/team-mascot-abf426.glb) · [module](https://polyfork.dev/cdn/team-mascot-abf426.mjs) |
 | [Tour Guide](https://polyfork.dev/asset/tour-guide-1b0428) | [University](../kits/university-959b66.md) | 3,889 | [GLB](https://polyfork.dev/cdn/tour-guide-1b0428.glb) · [module](https://polyfork.dev/cdn/tour-guide-1b0428.mjs) |
-| [Uniformed Floor Guard](https://polyfork.dev/asset/uniformed-floor-guard-d06c03) | [Hotel Casino kit](../kits/casino-3dd029.md) | 2,879 | [GLB](https://polyfork.dev/cdn/uniformed-floor-guard-d06c03.glb) · [module](https://polyfork.dev/cdn/uniformed-floor-guard-d06c03.mjs) |
-| [Valet Attendant](https://polyfork.dev/asset/valet-attendant-c351e6) | [Hotel Casino kit](../kits/casino-3dd029.md) | 3,193 | [GLB](https://polyfork.dev/cdn/valet-attendant-c351e6.glb) · [module](https://polyfork.dev/cdn/valet-attendant-c351e6.mjs) |
-| [Veteran Pool Skater](https://polyfork.dev/asset/veteran-pool-skater-2c63ab) | [Skatepark kit](../kits/skatepark-0922a9.md) | 3,965 | [GLB](https://polyfork.dev/cdn/veteran-pool-skater-2c63ab.glb) · [module](https://polyfork.dev/cdn/veteran-pool-skater-2c63ab.mjs) |
 | [Village child](https://polyfork.dev/asset/village-child-bef09e) | [Sky Town](../kits/salvage-commons-d0be9f.md) | 3,713 | [GLB](https://polyfork.dev/cdn/village-child-bef09e.glb) · [module](https://polyfork.dev/cdn/village-child-bef09e.mjs) |
 | [Village Guard](https://polyfork.dev/asset/village-guard-5f0f6f) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 4,355 | [GLB](https://polyfork.dev/cdn/village-guard-5f0f6f.glb) · [module](https://polyfork.dev/cdn/village-guard-5f0f6f.mjs) |
-| [Waving Child](https://polyfork.dev/asset/waving-child-dfada0) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 4,821 | [GLB](https://polyfork.dev/cdn/waving-child-dfada0.glb) · [module](https://polyfork.dev/cdn/waving-child-dfada0.mjs) |

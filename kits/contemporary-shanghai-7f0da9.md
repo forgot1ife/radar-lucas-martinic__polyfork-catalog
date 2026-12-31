@@ -1,6 +1,6 @@
 # Contemporary Shanghai
 
-In production, 39 parts so far. Every part below is already free to use.
+39 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-shanghai-7f0da9) · [All kits](../README.md#kits)
 
@@ -26,7 +26,7 @@ In production, 39 parts so far. Every part below is already free to use.
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/jing-an-temple-shanghai-359b57"><img src="https://polyfork.dev/files/jing-an-temple-shanghai-359b57/renders/hero.png?v=1798335316" width="150" alt="Jing&#039;an Temple, Shanghai"></a><br><a href="https://polyfork.dev/asset/jing-an-temple-shanghai-359b57">Jing&#039;an Temple, Shanghai</a><br><sub><a href="https://polyfork.dev/cdn/jing-an-temple-shanghai-359b57.glb">GLB</a> · <a href="https://polyfork.dev/cdn/jing-an-temple-shanghai-359b57.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/lane-mouth-shophouse-row-aa6678"><img src="https://polyfork.dev/files/lane-mouth-shophouse-row-aa6678/renders/hero.png?v=1798377253" width="150" alt="Lane-Mouth Shophouse Row"></a><br><a href="https://polyfork.dev/asset/lane-mouth-shophouse-row-aa6678">Lane-Mouth Shophouse Row</a><br><sub><a href="https://polyfork.dev/cdn/lane-mouth-shophouse-row-aa6678.glb">GLB</a> · <a href="https://polyfork.dev/cdn/lane-mouth-shophouse-row-aa6678.mjs">module</a></sub></td>
-<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/monumental-steel-through-arch-360b03"><img src="https://polyfork.dev/files/monumental-steel-through-arch-360b03/renders/hero.png?v=1797243732" width="150" alt="Lupu Bridge, Shanghai"></a><br><a href="https://polyfork.dev/asset/monumental-steel-through-arch-360b03">Lupu Bridge, Shanghai</a><br><sub><a href="https://polyfork.dev/cdn/monumental-steel-through-arch-360b03.glb">GLB</a> · <a href="https://polyfork.dev/cdn/monumental-steel-through-arch-360b03.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/monumental-steel-through-arch-360b03"><img src="https://polyfork.dev/files/monumental-steel-through-arch-360b03/renders/hero.png?v=1798651332" width="150" alt="Lupu Bridge, Shanghai"></a><br><a href="https://polyfork.dev/asset/monumental-steel-through-arch-360b03">Lupu Bridge, Shanghai</a><br><sub><a href="https://polyfork.dev/cdn/monumental-steel-through-arch-360b03.glb">GLB</a> · <a href="https://polyfork.dev/cdn/monumental-steel-through-arch-360b03.mjs">module</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-868903"><img src="https://polyfork.dev/files/neighbourhood-auntie-with-shopping-868903/renders/hero.png?v=1798312475" width="150" alt="Neighbourhood Auntie with Shopping Trolley"></a><br><a href="https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-868903">Neighbourhood Auntie with Shopping Trolley</a><br><sub><a href="https://polyfork.dev/cdn/neighbourhood-auntie-with-shopping-868903.glb">GLB</a> · <a href="https://polyfork.dev/cdn/neighbourhood-auntie-with-shopping-868903.mjs">module</a></sub></td>
 </tr>
 <tr>
