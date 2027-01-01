@@ -1,5 +1,7 @@
 # Contemporary Shanghai
 
+<img src="../covers/contemporary-shanghai-7f0da9.jpg" width="480" alt="Contemporary Shanghai low-poly 3D kit">
+
 39 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-shanghai-7f0da9) · [All kits](../README.md#kits)
