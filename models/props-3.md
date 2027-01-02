@@ -1,11 +1,12 @@
 # Props
 
-3,093 free low-poly models. [All types](../README.md#browse-by-type)
+3,095 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md) [7](props-7.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Floodlight Mast](https://polyfork.dev/asset/floodlight-mast-45d1a3) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 726 | [GLB](https://polyfork.dev/cdn/floodlight-mast-45d1a3.glb) · [module](https://polyfork.dev/cdn/floodlight-mast-45d1a3.mjs) |
 | [Floor Houseplant](https://polyfork.dev/asset/floor-houseplant-8fad17) | [Open Plan](../kits/open-plan-b2ebd3.md) | 601 | [GLB](https://polyfork.dev/cdn/floor-houseplant-8fad17.glb) · [module](https://polyfork.dev/cdn/floor-houseplant-8fad17.mjs) |
 | [Floor Lamp](https://polyfork.dev/asset/floor-lamp-f0ba3f) |  | 634 | [GLB](https://polyfork.dev/cdn/floor-lamp-f0ba3f.glb) · [module](https://polyfork.dev/cdn/floor-lamp-f0ba3f.mjs) |
 | [Floor Target Ring](https://polyfork.dev/asset/floor-target-ring-d55035) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 864 | [GLB](https://polyfork.dev/cdn/floor-target-ring-d55035.glb) · [module](https://polyfork.dev/cdn/floor-target-ring-d55035.mjs) |
@@ -352,7 +353,7 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Jacaranda in Bloom](https://polyfork.dev/asset/jacaranda-in-bloom-27966e) | [Contemporary Santiago de Chile](../kits/contemporary-santiago-de-chile-b5eb99.md) | 1,484 | [GLB](https://polyfork.dev/cdn/jacaranda-in-bloom-27966e.glb) · [module](https://polyfork.dev/cdn/jacaranda-in-bloom-27966e.mjs) |
 | [Jack-o'-Lantern](https://polyfork.dev/asset/jack-o-lantern-0b1ddb) | [Halloween Night](../kits/halloween-night-46ade4.md) | 994 | [GLB](https://polyfork.dev/cdn/jack-o-lantern-0b1ddb.glb) · [module](https://polyfork.dev/cdn/jack-o-lantern-0b1ddb.mjs) |
 | [Jackal Shrine Chest](https://polyfork.dev/asset/jackal-shrine-chest-9435e5) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,177 | [GLB](https://polyfork.dev/cdn/jackal-shrine-chest-9435e5.glb) · [module](https://polyfork.dev/cdn/jackal-shrine-chest-9435e5.mjs) |
-| [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 1,057 | [GLB](https://polyfork.dev/cdn/jade-pearl-dragon-hoard-a244e3.glb) · [module](https://polyfork.dev/cdn/jade-pearl-dragon-hoard-a244e3.mjs) |
+| [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 3,136 | [GLB](https://polyfork.dev/cdn/jade-pearl-dragon-hoard-a244e3.glb) · [module](https://polyfork.dev/cdn/jade-pearl-dragon-hoard-a244e3.mjs) |
 | [Jade Plant](https://polyfork.dev/asset/jade-plant-3bda7c) | [Botanical Conservatory](../kits/a-60-part-kit-c045f5.md) | 1,000 | [GLB](https://polyfork.dev/cdn/jade-plant-3bda7c.glb) · [module](https://polyfork.dev/cdn/jade-plant-3bda7c.mjs) |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | [Contemporary Tokyo Downtown](../kits/contemporary-tokyo-downtown-da1b75.md) | 1,177 | [GLB](https://polyfork.dev/cdn/japanese-black-pine-153c54.glb) · [module](https://polyfork.dev/cdn/japanese-black-pine-153c54.mjs) |
 | [Japanese Koi Pond](https://polyfork.dev/asset/japanese-koi-pond-78d204) |  | 863 | [GLB](https://polyfork.dev/cdn/japanese-koi-pond-78d204.glb) · [module](https://polyfork.dev/cdn/japanese-koi-pond-78d204.mjs) |
@@ -505,5 +506,4 @@ Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](pro
 | [Live Rock Piece](https://polyfork.dev/asset/live-rock-piece-6c7bdf) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 344 | [GLB](https://polyfork.dev/cdn/live-rock-piece-6c7bdf.glb) · [module](https://polyfork.dev/cdn/live-rock-piece-6c7bdf.mjs) |
 | [Living-Wood Druid Staff](https://polyfork.dev/asset/living-wood-druid-staff-fd83c1) | [Mythic Character Vault](../kits/the-ultimate-rpg-character-a066e1.md) | 752 | [GLB](https://polyfork.dev/cdn/living-wood-druid-staff-fd83c1.glb) · [module](https://polyfork.dev/cdn/living-wood-druid-staff-fd83c1.mjs) |
 | [Loading Gauge](https://polyfork.dev/asset/loading-gauge-bde2e7) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 468 | [GLB](https://polyfork.dev/cdn/loading-gauge-bde2e7.glb) · [module](https://polyfork.dev/cdn/loading-gauge-bde2e7.mjs) |
-| [Loading Spinner Ring](https://polyfork.dev/asset/loading-spinner-ring-74fd8c) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 960 | [GLB](https://polyfork.dev/cdn/loading-spinner-ring-74fd8c.glb) · [module](https://polyfork.dev/cdn/loading-spinner-ring-74fd8c.mjs) |
 Page [1](props.md) [2](props-2.md) **3** [4](props-4.md) [5](props-5.md) [6](props-6.md) [7](props-7.md)

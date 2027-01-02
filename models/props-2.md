@@ -1,12 +1,11 @@
 # Props
 
-3,093 free low-poly models. [All types](../README.md#browse-by-type)
+3,095 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md) [7](props-7.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
-| [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | [Airport](../kits/airport-43b137.md) | 564 | [GLB](https://polyfork.dev/cdn/check-in-desk-run-b96c12.glb) · [module](https://polyfork.dev/cdn/check-in-desk-run-b96c12.mjs) |
 | [Checkbox](https://polyfork.dev/asset/checkbox-094277) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 928 | [GLB](https://polyfork.dev/cdn/checkbox-094277.glb) · [module](https://polyfork.dev/cdn/checkbox-094277.mjs) |
 | [Checkered-flag](https://polyfork.dev/asset/checkered-flag-81784a) | [Retro Cars Kit](../kits/racing-cars-kit-660d53.md) | 416 | [GLB](https://polyfork.dev/cdn/checkered-flag-81784a.glb) · [module](https://polyfork.dev/cdn/checkered-flag-81784a.mjs) |
 | [Checkpoint Barrier Pole](https://polyfork.dev/asset/checkpoint-barrier-pole-59c197) | [World War II kit](../kits/world-war-ii-ba2289.md) | 708 | [GLB](https://polyfork.dev/cdn/checkpoint-barrier-pole-59c197.glb) · [module](https://polyfork.dev/cdn/checkpoint-barrier-pole-59c197.mjs) |
@@ -22,6 +21,8 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Chest Padlock](https://polyfork.dev/asset/chest-padlock-7dc32e) | [Loot & Lode kit](../kits/loot-lode-kit-63191e.md) | 632 | [GLB](https://polyfork.dev/cdn/chest-padlock-7dc32e.glb) · [module](https://polyfork.dev/cdn/chest-padlock-7dc32e.mjs) |
 | [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | [Mind's Canvas](../kits/create-a-60-asset-7641fe.md) | 460 | [GLB](https://polyfork.dev/cdn/chew-bone-09082d.glb) · [module](https://polyfork.dev/cdn/chew-bone-09082d.mjs) |
 | [Chicago CTA Bus Stop Shelter](https://polyfork.dev/asset/chicago-cta-bus-stop-e23a5f) | [Contemporary Chicago](../kits/contemporary-chicago-3ba725.md) | 1,948 | [GLB](https://polyfork.dev/cdn/chicago-cta-bus-stop-e23a5f.glb) · [module](https://polyfork.dev/cdn/chicago-cta-bus-stop-e23a5f.mjs) |
+| [Chicago State Street Twin-Lantern Lamp](https://polyfork.dev/asset/chicago-state-street-twin-a454a1) | [Contemporary Chicago](../kits/contemporary-chicago-3ba725.md) | 1,436 | [GLB](https://polyfork.dev/cdn/chicago-state-street-twin-a454a1.glb) · [module](https://polyfork.dev/cdn/chicago-state-street-twin-a454a1.mjs) |
+| [Chicago Street Name Sign](https://polyfork.dev/asset/chicago-street-name-sign-2f568b) | [Contemporary Chicago](../kits/contemporary-chicago-3ba725.md) | 954 | [GLB](https://polyfork.dev/cdn/chicago-street-name-sign-2f568b.glb) · [module](https://polyfork.dev/cdn/chicago-street-name-sign-2f568b.mjs) |
 | [Chicha Barrel](https://polyfork.dev/asset/chicha-barrel-77037f) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 880 | [GLB](https://polyfork.dev/cdn/chicha-barrel-77037f.glb) · [module](https://polyfork.dev/cdn/chicha-barrel-77037f.mjs) |
 | [Chicha Chuico](https://polyfork.dev/asset/chicha-chuico-c45103) | [Chile: Fiestas Patrias](../kits/chile-fiestas-patrias-87e847.md) | 960 | [GLB](https://polyfork.dev/cdn/chicha-chuico-c45103.glb) · [module](https://polyfork.dev/cdn/chicha-chuico-c45103.mjs) |
 | [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | [Día de Muertos kit](../kits/dia-de-muertos-f2f8f8.md) | 799 | [GLB](https://polyfork.dev/cdn/child-s-grave-d45e1a.glb) · [module](https://polyfork.dev/cdn/child-s-grave-d45e1a.mjs) |
@@ -491,7 +492,7 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Flail](https://polyfork.dev/asset/flail-be37b2) | [Primal Future Armory kit](../kits/primal-future-armory-kit-d7c368.md) | 656 | [GLB](https://polyfork.dev/cdn/flail-be37b2.glb) · [module](https://polyfork.dev/cdn/flail-be37b2.mjs) |
 | [Flame Brazier](https://polyfork.dev/asset/flame-brazier-bbf74a) | [Dragons Lair](../kits/dragons-lair-dark-dragon-782570.md) | 876 | [GLB](https://polyfork.dev/cdn/flame-brazier-bbf74a.glb) · [module](https://polyfork.dev/cdn/flame-brazier-bbf74a.mjs) |
 | [Flamethrower](https://polyfork.dev/asset/flamethrower-e06c0a) |  | 1,650 | [GLB](https://polyfork.dev/cdn/flamethrower-e06c0a.glb) · [module](https://polyfork.dev/cdn/flamethrower-e06c0a.mjs) |
-| [Flaming Pearl](https://polyfork.dev/asset/flaming-pearl-40f1aa) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 691 | [GLB](https://polyfork.dev/cdn/flaming-pearl-40f1aa.glb) · [module](https://polyfork.dev/cdn/flaming-pearl-40f1aa.mjs) |
+| [Flaming Pearl](https://polyfork.dev/asset/flaming-pearl-40f1aa) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 680 | [GLB](https://polyfork.dev/cdn/flaming-pearl-40f1aa.glb) · [module](https://polyfork.dev/cdn/flaming-pearl-40f1aa.mjs) |
 | [Flamingo Pool Float](https://polyfork.dev/asset/flamingo-pool-float-be0902) | [Hotel Casino kit](../kits/casino-3dd029.md) | 854 | [GLB](https://polyfork.dev/cdn/flamingo-pool-float-be0902.glb) · [module](https://polyfork.dev/cdn/flamingo-pool-float-be0902.mjs) |
 | [Flat Basking Rock](https://polyfork.dev/asset/flat-basking-rock-fc313d) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 703 | [GLB](https://polyfork.dev/cdn/flat-basking-rock-fc313d.glb) · [module](https://polyfork.dev/cdn/flat-basking-rock-fc313d.mjs) |
 | [Flat Screen Television](https://polyfork.dev/asset/flat-screen-television-97b1f3) | [Open Plan](../kits/open-plan-b2ebd3.md) | 374 | [GLB](https://polyfork.dev/cdn/flat-screen-television-97b1f3.glb) · [module](https://polyfork.dev/cdn/flat-screen-television-97b1f3.mjs) |
@@ -505,5 +506,4 @@ Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](pro
 | [Floating Nameplate](https://polyfork.dev/asset/floating-nameplate-4e04da) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 392 | [GLB](https://polyfork.dev/cdn/floating-nameplate-4e04da.glb) · [module](https://polyfork.dev/cdn/floating-nameplate-4e04da.mjs) |
 | [Floating Pontoon](https://polyfork.dev/asset/floating-pontoon-2b78c7) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,052 | [GLB](https://polyfork.dev/cdn/floating-pontoon-2b78c7.glb) · [module](https://polyfork.dev/cdn/floating-pontoon-2b78c7.mjs) |
 | [Floodlight Mast](https://polyfork.dev/asset/floodlight-mast-4482be) | [Stadium](../kits/stadium-5db167.md) | 682 | [GLB](https://polyfork.dev/cdn/floodlight-mast-4482be.glb) · [module](https://polyfork.dev/cdn/floodlight-mast-4482be.mjs) |
-| [Floodlight Mast](https://polyfork.dev/asset/floodlight-mast-45d1a3) | [Space Base Kit](../kits/space-base-kit-cf65de.md) | 726 | [GLB](https://polyfork.dev/cdn/floodlight-mast-45d1a3.glb) · [module](https://polyfork.dev/cdn/floodlight-mast-45d1a3.mjs) |
 Page [1](props.md) **2** [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md) [7](props-7.md)

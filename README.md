@@ -1,6 +1,6 @@
 # Polyfork: free low-poly 3D models
 
-**5,570 free low-poly 3D models and 65 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
+**5,608 free low-poly 3D models and 68 themed kits** for three.js, games and the web. GLB or ES module, no account, no key.
 
 [Browse on polyfork.dev](https://polyfork.dev/assets) · [Kits](#kits) · [By type](#browse-by-type) · [catalog.json](catalog.json)
 
@@ -85,8 +85,13 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 <td align="center" valign="top" width="33%"><a href="kits/construction-site-9e40b0.md"><img src="covers/construction-site-9e40b0.jpg" alt="Construction Site low-poly 3D kit"><br><strong>Construction Site</strong></a><br><sub>62 parts</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-amsterdam-fb8772.md"><strong>Contemporary Amsterdam</strong></a><br><sub>48 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/contemporary-beijing-1ae8e5.md"><img src="covers/contemporary-beijing-1ae8e5.jpg" alt="Contemporary Beijing low-poly 3D kit"><br><strong>Contemporary Beijing</strong></a><br><sub>25 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/contemporary-berlin-7c2ad1.md"><strong>Contemporary Berlin</strong></a><br><sub>66 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-berlin-7c2ad1.md"><img src="covers/contemporary-berlin-7c2ad1.jpg" alt="Contemporary Berlin low-poly 3D kit"><br><strong>Contemporary Berlin</strong></a><br><sub>66 parts</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-paris-02fd39.md"><strong>Contemporary Paris</strong></a><br><sub>52 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/contemporary-san-francisco-1146ba.md"><img src="covers/contemporary-san-francisco-1146ba.jpg" alt="Contemporary San Francisco low-poly 3D kit"><br><strong>Contemporary San Francisco</strong></a><br><sub>32 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/contemporary-santiago-de-chile-b5eb99.md"><img src="covers/contemporary-santiago-de-chile-b5eb99.jpg" alt="Contemporary Santiago de Chile low-poly 3D kit"><br><strong>Contemporary Santiago de Chile</strong></a><br><sub>119 parts</sub></td>
 </tr>
 <tr>
@@ -116,7 +121,7 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="kits/halloween-night-46ade4.md"><img src="covers/halloween-night-46ade4.jpg" alt="Halloween Night low-poly 3D kit"><br><strong>Halloween Night</strong></a><br><sub>61 parts</sub></td>
-<td align="center" valign="top" width="33%"><a href="kits/hollywood-golden-age-backlot-5cd700.md"><img src="covers/hollywood-golden-age-backlot-5cd700.jpg" alt="Hollywood Backlot 1960s-70s low-poly 3D kit"><br><strong>Hollywood Backlot 1960s-70s</strong></a><br><sub>81 parts</sub></td>
+<td align="center" valign="top" width="33%"><a href="kits/hollywood-golden-age-backlot-5cd700.md"><img src="covers/hollywood-golden-age-backlot-5cd700.jpg" alt="Hollywood Backlot 1960s-70s low-poly 3D kit"><br><strong>Hollywood Backlot 1960s-70s</strong></a><br><sub>80 parts</sub></td>
 <td align="center" valign="top" width="33%"><a href="kits/hospital-kit-2ebfcb.md"><img src="covers/hospital-kit-2ebfcb.jpg" alt="Hospital kit low-poly 3D kit"><br><strong>Hospital kit</strong></a><br><sub>54 parts</sub></td>
 </tr>
 <tr>
@@ -178,13 +183,12 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 ### In production
 
 - [Botanical Conservatory](kits/a-60-part-kit-c045f5.md), 73 parts so far
-- [Contemporary Amsterdam](kits/contemporary-amsterdam-fb8772.md), 48 parts so far
-- [Contemporary Barcelona](kits/contemporary-barcelona-ec216b.md), 20 parts so far
+- [Contemporary Barcelona](kits/contemporary-barcelona-ec216b.md), 25 parts so far
 - [Contemporary Buenos Aires](kits/contemporary-buenos-aires-a3fd94.md), 31 parts so far
 - [Contemporary Cairo](kits/contemporary-cairo-b5a9ca.md), 34 parts so far
-- [Contemporary Chicago](kits/contemporary-chicago-3ba725.md), 10 parts so far
-- [Contemporary Dubai](kits/contemporary-dubai-d5a60f.md), 17 parts so far
-- [Contemporary Hong Kong](kits/contemporary-hong-kong-ad97bd.md), 49 parts so far
+- [Contemporary Chicago](kits/contemporary-chicago-3ba725.md), 16 parts so far
+- [Contemporary Dubai](kits/contemporary-dubai-d5a60f.md), 18 parts so far
+- [Contemporary Hong Kong](kits/contemporary-hong-kong-ad97bd.md), 51 parts so far
 - [Contemporary Istanbul](kits/contemporary-istanbul-766f55.md), 26 parts so far
 - [Contemporary Kyoto](kits/contemporary-kyoto-64a86d.md), 31 parts so far
 - [Contemporary London](kits/contemporary-london-5c15df.md), 48 parts so far
@@ -193,15 +197,13 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 - [Contemporary Mexico City](kits/contemporary-mexico-city-e2036c.md), 33 parts so far
 - [Contemporary Moscow](kits/contemporary-moscow-e6c35d.md), 34 parts so far
 - [Contemporary Mumbai](kits/contemporary-mumbai-429542.md), 28 parts so far
-- [Contemporary Paris](kits/contemporary-paris-02fd39.md), 52 parts so far
 - [Contemporary Rio de Janeiro](kits/contemporary-rio-de-janeiro-c0a07f.md), 22 parts so far
-- [Contemporary Rome](kits/contemporary-rome-1dd6be.md), 21 parts so far
-- [Contemporary San Francisco](kits/contemporary-san-francisco-1146ba.md), 32 parts so far
-- [Contemporary Seoul](kits/contemporary-seoul-4e9b1b.md), 32 parts so far
+- [Contemporary Rome](kits/contemporary-rome-1dd6be.md), 39 parts so far
+- [Contemporary Seoul](kits/contemporary-seoul-4e9b1b.md), 33 parts so far
 - [Contemporary Singapore](kits/contemporary-singapore-da04b0.md), 15 parts so far
-- [Contemporary Sydney](kits/contemporary-sydney-b1be7f.md), 31 parts so far
+- [Contemporary Sydney](kits/contemporary-sydney-b1be7f.md), 36 parts so far
 - [Emerald Jungle Haven](kits/tropical-rainforest-fishing-village-c19874.md), 75 parts so far
-- [Forward Operating Base](kits/i-want-military-base-841f99.md), 5 parts so far
+- [Forward Operating Base](kits/i-want-military-base-841f99.md), 6 parts so far
 - [Insect World kit](kits/insect-world-e44b9f.md), 59 parts so far
 - [Medieval Japan](kits/medieval-japan-cb01ad.md), 60 parts so far
 - [Mythic Menagerie](kits/create-a-60-asset-eef19e.md), 76 parts so far
@@ -214,10 +216,10 @@ Every kit is a themed set of parts on one palette and one scale, so everything y
 | Type | Models |
 |---|--:|
 | [Characters](models/characters.md) | 19 |
-| [Animals](models/animals.md) | 678 |
-| [Buildings](models/buildings.md) | 1,274 |
-| [Vehicles](models/vehicles.md) | 405 |
-| [Props](models/props.md) | 3,093 |
+| [Animals](models/animals.md) | 681 |
+| [Buildings](models/buildings.md) | 1,306 |
+| [Vehicles](models/vehicles.md) | 406 |
+| [Props](models/props.md) | 3,095 |
 | [Terrain](models/terrain.md) | 51 |
 | [Attachments](models/attachments.md) | 48 |
 | [Hands](models/hands.md) | 2 |

@@ -1,6 +1,6 @@
 # Forward Operating Base
 
-In production, 5 parts so far. Every part below is already free to use.
+In production, 6 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/i-want-military-base-841f99) · [All kits](../README.md#kits)
 
@@ -13,5 +13,6 @@ In production, 5 parts so far. Every part below is already free to use.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/garrison-colonel-98701a"><img src="https://polyfork.dev/files/garrison-colonel-98701a/renders/hero.png?v=1798745059" width="150" alt="Garrison Colonel"></a><br><a href="https://polyfork.dev/asset/garrison-colonel-98701a">Garrison Colonel</a><br><sub><a href="https://polyfork.dev/cdn/garrison-colonel-98701a.glb">GLB</a> · <a href="https://polyfork.dev/cdn/garrison-colonel-98701a.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/ghillie-suit-sniper-ebfc08"><img src="https://polyfork.dev/files/ghillie-suit-sniper-ebfc08/renders/hero.png?v=1798796460" width="150" alt="Ghillie Suit Sniper"></a><br><a href="https://polyfork.dev/asset/ghillie-suit-sniper-ebfc08">Ghillie Suit Sniper</a><br><sub><a href="https://polyfork.dev/cdn/ghillie-suit-sniper-ebfc08.glb">GLB</a> · <a href="https://polyfork.dev/cdn/ghillie-suit-sniper-ebfc08.mjs">module</a></sub></td>
 </tr>
 </table>

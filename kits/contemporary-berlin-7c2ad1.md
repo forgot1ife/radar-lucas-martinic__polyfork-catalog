@@ -1,5 +1,7 @@
 # Contemporary Berlin
 
+<img src="../covers/contemporary-berlin-7c2ad1.jpg" width="480" alt="Contemporary Berlin low-poly 3D kit">
+
 66 free low-poly parts on one palette and one scale, so everything you combine belongs to the same world.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-berlin-7c2ad1) · [All kits](../README.md#kits)

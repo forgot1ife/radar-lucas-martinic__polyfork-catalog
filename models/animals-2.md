@@ -1,11 +1,14 @@
 # Animals
 
-678 free low-poly models. [All types](../README.md#browse-by-type)
+681 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](animals.md) **2**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Samurai Warrior](https://polyfork.dev/asset/samurai-warrior-f2ebbe) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 4,932 | [GLB](https://polyfork.dev/cdn/samurai-warrior-f2ebbe.glb) · [module](https://polyfork.dev/cdn/samurai-warrior-f2ebbe.mjs) |
+| [San francisco man in a fleece vest](https://polyfork.dev/asset/san-francisco-man-in-a-fleece-vest-base) |  | 4,636 | [GLB](https://polyfork.dev/cdn/san-francisco-man-in-a-fleece-vest-base.glb) · [module](https://polyfork.dev/cdn/san-francisco-man-in-a-fleece-vest-base.mjs) |
+| [San francisco woman in fog weather layers](https://polyfork.dev/asset/san-francisco-woman-in-fog-weather-layers-base) |  | 4,970 | [GLB](https://polyfork.dev/cdn/san-francisco-woman-in-fog-weather-layers-base.glb) · [module](https://polyfork.dev/cdn/san-francisco-woman-in-fog-weather-layers-base.mjs) |
 | [Santa](https://polyfork.dev/asset/santa-base) |  | 4,943 | [GLB](https://polyfork.dev/cdn/santa-base.glb) · [module](https://polyfork.dev/cdn/santa-base.mjs) |
 | [Santiago market produce vendor](https://polyfork.dev/asset/santiago-market-produce-vendor-base) |  | 4,997 | [GLB](https://polyfork.dev/cdn/santiago-market-produce-vendor-base.glb) · [module](https://polyfork.dev/cdn/santiago-market-produce-vendor-base.mjs) |
 | [School Caretaker](https://polyfork.dev/asset/school-caretaker-b49fae) | [School](../kits/school-456eda.md) | 4,974 | [GLB](https://polyfork.dev/cdn/school-caretaker-b49fae.glb) · [module](https://polyfork.dev/cdn/school-caretaker-b49fae.mjs) |

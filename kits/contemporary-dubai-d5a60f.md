@@ -1,6 +1,6 @@
 # Contemporary Dubai
 
-In production, 17 parts so far. Every part below is already free to use.
+In production, 18 parts so far. Every part below is already free to use.
 
 [Open the kit on Polyfork](https://polyfork.dev/kit/contemporary-dubai-d5a60f) · [All kits](../README.md#kits)
 
@@ -31,5 +31,6 @@ In production, 17 parts so far. Every part below is already free to use.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/dubai-villa-boundary-wall-badfdc"><img src="https://polyfork.dev/files/dubai-villa-boundary-wall-badfdc/renders/hero.png?v=1798772438" width="150" alt="Dubai Villa Boundary Wall Run"></a><br><a href="https://polyfork.dev/asset/dubai-villa-boundary-wall-badfdc">Dubai Villa Boundary Wall Run</a><br><sub><a href="https://polyfork.dev/cdn/dubai-villa-boundary-wall-badfdc.glb">GLB</a> · <a href="https://polyfork.dev/cdn/dubai-villa-boundary-wall-badfdc.mjs">module</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://polyfork.dev/asset/dubai-woman-in-an-b895c4"><img src="https://polyfork.dev/files/dubai-woman-in-an-b895c4/renders/hero.png?v=1798782322" width="150" alt="Dubai Woman in an Open Abaya"></a><br><a href="https://polyfork.dev/asset/dubai-woman-in-an-b895c4">Dubai Woman in an Open Abaya</a><br><sub><a href="https://polyfork.dev/cdn/dubai-woman-in-an-b895c4.glb">GLB</a> · <a href="https://polyfork.dev/cdn/dubai-woman-in-an-b895c4.mjs">module</a></sub></td>
 </tr>
 </table>

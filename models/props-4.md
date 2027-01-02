@@ -1,11 +1,12 @@
 # Props
 
-3,093 free low-poly models. [All types](../README.md#browse-by-type)
+3,095 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md) [7](props-7.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Loading Spinner Ring](https://polyfork.dev/asset/loading-spinner-ring-74fd8c) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 960 | [GLB](https://polyfork.dev/cdn/loading-spinner-ring-74fd8c.glb) · [module](https://polyfork.dev/cdn/loading-spinner-ring-74fd8c.mjs) |
 | [Lobby Borne Settee](https://polyfork.dev/asset/lobby-borne-settee-1bf6b3) | [Hotel Casino kit](../kits/casino-3dd029.md) | 1,606 | [GLB](https://polyfork.dev/cdn/lobby-borne-settee-1bf6b3.glb) · [module](https://polyfork.dev/cdn/lobby-borne-settee-1bf6b3.mjs) |
 | [Lobby Tiered Fountain](https://polyfork.dev/asset/lobby-tiered-fountain-354424) | [Hotel Casino kit](../kits/casino-3dd029.md) | 890 | [GLB](https://polyfork.dev/cdn/lobby-tiered-fountain-354424.glb) · [module](https://polyfork.dev/cdn/lobby-tiered-fountain-354424.mjs) |
 | [Lobster Pot Stack](https://polyfork.dev/asset/lobster-pot-stack-d870f0) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 600 | [GLB](https://polyfork.dev/cdn/lobster-pot-stack-d870f0.glb) · [module](https://polyfork.dev/cdn/lobster-pot-stack-d870f0.mjs) |
@@ -188,6 +189,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Mooring Buoy](https://polyfork.dev/asset/mooring-buoy-41c141) | [Generic World City and Countryside](../kits/generic-world-city-and-8242ad.md) | 1,130 | [GLB](https://polyfork.dev/cdn/mooring-buoy-41c141.glb) · [module](https://polyfork.dev/cdn/mooring-buoy-41c141.mjs) |
 | [Mooring Post](https://polyfork.dev/asset/mooring-post-2b83a4) | [Pirate Cove kit](../kits/pirate-cove-2ebea4.md) | 782 | [GLB](https://polyfork.dev/cdn/mooring-post-2b83a4.glb) · [module](https://polyfork.dev/cdn/mooring-post-2b83a4.mjs) |
 | [Mop Bucket Trolley](https://polyfork.dev/asset/mop-bucket-trolley-ed94e7) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 772 | [GLB](https://polyfork.dev/cdn/mop-bucket-trolley-ed94e7.glb) · [module](https://polyfork.dev/cdn/mop-bucket-trolley-ed94e7.mjs) |
+| [Moreton Bay Fig Tree](https://polyfork.dev/asset/moreton-bay-fig-tree-27652f) | [Contemporary Sydney](../kits/contemporary-sydney-b1be7f.md) | 1,388 | [GLB](https://polyfork.dev/cdn/moreton-bay-fig-tree-27652f.glb) · [module](https://polyfork.dev/cdn/moreton-bay-fig-tree-27652f.mjs) |
 | [Moscow Bus Stop Shelter](https://polyfork.dev/asset/moscow-bus-stop-shelter-cba13c) | [Contemporary Moscow](../kits/contemporary-moscow-e6c35d.md) | 2,107 | [GLB](https://polyfork.dev/cdn/moscow-bus-stop-shelter-cba13c.glb) · [module](https://polyfork.dev/cdn/moscow-bus-stop-shelter-cba13c.mjs) |
 | [Moscow Pavement Kiosk](https://polyfork.dev/asset/moscow-pavement-kiosk-ac5be9) | [Contemporary Moscow](../kits/contemporary-moscow-e6c35d.md) | 1,466 | [GLB](https://polyfork.dev/cdn/moscow-pavement-kiosk-ac5be9.glb) · [module](https://polyfork.dev/cdn/moscow-pavement-kiosk-ac5be9.mjs) |
 | [Moscow Street Name Sign](https://polyfork.dev/asset/moscow-street-name-sign-032fbd) | [Contemporary Moscow](../kits/contemporary-moscow-e6c35d.md) | 2,592 | [GLB](https://polyfork.dev/cdn/moscow-street-name-sign-032fbd.glb) · [module](https://polyfork.dev/cdn/moscow-street-name-sign-032fbd.mjs) |
@@ -371,7 +373,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [PAPI Unit](https://polyfork.dev/asset/papi-unit-adc7c4) | [Airport](../kits/airport-43b137.md) | 826 | [GLB](https://polyfork.dev/cdn/papi-unit-adc7c4.glb) · [module](https://polyfork.dev/cdn/papi-unit-adc7c4.mjs) |
 | [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | [Ancient Egypt](../kits/ancient-egypt-3a3a52.md) | 1,483 | [GLB](https://polyfork.dev/cdn/papyrus-clump-dbcb0b.glb) · [module](https://polyfork.dev/cdn/papyrus-clump-dbcb0b.mjs) |
 | [Paris Bouquiniste Book Box](https://polyfork.dev/asset/paris-bouquiniste-book-box-73b872) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 1,107 | [GLB](https://polyfork.dev/cdn/paris-bouquiniste-book-box-73b872.glb) · [module](https://polyfork.dev/cdn/paris-bouquiniste-book-box-73b872.mjs) |
-| [Paris Café Terrace Set](https://polyfork.dev/asset/paris-caf-terrace-set-5b1e1d) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 2,386 | [GLB](https://polyfork.dev/cdn/paris-caf-terrace-set-5b1e1d.glb) · [module](https://polyfork.dev/cdn/paris-caf-terrace-set-5b1e1d.mjs) |
+| [Paris Café Terrace Set](https://polyfork.dev/asset/paris-caf-terrace-set-5b1e1d) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 3,190 | [GLB](https://polyfork.dev/cdn/paris-caf-terrace-set-5b1e1d.glb) · [module](https://polyfork.dev/cdn/paris-caf-terrace-set-5b1e1d.mjs) |
 | [Paris Cast-Iron Street Lamp](https://polyfork.dev/asset/paris-cast-iron-street-b4b678) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 1,302 | [GLB](https://polyfork.dev/cdn/paris-cast-iron-street-b4b678.glb) · [module](https://polyfork.dev/cdn/paris-cast-iron-street-b4b678.mjs) |
 | [Paris Davioud Double Bench](https://polyfork.dev/asset/paris-davioud-double-bench-b441e0) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 1,122 | [GLB](https://polyfork.dev/cdn/paris-davioud-double-bench-b441e0.glb) · [module](https://polyfork.dev/cdn/paris-davioud-double-bench-b441e0.mjs) |
 | [Paris Horse Chestnut Street Tree](https://polyfork.dev/asset/paris-horse-chestnut-street-881c90) | [Contemporary Paris](../kits/contemporary-paris-02fd39.md) | 1,230 | [GLB](https://polyfork.dev/cdn/paris-horse-chestnut-street-881c90.glb) · [module](https://polyfork.dev/cdn/paris-horse-chestnut-street-881c90.mjs) |
@@ -504,6 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](pro
 | [Plywood Yard Silhouette](https://polyfork.dev/asset/plywood-yard-silhouette-9071e1) | [Halloween Night](../kits/halloween-night-46ade4.md) | 720 | [GLB](https://polyfork.dev/cdn/plywood-yard-silhouette-9071e1.glb) · [module](https://polyfork.dev/cdn/plywood-yard-silhouette-9071e1.mjs) |
 | [Poinsettia](https://polyfork.dev/asset/poinsettia-d3d760) | [Botanical Conservatory](../kits/a-60-part-kit-c045f5.md) | 976 | [GLB](https://polyfork.dev/cdn/poinsettia-d3d760.glb) · [module](https://polyfork.dev/cdn/poinsettia-d3d760.mjs) |
 | [Point Lever](https://polyfork.dev/asset/point-lever-5b61ca) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 550 | [GLB](https://polyfork.dev/cdn/point-lever-5b61ca.glb) · [module](https://polyfork.dev/cdn/point-lever-5b61ca.mjs) |
-| [Point Rodding Run](https://polyfork.dev/asset/point-rodding-run-92081f) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 424 | [GLB](https://polyfork.dev/cdn/point-rodding-run-92081f.glb) · [module](https://polyfork.dev/cdn/point-rodding-run-92081f.mjs) |
-| [Poker Table](https://polyfork.dev/asset/poker-table-cb0492) | [Frontier Town](../kits/frontier-town-a0085b.md) | 666 | [GLB](https://polyfork.dev/cdn/poker-table-cb0492.glb) · [module](https://polyfork.dev/cdn/poker-table-cb0492.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) **4** [5](props-5.md) [6](props-6.md) [7](props-7.md)

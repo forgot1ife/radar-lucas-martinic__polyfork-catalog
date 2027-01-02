@@ -1,11 +1,13 @@
 # Props
 
-3,093 free low-poly models. [All types](../README.md#browse-by-type)
+3,095 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md) [7](props-7.md)
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Point Rodding Run](https://polyfork.dev/asset/point-rodding-run-92081f) | [Countryside Railway](../kits/countryside-railway-9b4c57.md) | 424 | [GLB](https://polyfork.dev/cdn/point-rodding-run-92081f.glb) · [module](https://polyfork.dev/cdn/point-rodding-run-92081f.mjs) |
+| [Poker Table](https://polyfork.dev/asset/poker-table-cb0492) | [Frontier Town](../kits/frontier-town-a0085b.md) | 666 | [GLB](https://polyfork.dev/cdn/poker-table-cb0492.glb) · [module](https://polyfork.dev/cdn/poker-table-cb0492.mjs) |
 | [Polearm](https://polyfork.dev/asset/polearm-d46232) | [Primal Future Armory kit](../kits/primal-future-armory-kit-d7c368.md) | 582 | [GLB](https://polyfork.dev/cdn/polearm-d46232.glb) · [module](https://polyfork.dev/cdn/polearm-d46232.mjs) |
 | [Police Barricade](https://polyfork.dev/asset/police-barricade-0bbf37) | [New York City Kit](../kits/nyc-city-kit-fbca88.md) | 544 | [GLB](https://polyfork.dev/cdn/police-barricade-0bbf37.glb) · [module](https://polyfork.dev/cdn/police-barricade-0bbf37.mjs) |
 | [Polka Dot Begonia](https://polyfork.dev/asset/polka-dot-begonia-3e9094) | [Botanical Conservatory](../kits/a-60-part-kit-c045f5.md) | 998 | [GLB](https://polyfork.dev/cdn/polka-dot-begonia-3e9094.glb) · [module](https://polyfork.dev/cdn/polka-dot-begonia-3e9094.mjs) |
@@ -139,7 +141,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Red Post Box](https://polyfork.dev/asset/red-post-box-f12045) | [Little Tokyo kit](../kits/japanese-suburban-city-street-baa482.md) | 662 | [GLB](https://polyfork.dev/cdn/red-post-box-f12045.glb) · [module](https://polyfork.dev/cdn/red-post-box-f12045.mjs) |
 | [Red Scoria Rock](https://polyfork.dev/asset/red-scoria-rock-35bb9c) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 688 | [GLB](https://polyfork.dev/cdn/red-scoria-rock-35bb9c.glb) · [module](https://polyfork.dev/cdn/red-scoria-rock-35bb9c.mjs) |
 | [Reed Bed](https://polyfork.dev/asset/reed-bed-bbbefb) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 708 | [GLB](https://polyfork.dev/cdn/reed-bed-bbbefb.glb) · [module](https://polyfork.dev/cdn/reed-bed-bbbefb.mjs) |
-| [Reed Clump](https://polyfork.dev/asset/reed-clump-08dea9) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 907 | [GLB](https://polyfork.dev/cdn/reed-clump-08dea9.glb) · [module](https://polyfork.dev/cdn/reed-clump-08dea9.mjs) |
+| [Reed Clump](https://polyfork.dev/asset/reed-clump-08dea9) | [Mythic Menagerie](../kits/create-a-60-asset-eef19e.md) | 943 | [GLB](https://polyfork.dev/cdn/reed-clump-08dea9.glb) · [module](https://polyfork.dev/cdn/reed-clump-08dea9.mjs) |
 | [Reed Fire Torch](https://polyfork.dev/asset/reed-fire-torch-f7453e) | [Easter Island (Rapa Nui)](../kits/easter-island-rapa-nui-368e86.md) | 844 | [GLB](https://polyfork.dev/cdn/reed-fire-torch-f7453e.glb) · [module](https://polyfork.dev/cdn/reed-fire-torch-f7453e.mjs) |
 | [Reef Controller Unit](https://polyfork.dev/asset/reef-controller-unit-b98ce9) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 576 | [GLB](https://polyfork.dev/cdn/reef-controller-unit-b98ce9.glb) · [module](https://polyfork.dev/cdn/reef-controller-unit-b98ce9.mjs) |
 | [Reef Rock Pavement Tile](https://polyfork.dev/asset/reef-rock-pavement-tile-879f47) | [Coral Reef](../kits/coral-reef-a7128a.md) | 520 | [GLB](https://polyfork.dev/cdn/reef-rock-pavement-tile-879f47.glb) · [module](https://polyfork.dev/cdn/reef-rock-pavement-tile-879f47.mjs) |
@@ -343,7 +345,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Scroll Bar](https://polyfork.dev/asset/scroll-bar-fc8256) | [3D UI kit](../kits/3d-ui-kit-5635f7.md) | 948 | [GLB](https://polyfork.dev/cdn/scroll-bar-fc8256.glb) · [module](https://polyfork.dev/cdn/scroll-bar-fc8256.mjs) |
 | [Scroll Rack](https://polyfork.dev/asset/scroll-rack-f465dd) | [Dungeon & Crypt](../kits/dungeon-crypt-c27d93.md) | 796 | [GLB](https://polyfork.dev/cdn/scroll-rack-f465dd.glb) · [module](https://polyfork.dev/cdn/scroll-rack-f465dd.mjs) |
 | [Scrub Sink Station](https://polyfork.dev/asset/scrub-sink-station-3cefec) | [Hospital kit](../kits/hospital-kit-2ebfcb.md) | 700 | [GLB](https://polyfork.dev/cdn/scrub-sink-station-3cefec.glb) · [module](https://polyfork.dev/cdn/scrub-sink-station-3cefec.mjs) |
-| [Sculpted Pine](https://polyfork.dev/asset/sculpted-pine-e45d4f) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 510 | [GLB](https://polyfork.dev/cdn/sculpted-pine-e45d4f.glb) · [module](https://polyfork.dev/cdn/sculpted-pine-e45d4f.mjs) |
+| [Sculpted Pine](https://polyfork.dev/asset/sculpted-pine-e45d4f) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 607 | [GLB](https://polyfork.dev/cdn/sculpted-pine-e45d4f.glb) · [module](https://polyfork.dev/cdn/sculpted-pine-e45d4f.mjs) |
 | [Sculptural Canopy Tree](https://polyfork.dev/asset/sculptural-canopy-tree-681c3d) | [Chrome Arcology Transit kit](../kits/chrome-arcology-transit-kit-87a0e1.md) | 492 | [GLB](https://polyfork.dev/cdn/sculptural-canopy-tree-681c3d.glb) · [module](https://polyfork.dev/cdn/sculptural-canopy-tree-681c3d.mjs) |
 | [Sea Fan](https://polyfork.dev/asset/sea-fan-5f05ea) | [Sunken Lumina City](../kits/ruined-underwater-city-of-cf61d6.md) | 978 | [GLB](https://polyfork.dev/cdn/sea-fan-5f05ea.glb) · [module](https://polyfork.dev/cdn/sea-fan-5f05ea.mjs) |
 | [Sea Fan](https://polyfork.dev/asset/sea-fan-bafd49) | [Coral Reef](../kits/coral-reef-a7128a.md) | 727 | [GLB](https://polyfork.dev/cdn/sea-fan-bafd49.glb) · [module](https://polyfork.dev/cdn/sea-fan-bafd49.mjs) |
@@ -504,6 +506,4 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](pro
 | [Snowball Pile](https://polyfork.dev/asset/snowball-pile-af4655) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 630 | [GLB](https://polyfork.dev/cdn/snowball-pile-af4655.glb) · [module](https://polyfork.dev/cdn/snowball-pile-af4655.mjs) |
 | [Snowboard Rack](https://polyfork.dev/asset/snowboard-rack-ecad90) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 680 | [GLB](https://polyfork.dev/cdn/snowboard-rack-ecad90.glb) · [module](https://polyfork.dev/cdn/snowboard-rack-ecad90.mjs) |
 | [Snowman](https://polyfork.dev/asset/snowman-18c02d) | [Christmas Village](../kits/christmas-village-fbc27a.md) | 727 | [GLB](https://polyfork.dev/cdn/snowman-18c02d.glb) · [module](https://polyfork.dev/cdn/snowman-18c02d.mjs) |
-| [Soda Vending Machine](https://polyfork.dev/asset/soda-vending-machine-4a5347) | [Roadside Americana](../kits/roadside-americana-50d40c.md) | 934 | [GLB](https://polyfork.dev/cdn/soda-vending-machine-4a5347.glb) · [module](https://polyfork.dev/cdn/soda-vending-machine-4a5347.mjs) |
-| [Sofa](https://polyfork.dev/asset/sofa-9c0e7e) | [Open Plan](../kits/open-plan-b2ebd3.md) | 702 | [GLB](https://polyfork.dev/cdn/sofa-9c0e7e.glb) · [module](https://polyfork.dev/cdn/sofa-9c0e7e.mjs) |
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) **5** [6](props-6.md) [7](props-7.md)

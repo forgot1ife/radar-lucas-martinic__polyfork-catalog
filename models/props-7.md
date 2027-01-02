@@ -1,11 +1,13 @@
 # Props
 
-3,093 free low-poly models. [All types](../README.md#browse-by-type)
+3,095 free low-poly models. [All types](../README.md#browse-by-type)
 
 Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.md) [6](props-6.md) **7**
 
 | Model | Kit | Triangles | Files |
 |---|---|--:|---|
+| [Wet Packed Sand Tile](https://polyfork.dev/asset/wet-packed-sand-tile-913ddb) | [Coast and Boardwalk](../kits/coast-and-boardwalk-d883fd.md) | 727 | [GLB](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.glb) · [module](https://polyfork.dev/cdn/wet-packed-sand-tile-913ddb.mjs) |
+| [Wet-Erase Marker](https://polyfork.dev/asset/wet-erase-marker-779cfc) | [Emerald Gilded Runes kit](../kits/emerald-gilded-runes-kit-abfc30.md) | 524 | [GLB](https://polyfork.dev/cdn/wet-erase-marker-779cfc.glb) · [module](https://polyfork.dev/cdn/wet-erase-marker-779cfc.mjs) |
 | [Wetland Boardwalk Run](https://polyfork.dev/asset/wetland-boardwalk-run-6aa967) | [Campground & Lake](../kits/campground-lake-ad32b0.md) | 480 | [GLB](https://polyfork.dev/cdn/wetland-boardwalk-run-6aa967.glb) · [module](https://polyfork.dev/cdn/wetland-boardwalk-run-6aa967.mjs) |
 | [Wheat Crop](https://polyfork.dev/asset/wheat-crop-7e08e6) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 792 | [GLB](https://polyfork.dev/cdn/wheat-crop-7e08e6.glb) · [module](https://polyfork.dev/cdn/wheat-crop-7e08e6.mjs) |
 | [Wheat Plant](https://polyfork.dev/asset/wheat-plant-7f29a1) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 615 | [GLB](https://polyfork.dev/cdn/wheat-plant-7f29a1.glb) · [module](https://polyfork.dev/cdn/wheat-plant-7f29a1.mjs) |
@@ -59,8 +61,8 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [Wooden Fence Section](https://polyfork.dev/asset/wooden-fence-section-5f04b7) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 460 | [GLB](https://polyfork.dev/cdn/wooden-fence-section-5f04b7.glb) · [module](https://polyfork.dev/cdn/wooden-fence-section-5f04b7.mjs) |
 | [Wooden Fence Section](https://polyfork.dev/asset/wooden-fence-section-d72055) | [Cozy Farm](../kits/cozy-farm-cc979f.md) | 300 | [GLB](https://polyfork.dev/cdn/wooden-fence-section-d72055.glb) · [module](https://polyfork.dev/cdn/wooden-fence-section-d72055.mjs) |
 | [Wooden Gate](https://polyfork.dev/asset/wooden-gate-0e001c) | [Medieval Village Kit](../kits/medieval-village-kit-ca0b43.md) | 736 | [GLB](https://polyfork.dev/cdn/wooden-gate-0e001c.glb) · [module](https://polyfork.dev/cdn/wooden-gate-0e001c.mjs) |
-| [Wooden Palisade](https://polyfork.dev/asset/wooden-palisade-d4f4db) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 434 | [GLB](https://polyfork.dev/cdn/wooden-palisade-d4f4db.glb) · [module](https://polyfork.dev/cdn/wooden-palisade-d4f4db.mjs) |
-| [Wooden Teoke Bucket](https://polyfork.dev/asset/wooden-teoke-bucket-e65f35) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 526 | [GLB](https://polyfork.dev/cdn/wooden-teoke-bucket-e65f35.glb) · [module](https://polyfork.dev/cdn/wooden-teoke-bucket-e65f35.mjs) |
+| [Wooden Palisade](https://polyfork.dev/asset/wooden-palisade-d4f4db) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 738 | [GLB](https://polyfork.dev/cdn/wooden-palisade-d4f4db.glb) · [module](https://polyfork.dev/cdn/wooden-palisade-d4f4db.mjs) |
+| [Wooden Teoke Bucket](https://polyfork.dev/asset/wooden-teoke-bucket-e65f35) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 748 | [GLB](https://polyfork.dev/cdn/wooden-teoke-bucket-e65f35.glb) · [module](https://polyfork.dev/cdn/wooden-teoke-bucket-e65f35.mjs) |
 | [Wooden Toboggan](https://polyfork.dev/asset/wooden-toboggan-940bbc) | [Alpine and Snow](../kits/alpine-and-snow-092f66.md) | 806 | [GLB](https://polyfork.dev/cdn/wooden-toboggan-940bbc.glb) · [module](https://polyfork.dev/cdn/wooden-toboggan-940bbc.mjs) |
 | [Wooden Wreck Stern Section](https://polyfork.dev/asset/wooden-wreck-stern-section-2a2ed4) | [Coral Reef](../kits/coral-reef-a7128a.md) | 937 | [GLB](https://polyfork.dev/cdn/wooden-wreck-stern-section-2a2ed4.glb) · [module](https://polyfork.dev/cdn/wooden-wreck-stern-section-2a2ed4.mjs) |
 | [Wool Rug](https://polyfork.dev/asset/wool-rug-ab2bd1) | [Open Plan](../kits/open-plan-b2ebd3.md) | 668 | [GLB](https://polyfork.dev/cdn/wool-rug-ab2bd1.glb) · [module](https://polyfork.dev/cdn/wool-rug-ab2bd1.mjs) |
@@ -93,7 +95,7 @@ Page [1](props.md) [2](props-2.md) [3](props-3.md) [4](props-4.md) [5](props-5.m
 | [Yellow Ipê Street Tree](https://polyfork.dev/asset/yellow-ip-street-tree-1ebc25) | [Contemporary São Paulo](../kits/contemporary-s-o-paulo-bbf81b.md) | 1,444 | [GLB](https://polyfork.dev/cdn/yellow-ip-street-tree-1ebc25.glb) · [module](https://polyfork.dev/cdn/yellow-ip-street-tree-1ebc25.mjs) |
 | [Yoroi Armour Stand](https://polyfork.dev/asset/yoroi-armour-stand-25f9a2) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 726 | [GLB](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.glb) · [module](https://polyfork.dev/cdn/yoroi-armour-stand-25f9a2.mjs) |
 | [Young Pine](https://polyfork.dev/asset/young-pine-0d7695) | [Nature & Forest Kit](../kits/nature-forest-kit-f29d6a.md) | 306 | [GLB](https://polyfork.dev/cdn/young-pine-0d7695.glb) · [module](https://polyfork.dev/cdn/young-pine-0d7695.mjs) |
-| [Yumi Bow And Quiver](https://polyfork.dev/asset/yumi-bow-and-quiver-e30b4a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 632 | [GLB](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.glb) · [module](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.mjs) |
+| [Yumi Bow And Quiver](https://polyfork.dev/asset/yumi-bow-and-quiver-e30b4a) | [Medieval Japan](../kits/medieval-japan-cb01ad.md) | 723 | [GLB](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.glb) · [module](https://polyfork.dev/cdn/yumi-bow-and-quiver-e30b4a.mjs) |
 | [Zebra Haworthia](https://polyfork.dev/asset/zebra-haworthia-a5ec1b) | [Botanical Conservatory](../kits/a-60-part-kit-c045f5.md) | 995 | [GLB](https://polyfork.dev/cdn/zebra-haworthia-a5ec1b.glb) · [module](https://polyfork.dev/cdn/zebra-haworthia-a5ec1b.mjs) |
 | [Zen Sand Garden](https://polyfork.dev/asset/zen-sand-garden-79a828) |  | 2,180 | [GLB](https://polyfork.dev/cdn/zen-sand-garden-79a828.glb) · [module](https://polyfork.dev/cdn/zen-sand-garden-79a828.mjs) |
 | [Zoanthid Mat](https://polyfork.dev/asset/zoanthid-mat-54e301) | [Office Reefscape kit](../kits/office-reefscape-kit-1afd7c.md) | 700 | [GLB](https://polyfork.dev/cdn/zoanthid-mat-54e301.glb) · [module](https://polyfork.dev/cdn/zoanthid-mat-54e301.mjs) |
